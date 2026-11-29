@@ -29,6 +29,13 @@ import { TenderFlow } from './components/TenderFlow';
 import { AssemblyBuilderView } from './components/AssemblyBuilderView';
 import { EstimatingCore } from './components/EstimatingCore';
 import { DataIntegrations } from './components/DataIntegrations';
+import {
+  FUNNEL_LINKS,
+  ExcelExportTrigger,
+  ExcelExportModal,
+  PostCalculationBanner,
+  SeoGuideSection
+} from './components/ExcelWorkbenchFunnel';
 import { 
   FolderSync, 
   Download, 
@@ -49,7 +56,9 @@ import {
   Settings as SettingsIcon,
   HelpCircle,
   ChevronDown,
-  Check
+  Check,
+  FileSpreadsheet,
+  ExternalLink
 } from 'lucide-react';
 
 const LOCAL_STORAGE_KEY = 'construction_estimate_factory_state';
@@ -78,6 +87,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState<string>('12_Dashboard');
   const [lastSaved, setLastSaved] = useState<string>('Never');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [excelModalTrigger, setExcelModalTrigger] = useState<ExcelExportTrigger | null>(null);
 
   // File import ref
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -285,25 +295,29 @@ export default function App() {
       />
 
       {/* STICKY TOP NAVIGATION BAR (56px) */}
-      <nav id="top-nav-bar" className="sticky top-0 z-50 h-[56px] bg-white border-b border-neutral-200 flex items-center justify-between px-6 shadow-sm">
-        {/* Left Brand Brand Logo */}
-        <div className="flex items-center gap-3">
+      <nav id="top-nav-bar" className="sticky top-0 z-50 h-[56px] bg-white border-b border-neutral-200 flex items-center justify-between gap-3 px-4 lg:px-6 shadow-sm">
+        {/* Left Brand Logo */}
+        <div className="flex items-center gap-2.5 min-w-0 shrink-0">
           <div className="w-8 h-8 rounded-lg bg-[#051C2C] flex items-center justify-center text-white font-heading font-bold text-[18px] shadow-xs shrink-0">
             T
           </div>
-          <div className="flex flex-col sm:flex-row sm:items-baseline sm:gap-2.5">
-            <span className="font-heading font-semibold text-[17px] text-[#051C2C] tracking-[-0.02em] whitespace-nowrap">
-              Theseus Workshop
-            </span>
-            <span className="hidden lg:inline text-neutral-300 text-xs font-light">|</span>
-            <span className="text-[11px] text-neutral-500 font-medium tracking-normal truncate max-w-[200px] sm:max-w-[320px] xl:max-w-[440px]">
+          <div className="leading-tight min-w-0">
+            <div className="flex items-center gap-2">
+              <span className="font-heading font-semibold text-[16px] text-[#051C2C] tracking-[-0.02em] whitespace-nowrap">
+                Theseus Workshop
+              </span>
+              <span className="hidden 2xl:inline text-[10px] font-semibold text-neutral-500 border border-neutral-200 bg-neutral-50 px-1.5 py-0.5 rounded uppercase tracking-wider whitespace-nowrap">
+                Free BOQ Sandbox
+              </span>
+            </div>
+            <span className="hidden sm:block text-[10px] text-neutral-500 font-medium tracking-normal truncate max-w-[230px] xl:max-w-[290px]">
               Construction Estimating Software &amp; Tender Assembly Builder
             </span>
           </div>
         </div>
 
-        {/* Right Category Groups selectors */}
-        <div className="hidden md:flex items-center gap-3 h-full">
+        {/* Center Category Groups selectors */}
+        <div className="hidden lg:flex items-center gap-1 xl:gap-2.5 h-full">
           {NAV_GROUPS.map((group) => {
             const Icon = group.icon;
             const isGroupActive = group.tabIds.includes(activeTab);
@@ -311,92 +325,127 @@ export default function App() {
               <button
                 key={group.id}
                 onClick={() => setActiveTab(group.tabIds[0])}
-                className={`flex items-center gap-2 px-2.5 h-full border-b-[3px] uppercase tracking-[0.06em] text-[11px] font-bold transition-all duration-200 cursor-pointer ${
+                className={`flex items-center gap-1.5 px-2 xl:px-2.5 h-full border-b-[3px] uppercase tracking-[0.05em] text-[10.5px] xl:text-[11px] font-bold transition-all duration-200 cursor-pointer whitespace-nowrap ${
                   isGroupActive 
                     ? 'border-[#2251FF] text-[#051C2C]' 
                     : 'border-transparent text-neutral-400 hover:text-[#051C2C]'
                 }`}
               >
-                <Icon className={`w-3.5 h-3.5 ${isGroupActive ? 'text-[#2251FF]' : 'text-neutral-400'}`} />
+                <Icon className={`w-3.5 h-3.5 shrink-0 ${isGroupActive ? 'text-[#2251FF]' : 'text-neutral-400'}`} />
                 <span>{group.label}</span>
               </button>
             );
           })}
         </div>
 
-        {/* Small screen indicator / Mobile Dropdown */}
-        <div className="md:hidden relative">
-          <button
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="flex items-center gap-2 px-3.5 py-1.5 bg-neutral-50 hover:bg-neutral-100 text-[12px] font-semibold text-[#051C2C] rounded-lg border border-neutral-200/60 transition-all cursor-pointer shadow-xs active:scale-95"
+        {/* Right Utility Actions (GitHub Formula Guide + Offline Excel CTA + Mobile Dropdown) */}
+        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+          <a
+            href={FUNNEL_LINKS.githubRepo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden xl:inline-flex items-center gap-1 text-[11.5px] font-semibold text-neutral-500 hover:text-[#051C2C] transition-colors whitespace-nowrap"
           >
-            {(() => {
-              const currentTab = TABS.find((t) => t.id === activeTab);
-              if (currentTab) {
-                const CurrentIcon = currentTab.icon;
-                return (
-                  <>
-                    <CurrentIcon className="w-3.5 h-3.5 text-[#2251FF]" />
-                    <span className="font-semibold">{currentTab.label}</span>
-                  </>
-                );
-              }
-              return <span>Navigate Worksheets</span>;
-            })()}
-            <ChevronDown className="w-3.5 h-3.5 text-neutral-400" />
-          </button>
+            <span>Formula Guide (GitHub)</span>
+            <ExternalLink className="w-3 h-3" />
+          </a>
 
-          {mobileMenuOpen && (
-            <>
-              {/* Overlay back to close on outside click */}
-              <div 
-                className="fixed inset-0 z-50" 
-                onClick={() => setMobileMenuOpen(false)} 
-              />
-              <div className="absolute right-0 mt-2 w-64 bg-white border border-neutral-200/80 rounded-xl shadow-lg py-2.5 z-50 animate-fadeup max-h-[380px] overflow-y-auto">
-                <div className="px-3.5 py-1 text-[10px] uppercase font-bold tracking-wider text-neutral-400 border-b border-neutral-100 pb-2 mb-2">
-                  Select Worksheet
-                </div>
-                {NAV_GROUPS.map((group) => {
-                  const GroupIcon = group.icon;
+          <a
+            href={FUNNEL_LINKS.topBar}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 bg-[#2251FF] hover:bg-[#1A42D9] text-white text-[11.5px] font-semibold rounded-lg transition-colors whitespace-nowrap shadow-xs"
+          >
+            <FileSpreadsheet className="w-3.5 h-3.5 shrink-0" />
+            <span className="hidden sm:inline">Get Offline Excel Version</span>
+            <span className="sm:hidden">Excel Version</span>
+          </a>
+
+          {/* Small/Medium screen worksheet switcher */}
+          <div className="lg:hidden relative">
+            <button
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="flex items-center gap-1.5 px-2.5 py-1.5 bg-neutral-50 hover:bg-neutral-100 text-[12px] font-semibold text-[#051C2C] rounded-lg border border-neutral-200/80 transition-all cursor-pointer shadow-xs active:scale-95"
+            >
+              {(() => {
+                const currentTab = TABS.find((t) => t.id === activeTab);
+                if (currentTab) {
+                  const CurrentIcon = currentTab.icon;
                   return (
-                    <div key={group.id} className="space-y-0.5 mb-3 last:mb-0">
-                      <div className="px-3.5 py-1 text-[9px] uppercase font-bold tracking-wider text-neutral-400 flex items-center gap-1.5">
-                        <GroupIcon className="w-3 h-3 text-neutral-400" />
-                        <span>{group.label}</span>
-                      </div>
-                      {group.tabIds.map((tabId) => {
-                        const tab = TABS.find((t) => t.id === tabId);
-                        if (!tab) return null;
-                        const Icon = tab.icon;
-                        const isActive = activeTab === tabId;
-                        return (
-                          <button
-                            key={tabId}
-                            onClick={() => {
-                              setActiveTab(tabId);
-                              setMobileMenuOpen(false);
-                            }}
-                            className={`w-full flex items-center justify-between px-4 py-1.5 text-left text-[11px] font-medium transition-colors cursor-pointer ${
-                              isActive
-                                ? 'bg-neutral-50 text-[#2251FF] font-semibold'
-                                : 'text-neutral-600 hover:bg-neutral-50 hover:text-[#051C2C]'
-                            }`}
-                          >
-                            <div className="flex items-center gap-2">
-                              <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#2251FF]' : 'text-neutral-400'}`} />
-                              <span>{tab.label}</span>
-                            </div>
-                            {isActive && <Check className="w-3.5 h-3.5 text-[#2251FF]" />}
-                          </button>
-                        );
-                      })}
-                    </div>
+                    <>
+                      <CurrentIcon className="w-3.5 h-3.5 text-[#2251FF]" />
+                      <span className="font-semibold hidden md:inline">{currentTab.label}</span>
+                    </>
                   );
-                })}
-              </div>
-            </>
-          )}
+                }
+                return <span>Menu</span>;
+              })()}
+              <ChevronDown className="w-3.5 h-3.5 text-neutral-400" />
+            </button>
+
+            {mobileMenuOpen && (
+              <>
+                {/* Overlay back to close on outside click */}
+                <div 
+                  className="fixed inset-0 z-50" 
+                  onClick={() => setMobileMenuOpen(false)} 
+                />
+                <div className="absolute right-0 mt-2 w-64 bg-white border border-neutral-200/80 rounded-xl shadow-lg py-2.5 z-50 animate-fadeup max-h-[420px] overflow-y-auto">
+                  <div className="px-3.5 py-1 text-[10px] uppercase font-bold tracking-wider text-neutral-400 border-b border-neutral-100 pb-2 mb-2">
+                    Select Worksheet
+                  </div>
+                  {NAV_GROUPS.map((group) => {
+                    const GroupIcon = group.icon;
+                    return (
+                      <div key={group.id} className="space-y-0.5 mb-3 last:mb-0">
+                        <div className="px-3.5 py-1 text-[9px] uppercase font-bold tracking-wider text-neutral-400 flex items-center gap-1.5">
+                          <GroupIcon className="w-3 h-3 text-neutral-400" />
+                          <span>{group.label}</span>
+                        </div>
+                        {group.tabIds.map((tabId) => {
+                          const tab = TABS.find((t) => t.id === tabId);
+                          if (!tab) return null;
+                          const Icon = tab.icon;
+                          const isActive = activeTab === tabId;
+                          return (
+                            <button
+                              key={tabId}
+                              onClick={() => {
+                                setActiveTab(tabId);
+                                setMobileMenuOpen(false);
+                              }}
+                              className={`w-full flex items-center justify-between px-4 py-1.5 text-left text-[11px] font-medium transition-colors cursor-pointer ${
+                                isActive
+                                  ? 'bg-neutral-50 text-[#2251FF] font-semibold'
+                                  : 'text-neutral-600 hover:bg-neutral-50 hover:text-[#051C2C]'
+                              }`}
+                            >
+                              <div className="flex items-center gap-2">
+                                <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#2251FF]' : 'text-neutral-400'}`} />
+                                <span>{tab.label}</span>
+                              </div>
+                              {isActive && <Check className="w-3.5 h-3.5 text-[#2251FF]" />}
+                            </button>
+                          );
+                        })}
+                      </div>
+                    );
+                  })}
+                  <div className="mt-2 pt-2 border-t border-neutral-100 px-3.5">
+                    <a
+                      href={FUNNEL_LINKS.githubRepo}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-between py-1.5 text-[11px] font-semibold text-neutral-600 hover:text-[#051C2C]"
+                    >
+                      <span>Formula Guide (GitHub)</span>
+                      <ExternalLink className="w-3 h-3 text-neutral-400" />
+                    </a>
+                  </div>
+                </div>
+              </>
+            )}
+          </div>
         </div>
       </nav>
 
@@ -454,12 +503,38 @@ export default function App() {
             </p>
           </div>
 
-          {/* Backup operations & indicators */}
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="text-[12px] text-neutral-500 mr-2 flex items-center gap-1.5 bg-neutral-50 px-3 py-1.5 rounded-lg">
+          {/* Backup & Excel Workbench Export operations */}
+          <div className="flex flex-wrap items-center gap-2.5">
+            <div className="text-[12px] text-neutral-500 mr-1 flex items-center gap-1.5 bg-neutral-50 px-3 py-1.5 rounded-lg">
               <span className="w-2 h-2 rounded-full bg-[#00C853] animate-pulse" />
               <span>Last saved: <span className="font-mono font-bold text-[#051C2C]">{lastSaved}</span></span>
             </div>
+
+            <button
+              type="button"
+              onClick={() => setExcelModalTrigger('procore_wbs')}
+              className="px-3 py-1.5 border border-neutral-300 bg-white hover:border-[#051C2C] text-[12px] font-semibold text-[#051C2C] rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
+              title="Export Procore WBS budget in the offline Excel Workbench"
+            >
+              <FileSpreadsheet className="w-3.5 h-3.5 text-[#051C2C]" />
+              <span>Export Procore WBS (.xlsx)</span>
+              <span className="text-[10px] font-semibold text-neutral-500 border border-neutral-300 bg-neutral-50 px-1.5 py-0.5 rounded leading-none">
+                Excel
+              </span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setExcelModalTrigger('cost_library')}
+              className="px-3 py-1.5 border border-neutral-300 bg-white hover:border-[#051C2C] text-[12px] font-semibold text-[#051C2C] rounded-lg flex items-center gap-1.5 transition-colors cursor-pointer"
+              title="Save your company Cost Library permanently in the offline Excel Workbench"
+            >
+              <FileSpreadsheet className="w-3.5 h-3.5 text-[#051C2C]" />
+              <span>Save Cost Library (.xlsx)</span>
+              <span className="text-[10px] font-semibold text-neutral-500 border border-neutral-300 bg-neutral-50 px-1.5 py-0.5 rounded leading-none">
+                Excel
+              </span>
+            </button>
 
             <button
               onClick={handleExportBackup}
@@ -467,7 +542,7 @@ export default function App() {
               title="Download entire workbook backup as JSON"
             >
               <Download className="w-3.5 h-3.5 text-[#2251FF]" />
-              <span>Export Backup</span>
+              <span>Export JSON</span>
             </button>
 
             <button
@@ -476,7 +551,7 @@ export default function App() {
               title="Upload previous estimating backup JSON"
             >
               <Upload className="w-3.5 h-3.5 text-[#2251FF]" />
-              <span>Import Backup</span>
+              <span>Import JSON</span>
             </button>
 
             <button
@@ -569,11 +644,25 @@ export default function App() {
               historyRecords={historyRecords}
               onSaveToHistory={(rec) => setHistoryRecords([...historyRecords, rec])}
               onDeleteHistory={(id) => setHistoryRecords(historyRecords.filter((r) => r.id !== id))}
+              onOpenExcelModal={(trigger) => setExcelModalTrigger(trigger)}
               activeTab={activeTab}
             />
           )}
         </div>
+
+        {/* TOUCHPOINT 2: POST-CALCULATION UPGRADE BANNER */}
+        <PostCalculationBanner onOpenExcelModal={(trigger) => setExcelModalTrigger(trigger)} />
+
+        {/* TOUCHPOINT 4: STATIC SEMANTIC SEO GUIDE & TRUST FOOTER SECTION */}
+        <SeoGuideSection />
       </main>
+
+      {/* TOUCHPOINT 3: ACTION-TRIGGERED EXCEL EXPORT MODAL */}
+      <ExcelExportModal
+        isOpen={excelModalTrigger !== null}
+        triggerSource={excelModalTrigger}
+        onClose={() => setExcelModalTrigger(null)}
+      />
 
       {/* STATUS BAR FOOTER */}
       <footer className="bg-white border-t border-neutral-200/60 py-3.5 px-10 text-neutral-400 text-[11px] mt-12">
@@ -584,6 +673,14 @@ export default function App() {
           <div className="flex flex-wrap items-center gap-6">
             <span>Local Database: <span className="text-[#00C853] font-bold">Secure Local Cache</span></span>
             <span>Real-time Sync: <span className="text-[#2251FF] font-bold">Enabled ({lastSaved})</span></span>
+            <a
+              href={FUNNEL_LINKS.githubRepo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-[#051C2C] transition-colors"
+            >
+              GitHub Docs
+            </a>
             <span>&copy; 2026 Theseus Workshop</span>
           </div>
         </div>

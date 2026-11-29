@@ -6,7 +6,8 @@
 import React, { useState } from 'react';
 import { TenderItem, TenderMapping, Assembly, CostItem, SystemSettings, RiskScenario, HistoryRecord } from '../types';
 import { calculateTenderItem, SystemCalculatedSummary } from '../utils/calcEngine';
-import { Share2, History, Copy, Download, Save, CheckCircle2, Trash2, FolderSync } from 'lucide-react';
+import { Share2, History, Copy, Download, Save, CheckCircle2, Trash2, FolderSync, FileSpreadsheet } from 'lucide-react';
+import { ExcelExportTrigger } from './ExcelWorkbenchFunnel';
 
 interface DataIntegrationsProps {
   tenderItems: TenderItem[];
@@ -19,6 +20,7 @@ interface DataIntegrationsProps {
   historyRecords: HistoryRecord[];
   onSaveToHistory: (record: HistoryRecord) => void;
   onDeleteHistory: (id: string) => void;
+  onOpenExcelModal?: (trigger: ExcelExportTrigger) => void;
   activeTab: string;
 }
 
@@ -33,6 +35,7 @@ export const DataIntegrations: React.FC<DataIntegrationsProps> = ({
   historyRecords,
   onSaveToHistory,
   onDeleteHistory,
+  onOpenExcelModal,
   activeTab
 }) => {
   const [copiedStatus, setCopiedStatus] = useState(false);
@@ -126,7 +129,7 @@ export const DataIntegrations: React.FC<DataIntegrationsProps> = ({
             <Share2 className="w-5 h-5 text-[#2251FF]" />
             <h2 className="font-heading text-[22px] font-semibold text-[#051C2C]">Procore Integration Exporter</h2>
           </div>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             <button
               onClick={handleCopyToClipboard}
               className="px-3 py-1.5 bg-neutral-100 text-[#051C2C] hover:bg-neutral-200 text-[12px] font-semibold rounded-lg flex items-center gap-1.5 transition-all cursor-pointer"
@@ -135,10 +138,23 @@ export const DataIntegrations: React.FC<DataIntegrationsProps> = ({
             </button>
             <button
               onClick={handleDownloadCSVFile}
-              className="px-4 py-1.5 bg-[#2251FF] hover:bg-[#1C41CC] text-white text-[12px] font-semibold rounded-lg flex items-center gap-1.5 transition-all cursor-pointer"
+              className="px-3.5 py-1.5 border border-neutral-300 bg-white hover:bg-neutral-50 text-[#051C2C] text-[12px] font-semibold rounded-lg flex items-center gap-1.5 transition-all cursor-pointer"
             >
-              <Download className="w-4 h-4" /> Download Procore CSV Pack
+              <Download className="w-4 h-4 text-[#2251FF]" /> Download Procore CSV Pack
             </button>
+            {onOpenExcelModal && (
+              <button
+                type="button"
+                onClick={() => onOpenExcelModal('procore_wbs')}
+                className="px-3.5 py-1.5 bg-[#2251FF] hover:bg-[#1C41CC] text-white text-[12px] font-semibold rounded-lg flex items-center gap-2 transition-all cursor-pointer"
+              >
+                <FileSpreadsheet className="w-4 h-4" />
+                <span>Export Procore WBS (.xlsx)</span>
+                <span className="text-[10px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded bg-white/15 border border-white/25 text-white">
+                  Excel
+                </span>
+              </button>
+            )}
           </div>
         </div>
 
