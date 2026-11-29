@@ -1,193 +1,227 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Construction Estimating & BOQ Pricing Excel Workbench (Free Web Calculator) — Automated Bid Template, Unit Cost Library & Margin Analyzer
+# Construction Estimating & BOQ Pricing Excel Template (Free Web Cost Calculator) — Automated Bid Sheet, Unit Rate Library & Margin Analyzer
+
+<p align="center">
+  <img width="1425" height="790" alt="Construction Estimating Excel Template and Free Online BOQ Pricing Calculator Dashboard with Unit Cost Library and Profit Margin Analyzer" title="Construction Estimating & BOQ Pricing Excel Workbench Dashboard" src="https://github.com/user-attachments/assets/ae9b71b7-b444-4cc5-8caa-1b92d94af7f2" />
+</p>
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Excel Workbench: One-Time Purchase](https://img.shields.io/badge/Excel%20Workbench-One--Time%20Purchase-1E3A8A.svg)
-![Interactive Demo: Free BOQ Web Tool](https://img.shields.io/badge/Web%20Calculator-Free%20in%20Browser-217346.svg)
-![Guarantee: 30-Day Money-Back](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+![Excel Workbench: Paid One-Time License](https://img.shields.io/badge/Excel%20Template-One--Time%20License-1E3A8A.svg)
+![Interactive Demo: Free BOQ Web Calculator](https://img.shields.io/badge/Web%20Calculator-Free%20Browser%20Sandbox-217346.svg)
+![Actively Maintained](https://img.shields.io/badge/Status-Actively%20Maintained%20%26%20Updated-0284C7.svg)
+![Data Privacy: 100% Offline Local Excel](https://img.shields.io/badge/Privacy-100%25%20Local%20Offline%20File-0F766E.svg)
 
-<img width="1425" height="790" alt="Construction Estimating & BOQ Pricing Excel Workbench Dashboard Preview" src="https://github.com/user-attachments/assets/ae9b71b7-b444-4cc5-8caa-1b92d94af7f2" />
+**Turn any raw client Bill of Quantities (BOQ) into a defensible, profit-protected construction bid in minutes — without writing Excel formulas or paying $300+/month for complex estimating software.**
 
-**Stop guessing lump-sum bid prices under tight tender deadlines—and stop losing project margins before construction even begins.** This plug-and-play **Construction Estimating & Bill of Quantities (BOQ) Pricing Excel Workbench** helps contractors, junior estimators, and quantity surveyors turn scattered historical material, labor, equipment, and subcontractor rates into a reusable **Unit Cost & Assembly Library**, price client BOQs in minutes, protect overhead & profit margins, and export **Procore-ready WBS budgets**—with **zero complex formulas to write** and **no enterprise estimating software required**.
+Built specifically for **small-to-midsize contractors, junior estimators, and trade subcontractors** who need Tier-1 estimating discipline in a simple, plug-and-play Excel file. Organize your material, labor, equipment, and subcontractor rates once, map client BOQ line items automatically, separate overhead and risk from real profit, and export clean WBS project budgets ready for site control or Procore import.
 
-> ### Three Ways to Get Started Today
+> ### Start in 60 Seconds: Try the Logic Free or Download the Full Offline Workbench
 >
-> - 📥 **Get the Complete 8-Tab Offline Excel Estimating Workbench (One-Time Purchase · 30-Day No-Questions-Asked Money-Back Guarantee):** [**Download the Full Construction Estimating & BOQ Excel Template (.xlsx) on Theseus Workshop**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README&utm_content=construction-estimating) — unlocked, pre-automated local Excel workbook for unlimited tender bids, reusable cost assembly libraries, parametric margin analysis, and Procore WBS budget exports. **One-time payment, zero recurring SaaS fees, 100% offline privacy.**
-> - 🌐 **Test the Pricing Engine Free in Your Browser (No Signup · No Install):** [**Launch the Free Online Construction Estimating & BOQ Pricing Calculator**](https://hyvoid.github.io/construction-estimating/) to test unit rate assemblies and BOQ-to-assembly mapping on a live scenario.
-> - 🎁 **Want to Inspect an Offline Theseus Workshop Excel File for $0 First?** Grab our [**Free Monthly Construction CVR & Accruals Excel Template ($0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_est_readme_crosslink) to experience our plug-and-play Excel quality offline before upgrading your bidding workflow.
+> - 🌐 **Test the Pricing Logic Right Now (Free · No Signup · Browser Sandbox):** [**Launch the Free Online BOQ Cost Calculator**](https://hyvoid.github.io/construction-estimating/) — ideal for learning how assembly-based estimating works and testing quick unit rates online.
+> - 📥 **Price Real Client Bids Offline (Full 8-Tab Excel Workbench · One-Time Purchase):** [**View Full Features & Get the Production Excel Template (.xlsx) on Theseus Workshop**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) — built for unlimited tenders, permanent local unit-cost libraries, executive margin dashboards, and Procore-ready WBS budget exports. **No subscriptions, 100% local data privacy, and backed by a 30-day money-back guarantee.**
 
 ---
 
-## Stop Margin Leaks Before Day One (How This Pairs With Our Free CVR Template)
+## Why Small Contractors & Beginners Quietly Lose Money on Bids (The 4 Industry Blind Spots)
 
-Most contractors only discover a job is losing money during a **month-end Cost Value Reconciliation (CVR)**—when it is already too late to fix a bad tender price. The real root cause almost always happens **at bidding stage**: guessed lump sums, missed BOQ items, and unseparated overhead or risk.
+Most estimating losses do not happen because someone forgot how to use a calculator. They happen because **informal spreadsheets hide four core laws of construction pricing**.
 
-Together, Theseus Workshop's toolkits cover your complete construction commercial lifecycle without enterprise ERP subscriptions:
+Whether you are pricing your first commercial tender or quoting your fiftieth renovation, here are the exact blind spots that drain contractor profit—and how this workbench fixes each one automatically:
 
-| Project Lifecycle Stage | Core Commercial Question | Theseus Workshop Toolkit |
+| Beginner Blind Spot (What Usually Happens) | The Underlying Industry Reality | How This Toolkit Solves It Automatically |
 |---|---|---|
-| **1. Pre-Construction & Bidding *(This Workbook)*** | *"What is our true direct cost, safe tender sell price, and resource budget before we bid?"* | **Construction Estimating & BOQ Pricing Workbench** *(One-Time Purchase)* |
-| **2. Active Site Delivery & Cash Flow** | *"Are we on budget by Cost Code, properly billed (SOV/retainage), and cash-positive?"* | [Construction Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management-excel) *(One-Time Purchase)* |
-| **3. Month-End Profit Reality Audit** | *"After unbilled site accruals and disputed variations, what is our real forecast profit (EAC)?"* | [Free Monthly Construction CVR & Accruals Template](https://github.com/HyVoid/construction-cvr-accruals-excel-template) *(Free · $0+ PWYW)* |
+| **1. Quoting "gut-feel" lump-sum rates** | A single flat price per sq m hides whether concrete, crew hours, equipment, or subcontracts are eating your margin when market prices shift. | **Resource-Based Assembly Library:** Breaks every work activity into transparent Material, Labor, Equipment, and Subcontract cost drivers. |
+| **2. Treating every tender as a brand-new spreadsheet** | Small teams burn 60%–80% of bid prep time rebuilding the same formulas and hunting through old folders for last year's rates. | **Reusable Cost & Assembly Database:** Save proven cost recipes once and link them to any client's BOQ format without reformatting or broken `VLOOKUP`s. |
+| **3. Mixing overhead, risk, and profit into one flat markup** | Adding a random "15% on top" often forgets site overhead or contingency—turning a bid that looks profitable on paper into a cash-flow loss on site. | **Parametric Margin & Risk Engine:** Separates Direct Cost, Site Overhead, Risk Contingency, and Target Margin into centralized, adjustable controls. |
+| **4. Winning the bid, then losing control on site** | Client tender rates are composite selling prices, not job-site budgets. Without breaking them back into resource buckets, site teams fly blind. | **Automated WBS Budget Decomposition:** Expands composite BOQ estimates back into Material, Labor, Equipment, and Subcontract budgets ready for job-cost tracking or Procore. |
 
 ---
 
-## Construction Estimating & BOQ Bidding: Pain Points vs. Automated Solutions
+## See the Industry Logic in Action: Pricing a $1,000\text{ m}^2$ Concrete Slab
 
-Whether you are pricing your first residential tender or managing dozens of commercial RFPs during peak bid season, ad-hoc spreadsheets create silent profit leaks. Here is how this **construction estimating & BOQ pricing workbench** turns bidding stress into immediate commercial clarity:
+You do not need a quantity surveying degree to price like a seasoned commercial estimator. Walk through this real-world example to see the exact difference between **guessing a rate** and **engineering a profitable bid**.
 
-| Bidding Pain Point (What Goes Wrong) | High-Risk Blind Spot | How This Workbench Solves It (Automated Output) |
-|---|---|---|
-| **Guessing composite unit rates** | Unexplained lump-sum prices hide whether materials, labor, equipment, or subcontractors are eating your profit. | **Assembly-Level Unit Cost Breakdown:** Decomposes every work activity into transparent material, labor, equipment, and subcontract cost drivers. |
-| **Missed or unpriced BOQ line items** | Under 48-hour tender deadlines, unmapped client items slip through the cracks and trigger instant job-site losses. | **Real-Time BOQ-to-Assembly Coverage Tracking:** Automatically flags priced vs. unmapped client items (`Waiting for Mapping...`) before submission. |
-| **Hidden direct cost exposure** | Small jumps in concrete, rebar, or crew rates wipe out margins silently across hundreds of BOQ rows. | **Component-Level Direct Cost Visibility:** Rolls up exposure across underlying resources so you see your biggest cost drivers in seconds. |
-| **Confusing markup, overhead, and profit** | Applying one flat percentage inconsistently causes underbidding on risky scopes or overpricing competitive tenders. | **Parametric Tender Pricing & Margin Engine:** Separates direct costs, site overhead, risk contingency, and target margin into clean adjustable controls. |
-| **Painful bid-to-budget handover** | Winning a contract means spending days retyping bid estimates into accounting cost codes and field budgets. | **Automated WBS & Cost Category Export:** Expands assembly totals back into Material, Labor, Equipment, and Subcontract budgets ready for Procore WBS import. |
-| **Rebuilding every tender from scratch** | Valuable historical pricing dies inside old project folders instead of making your next bid faster and sharper. | **Reusable Construction Assembly Library:** Saves vetted unit rate recipes locally so every completed tender compounds your estimating speed. |
+**The Client Request:** Your client sends a BOQ containing Item `1.1` — *150 mm Reinforced Concrete Slab*, Quantity: **$1,000\text{ m}^2$**.
+Your company settings are: **Overhead = 10%**, **Risk Contingency = 5%**, **Target Margin Markup = 12%**.
 
----
+### Step A: Build the Transparent Direct Cost (Assembly Level)
+Instead of guessing "$90 per square meter," the workbook pulls five standardized resource rates from your local Cost Library:
 
-## Spreadsheet Preview
+| Cost Component | Resource Usage (per $\text{m}^2$) | Unit Rate | Direct Cost (per $\text{m}^2$) | Total Project Direct Budget ($1,000\text{ m}^2$) |
+|---|---:|---:|---:|---:|
+| Concrete (Material) | $0.15\text{ m}^3$ | USD 150.00 / $\text{m}^3$ | USD 22.50 | USD 22,500.00 |
+| Reinforcement Steel (Material) | $0.012\text{ t}$ | USD 1,200.00 / t | USD 14.40 | USD 14,400.00 |
+| Formwork (Material / System) | $1.00\text{ m}^2$ | USD 18.00 / $\text{m}^2$ | USD 18.00 | USD 18,000.00 |
+| Crew Labor (Labor) | $0.35\text{ hr}$ | USD 35.00 / hr | USD 12.25 | USD 12,250.00 |
+| Concrete Pumping (Equipment/Sub) | $0.15\text{ m}^3$ | USD 25.00 / $\text{m}^3$ | USD 3.75 | USD 3,750.00 |
+| **Assembly Base Direct Cost** | | | **USD 70.90 / $\text{m}^2$** | **USD 70,900.00** |
 
-Want to inspect all 8 tabs, the rebar BBS engine, and the cost dashboard before downloading? Preview the workbook directly in Google Sheets:
+### Step B: Separate Indirect Costs, Risk & Profit (Commercial Level)
+Next, the Estimate Engine applies your commercial rules cleanly in sequence:
 
-**[View Live Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1k5xMOlplS5BAKB8cu1EJhDFR-Xp8MJtK/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+| Pricing Layer | Formula Logic | Project Total | Per $\text{m}^2$ Equivalent | What This Tells You |
+|---|---|---:|---:|---|
+| **1. Direct Construction Cost** | $1,000 \times 70.90$ | USD 70,900.00 | USD 70.90 | Hard job-site cost to build the slab |
+| **2. Site & Company Overhead (10%)** | $70,900 \times 10\%$ | USD 7,090.00 | USD 7.09 | Supervision, insurance, office support |
+| **3. Risk Contingency (5%)** | $70,900 \times 5\%$ | USD 3,545.00 | USD 3.55 | Buffer for waste, weather, or price swings |
+| **Break-Even Subtotal** | Direct + Overhead + Risk | **USD 81,535.00** | **USD 81.54** | **Your walk-away floor (zero profit)** |
+| **4. Commercial Margin (12%)** | $81,535 \times 12\%$ | USD 9,784.20 | USD 9.78 | Planned profit on this line item |
+| **Final Tender Selling Price** | Subtotal + Margin | **USD 91,319.20** | **USD 91.32** | **What you submit on the client BOQ** |
 
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` warnings due to dynamic-array formula differences between Google Sheets and Microsoft Excel. These are preview-only artifacts and do not occur in the downloaded `.xlsx` file when opened in Microsoft Excel.
-
----
-
-## Quick Start Workflow: Go From Raw Client BOQ to Winning Bid in 4 Simple Steps
-
-You do not need to be an Excel wizard or a senior cost engineer to produce an audit-ready tender bid. Every lookup rule, assembly rollup, and dynamic array formula is already built—**you do not even need to double-click to drag formulas down.**
-
-### Step 1: Set Your Commercial Pricing Rules Once (`01_Settings`)
-Enter your target **Overhead %**, **Risk Contingency %**, and **Target Margin %** in one central control sheet. Want to test a sharper price to beat competitors? Change one number and watch every BOQ line item recalculate instantly.
-
-### Step 2: Copy-Paste Your Client Bill of Quantities (`04_Tender_Import`)
-Drop the client's tender schedule directly into the BOQ input table using four standard columns: **Client Item Number**, **BOQ Description**, **Tender Quantity**, and **Unit of Measurement**—preserving the client's original numbering intact.
-
-### Step 3: Map Standardized Cost Assemblies (`05_Tender_Mapping`)
-Select the matching internal **Assembly ID** for each BOQ row. The built-in pricing engine (`06_Estimate_Engine`) automatically pulls material, labor, equipment, and subcontract rates from your library, calculates direct construction cost, and applies your overhead, risk, and margin rules—**zero VLOOKUP debugging.**
-
-### Step 4: Inspect Your Margin & Export Procore-Ready WBS Budgets (`07` & `08`)
-Open **`08_Tender_Dashboard`** to verify your exact walk-away price, cost composition, and gross profit before submitting the bid. Once you win the job, open **`07_Procore_Export`** to hand off clean resource-level budgets (WBS Code, Cost Code, Cost Category, Original Budget) straight to your site and accounting teams.
+### Why This Changes How You Bid Forever
+In less than a minute, you gain three executive-level insights that manual sheets never show:
+1. **Instant Negotiation Confidence:** If the client asks for a discount, you know immediately that anything below **USD 81.54 / $\text{m}^2$** loses cash.
+2. **Supplier Leverage:** Concrete and formwork represent **57%** of your direct cost—so negotiating 5% off those two quotes boosts profit immediately.
+3. **Zero Post-Award Rework:** The day you win the job, the workbook already has your **USD 70,900** resource budget split cleanly into Material, Labor, and Equipment codes.
 
 ---
 
-## Free Online Web Calculator vs. Full Offline Excel Workbench
+## Plug-and-Play Workflow: From Raw Client BOQ to Bid Submission in 4 Steps
 
-The [**Free Online Construction BOQ Web Calculator**](https://hyvoid.github.io/construction-estimating/) is ideal for a 2-minute sandbox test in your browser. When you are ready to price real client tenders, protect your proprietary unit rates offline, and build a permanent company cost library, move to the full local Excel system:
+Designed for speed and zero Excel frustration. Every dynamic lookup, auto-rollup, and budget split is already wired inside the workbook—**you never have to write formulas or drag cells down.**
 
-| Feature | Free Online Web Calculator | **Full 8-Tab Local Excel Workbench (One-Time Purchase)** |
-|---|---|---|
-| **Best For** | Quick browser testing & learning assembly pricing logic | Pricing real commercial/residential tenders & handing off project budgets |
-| **Complete 8-Tab Automated Engine** | Interactive demo calculator only | Settings, Cost Library, Assembly Factory, BOQ Import, Mapping, Engine, Procore Export & Dashboard |
-| **Permanent Reusable Cost Library** | Resets in browser | **Save locally & compound forever** across unlimited bids—zero seat limits |
-| **Procore-Ready WBS Budget Export** | Not included | **Automated component-level decomposition** into M/L/E/S cost categories |
-| **Data Privacy & Competitive Edge** | Browser session | **100% offline `.xlsx` file**—your vendor quotes and margins never touch the cloud |
-| **Cost Model** | Free preview | **Small one-time payment** vs. $300+/month enterprise estimating SaaS subscriptions |
-| **Risk-Free Evaluation** | — | Backed by a **30-day no-questions-asked money-back guarantee** |
-
-> **Ready to quote faster, protect your margins, and keep your cost database 100% offline?**
-> 👉 [**Get the Complete Construction Estimating & BOQ Excel Workbench (One-Time Purchase · 30-Day Guarantee)**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README&utm_content=construction-estimating)
+1. **Set Your Commercial Rules (`01_Settings`):** Enter your project Overhead %, Risk %, and Target Margin %. Need to test a tighter bid to beat a competitor? Adjust one cell and watch the entire tender recalculate instantly.
+2. **Paste the Client's BOQ (`04_Tender_Import`):** Copy and paste four standard columns straight from the client's spreadsheet: *Item Number, Description, Quantity,* and *Unit*. Your client's original numbering stays 100% intact.
+3. **Assign Standardized Assemblies (`05_Tender_Mapping`):** Pick the matching internal `Assembly ID` for each BOQ row. Unmapped items are automatically flagged as `"Waiting for Mapping..."` so nothing accidentally slips through unpriced.
+4. **Review Margin Dashboard & Export Budgets (`08_Tender_Dashboard` & `07_Procore_Export`):** Audit your total bid price, gross margin, and material/labor/equipment mix on a clean executive dashboard—then export the resource-level WBS budget when you win the contract.
 
 ---
 
-## Who This Construction Estimating Excel Workbench Is Built For
+## Choosing Your Setup: Free Web Sandbox vs. Offline Excel Workbench vs. Enterprise SaaS
 
-Built for hands-on construction professionals who want **sharp, defensible bids in minutes** without enterprise software complexity or $3,000+/year subscription fees:
+We built the **Free Web Calculator** so you can verify the estimating logic risk-free before spending a dollar. When you are ready to run live tenders and build your own private company pricing database, the **Offline Excel Workbench** gives you 90% of enterprise estimating discipline at a tiny fraction of the cost:
 
-- **Small & Mid-Sized General Contractors (GC Bid Sheet Template):** Price residential, renovation, and commercial tenders faster using a repeatable unit cost library instead of reinventing spreadsheets for every RFP.
-- **Junior Estimators & First-Time Bidders (Beginner Construction Estimating Tool):** Eliminate formula errors and produce senior-level assembly bids immediately with a guided, pre-built Excel engine.
-- **Quantity Surveyors (QS) & Cost Consultants (BOQ Pricing & Tender Analysis Workbench):** Map diverse client BOQ formats to standardized internal assemblies, audit direct cost drivers, and run sensitivity checks on overhead and risk.
-- **Specialty Subcontractors — Concrete, MEP, Drywall & Civil (Trade Unit Rate Calculator):** Build reusable crew-and-material assemblies (e.g., 150 mm concrete slab, framing packages, piping runs) so quoting recurring scopes takes minutes instead of hours.
-- **Preconstruction Managers & Project Controls Teams (Procore Budget Import Workflow):** Bridge tender estimating and active field cost control by converting composite BOQ bids into structured WBS cost codes and resource budgets automatically.
-- **Freelance Estimators & Construction Analysts (Offline Estimating Software Alternative):** Deliver clean, transparent bid breakdowns from a portable local `.xlsx` file with zero software lock-in.
+| Feature & Workflow Need | Free Online Web Calculator | **Offline Excel Workbench (Theseus Workshop)** | Enterprise Estimating SaaS ($300+/mo) |
+|---|---|---|---|
+| **Best Used For** | Testing assembly logic & quick one-off practice | **Daily real-world tenders, SME contractors & reusable cost libraries** | Large Tier-1 firms with dedicated estimating departments |
+| **Save Your Own Reusable Cost & Assembly Library** | Session only | **Permanent local `.xlsx` company asset** | Cloud subscription required |
+| **Handle Full Client BOQs (100s–1,000s of rows)** | Limited quick-test view | **Full automated BOQ import, coverage tracking & rollup** | Yes (steep learning curve) |
+| **Executive Margin & Cost-Mix Dashboard** | Summary preview | **Complete visual commercial review dashboard** | Yes |
+| **Procore-Ready WBS Budget Decomposition** | — | **Automated resource-level budget export included** | Often requires paid add-on |
+| **Data Privacy (Subcontractor Quotes & Margins)** | Browser local session | **100% offline on your own computer (zero cloud risk)** | Stored on vendor servers |
+| **Pricing Model** | **$0 Free** | **Low One-Time Purchase (No Recurring Fees)** | $3,000–$10,000+ / year |
 
----
-
-## High-Intent Bidding Scenarios: When You Need This Workbench Right Now
-
-- **Tight 48-Hour Tender Deadlines:** A client emails an unfamiliar 200-line BOQ spreadsheet due in two days, and you need to price it accurately without starting from a blank worksheet.
-- **Turning Scattered Quotes Into a Real Cost Library:** You have material prices and subcontractor quotes buried across old job folders and want a simple, permanent company unit-rate database.
-- **Audit-Ready Commercial Sign-Offs:** Before submitting a bid, directors or lenders want to see exact direct cost vs. overhead, risk contingency, and net margin—not a single guessed lump sum.
-- **Clean Bid-to-Site Handover:** You won the bid and need to break composite tender rates back into labor, material, equipment, and subcontract budgets for Procore or job-cost tracking.
-
-*Scope Note:* This workbench is an agile estimating and commercial decision engine—not a 3D BIM quantity takeoff tool or full ERP. It picks up right where your quantity takeoff ends and turns raw quantities into winning, profitable bids.
+> 👉 **Ready to save hours on your next tender?** [**Explore the Full Offline Excel Estimating Workbench on Theseus Workshop**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) *(One-time payment · Instant `.xlsx` download · 30-day no-questions-asked refund guarantee)*
+>
+> 🌐 **Still exploring?** [**Test the Free Browser Calculator First**](https://hyvoid.github.io/construction-estimating/)
 
 ---
 
-## Legacy Spreadsheets vs. Automated BOQ Estimating Workbench
+## Who This Toolkit Is Built For (And When You Need It Today)
 
-| Operational Estimating Challenge | Manual Excel Spreadsheets (High Underbidding Risk) | **Construction Estimating & BOQ Workbench (Automated Solution)** |
-|---|---|---|
-| **Historical Unit Rate Consistency** | Similar items get priced differently across bids due to guesses and outdated copy-pasted files. | **Standardized Assembly Library:** Reuses validated material, labor, equipment, and subcontract usage factors every time. |
-| **Composite Unit Rate Transparency** | Opaque lump-sum rates hide crew productivity and vendor price jumps. | **Full Resource Cost Visibility:** Every assembly preserves exact component drivers and unit cost contributions. |
-| **Client BOQ Format Normalization** | Different client numbering forces hours of manual reformatting and broken `VLOOKUP` links. | **Automated BOQ-to-Assembly Mapping:** Keeps client numbering intact while linking cleanly to internal assemblies. |
-| **Overhead, Risk & Margin Control** | Markup % is buried in scattered cell formulas, causing costly last-minute revision mistakes. | **Centralized Parametric Pricing Engine:** Adjust overhead, risk, or margin in one cell for instant bid-wide recalculation. |
-| **Tender-to-Budget Handover (WBS)** | PMs spend days splitting winning totals into CSI/WBS cost codes manually. | **Automated Cost Decomposition Export:** Expands assembly estimates into Procore-ready WBS items and M/L/E/S budgets. |
-| **Company Estimating Asset Retention** | Estimating know-how disappears into old folders or leaves when staff turn over. | **Reusable Local Cost Database:** Every vetted assembly stays saved locally as a compounding company asset. |
+This workbook is engineered for practitioners who want **fast, reliable commercial clarity without software bloat**:
 
----
+- **Small & Mid-Sized General Contractors:** Standardize commercial, residential, and renovation bidding across your team instead of starting from a blank sheet on every RFP.
+- **Junior Estimators & First-Time Bidders:** Avoid career-limiting formula errors and immediately deliver structured, audit-ready bid breakdowns that impress project directors and clients.
+- **Specialty Trade Subcontractors (Concrete, MEP, Drywall, Civil):** Build repeatable trade assemblies so quoting recurring scopes takes 15 minutes instead of an entire evening.
+- **Quantity Surveyors & Freelance Estimators:** Map inconsistent client BOQ formats to a clean internal rate library, run fast margin sensitivity tests, and deliver transparent reports from a portable local `.xlsx` file.
+- **Preconstruction & Project Controls Teams:** Eliminate the painful post-award handover by converting lump-sum tender rates directly into structured WBS cost codes and M/L/E/S resource budgets.
 
-## The Business Logic & Methodology: Fixing 4 Hidden Bidding Blind Spots
+**High-Intent Moments Where This Tool Pays for Itself on Day 1:**
+- A client emails an unfamiliar 200-line BOQ due in 48 hours during peak bid season.
+- Your historical supplier quotes and labor rates are trapped across messy old project folders.
+- A lender, partner, or client asks to see the real cost vs. markup breakdown behind your quote.
+- You just won a job and need to turn your winning tender into a field budget immediately.
 
-You do not need a quantity surveying degree to price jobs safely. This workbook automates four proven cost-engineering rules so even beginners avoid the bidding traps that quietly drain profits:
-
-1. **Blind Spot: Pricing With "Gut-Feel" Lump Sums → Solved by *Resource-Based Costing*:** Separating every task into **Materials, Labor, Equipment, and Subcontractors** shows immediately what happens when concrete jumps 12% or crew rates rise—so you negotiate smarter and protect your bottom line.
-2. **Blind Spot: Treating Every Tender as a One-Off → Solved by *Assembly-Based Estimating*:** Packaging recurring resource ratios into reusable **Construction Assemblies** cuts repetitive estimating work by 60%–80%, making every new bid faster and more consistent than the last.
-3. **Blind Spot: Mixing Up Cost, Risk, and Profit → Solved by *Parametric Tender Pricing*:** Keeping **Direct Cost**, **Overhead**, **Risk Contingency**, and **Target Margin** in separate controls lets you run instant "what-if" scenarios and know your exact walk-away price before bidding.
-4. **Blind Spot: The Bid-to-Budget Disconnect → Solved by *Automated Cost Decomposition*:** Automatically breaking winning BOQ items back into M/L/E/S resource budgets connects **winning the bid** directly to **controlling field cash flow and month-end CVR** from day one.
+*Scope Note:* This is an agile estimating and commercial decision workbench. It picks up right after your quantity takeoff (drawings/BIM) ends and turns raw quantities into winning bids and structured budgets—without trying to replace heavy 3D BIM takeoff tools or full accounting ERPs.
 
 ---
 
-## Why I Built This Reusable Construction Bid System
+## 3 Expensive Estimating Traps (Even Experienced Bidders Miss These)
 
-Most construction teams already possess valuable historical pricing data from past jobs—the real problem is that old quotes are not automatically reusable estimating knowledge. A finished job holds hundreds of vendor invoices and crew rates, while every new tender arrives as a client-specific BOQ with completely different descriptions and numbering.
+Understanding these three classic pitfalls is what separates profitable contractors from busy contractors who wonder where their cash went at year-end.
 
-Without a clean bridge between those two worlds, teams fall back into repetitive manual spreadsheets, opaque composite rates, and painful post-award budget rework.
-
-I built this workbook around one practical principle: **separate reusable construction cost assemblies from project-specific BOQ sheets, automate all matching and margin math in the background, and let contractors focus on winning profitable work instead of fighting Excel formulas.**
-
----
-
-## About Theseus Workshop — Lightweight Offline Excel Decision Toolkits
-
-**Theseus Workshop** builds affordable, offline-first Excel decision workbenches for hands-on contractors, estimators, QS teams, and business operators who want **executive-grade analytical clarity without bloated SaaS subscriptions**.
-
-- 📥 [**Get This Complete Construction Estimating & BOQ Excel Workbench (One-Time Purchase · 30-Day Guarantee)**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README&utm_content=construction-estimating)
-- 🎁 [**Try Our Free Flagship Starter: Monthly Construction CVR & Accruals Excel Template ($0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_est_readme_crosslink)
-- 🧰 [**Browse All Plug-and-Play Excel Toolkits at Theseus Workshop (theseusworkshop.com)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
-
----
-
-## Technical Details
+### Trap 1: Reusing a Historical Composite Rate Without Checking Its Components
+- **The Mistake:** Seeing "Concrete Slab — USD 70.90/$\text{m}^2$" from last year's job and copying it straight into a new tender.
+- **Why It Fails:** A composite rate hides five separate assumptions (thickness, rebar ratio, formwork complexity, crew productivity, pumping). If the new slab requires heavier rebar or harder site access, copying the old lump sum silently wipes out your profit.
+- **The Fix:** Store rates as transparent **Assemblies** so you can verify and adjust specific usage factors in seconds while keeping your unit cost library updated centrally.
 
 <details>
-<summary><strong>For technical reviewers, Excel practitioners, and construction estimating collaborators (8-Sheet Architecture, 3 Bidding Traps, Worked Example, Dynamic-Array Formulas & Validation Rules)</strong></summary>
+<summary>View Calculation Logic — Assembly Component Rollup</summary>
 
-### Workbook Architecture
+For each component inside an assembly:
+$$\text{Extended Cost} = \text{Usage Factor} \times \text{Component Unit Rate}$$
 
-The workbook is organized around a controlled data flow:
+The assembly direct unit cost is the sum of its components:
+$$\text{Assembly Base Rate} = \sum \text{Extended Cost}$$
 
-**System Configuration → Cost Library → Assembly Library → Tender Mapping → Estimate Engine → Outputs**
+```excel
+=XLOOKUP(
+    C2:INDEX(C:C,COUNTA(C:C)),
+    '02_Cost_Library'!A2:A10000,
+    '02_Cost_Library'!H2:H10000,
+    0
+)
+```
 
-The architecture separates source data, reusable estimating logic, project-specific mapping, pricing calculations, and downstream reporting.
+</details>
+
+### Trap 2: Applying Profit Margin to Direct Cost Only (Forgetting Overhead & Risk Base)
+- **The Mistake:** Taking Direct Cost (USD 70,900) and adding Overhead (10%), Risk (5%), and Margin (12%) all on the exact same base cost ($70,900 \times 27\% = 19,143$), yielding **USD 90,043**.
+- **Why It Fails:** Overhead and risk are real project costs that tie up your capital and supervision. Under sequential commercial pricing, your target margin should be earned on the full cost base (Direct + Overhead + Risk = USD 81,535), yielding **USD 91,319.20**. On a single line item that is **USD 1,276** left on the table; across a USD 1M tender, that silent math error costs over **USD 18,000** in lost profit.
+- **The Fix:** Separate Direct Cost, Overhead, Risk, and Margin cleanly into sequential formula layers driven by `01_Settings`.
+
+<details>
+<summary>View Calculation Logic — Sequential Commercial Pricing</summary>
+
+$$\text{Sell Price} = \text{Direct Cost} \times (1 + \text{Overhead Rate} + \text{Risk Rate}) \times (1 + \text{Margin Rate})$$
+
+```excel
+Overhead Amount      = Base Cost Total * Overhead Rate
+Risk Allowance       = Base Cost Total * Risk Rate
+Subtotal Before Margin = Base Cost Total + Overhead Amount + Risk Allowance
+Margin Amount        = Subtotal Before Margin * Margin Rate
+Final Sell Price     = Subtotal Before Margin + Margin Amount
+```
+
+*Note:* This sequential model applies the configured margin rate as a markup on the pre-margin subtotal (not as a divisor on final revenue), keeping commercial adjustments intuitive and auditable.
+
+</details>
+
+### Trap 3: Handing the Tender Selling Price to the Site Team as a Project Budget
+- **The Mistake:** Exporting the final composite selling rate (USD 91.32/$\text{m}^2$) straight into job-cost tracking after winning a bid.
+- **Why It Fails:** First, giving site teams the selling price hides your profit buffer inside their spending budget. Second, a composite slab rate cannot tell you whether you are overspending on concrete deliveries or labor hours.
+- **The Fix:** Automatically strip away commercial markups and explode every mapped BOQ assembly back into **Direct Resource Budgets** categorized by Material (`M`), Labor (`L`), Equipment (`E`), and Subcontract (`S`).
+
+<details>
+<summary>View Calculation Logic — Component-Level Budget Explosion</summary>
+
+For each component belonging to a mapped BOQ item:
+$$\text{Component Budget} = \text{Tender Quantity} \times \text{Usage Factor} \times \text{Component Unit Rate}$$
+
+| Cost Category | Standard Export Code |
+|---|---|
+| Material | `M` |
+| Labor | `L` |
+| Equipment | `E` |
+| Subcontract | `S` |
+
+</details>
+
+---
+
+## Technical Architecture & Formula Documentation
+
+<details>
+<summary><strong>Click to expand:</strong> 8-Tab Workbook Architecture, Data Flow, Excel 365 Formulas & Data Validation Rules (For Technical Reviewers & Excel Practitioners)</summary>
+
+### 1. Workbook Architecture & Controlled Data Flow
+
+The workbook separates master cost data, reusable estimating logic, project-specific BOQ inputs, pricing rules, and executive outputs across 8 structured tabs:
+
+**`01_Settings` $\rightarrow$ `02_Cost_Library` $\rightarrow$ `03_Assembly_Library` $\rightarrow$ `05_Tender_Mapping` $\rightarrow$ `06_Estimate_Engine` / `07_Procore_Export` $\rightarrow$ `08_Tender_Dashboard`**
 
 | Sheet | Module | Primary Responsibility | Data Role |
 |---|---|---|---|
-| `01_Settings` | System Configuration | Maintains overhead, risk, and margin parameters. | Manual input |
-| `02_Cost_Library` | Standard Cost Database | Stores standardized material, labor, equipment, and subcontract rates. | Manual input + calculated total |
-| `03_Assembly_Library` | Assembly Factory | Combines cost codes and usage factors into reusable construction assemblies. | Manual input + calculated component data |
-| `04_Tender_Import` | BOQ Input | Preserves the client's original BOQ item numbers, descriptions, quantities, and units. | Manual input |
-| `05_Tender_Mapping` | BOQ-to-Assembly Mapping | Connects client tender items to internal Assembly IDs. | Imported data + manual assignment + calculated rates |
-| `06_Estimate_Engine` | Pricing Engine | Calculates direct costs, overhead, risk allowance, margin, and selling prices. | Formula-generated |
-| `07_Procore_Export` | Budget Export | Expands assembly components into cost-code and cost-category budget records. | Formula-generated |
-| `08_Tender_Dashboard` | Decision Dashboard | Presents tender totals, gross margin, and cost composition. | Reporting output |
-
-#### Data Flow
+| `01_Settings` | System Configuration | Centralizes overhead, risk contingency, and margin parameters. | Manual input |
+| `02_Cost_Library` | Standard Cost Database | Stores standardized material, labor, equipment, and subcontract unit rates. | Manual input + calculated base rate |
+| `03_Assembly_Library` | Assembly Factory | Combines Cost Codes and usage factors into reusable construction assemblies. | Manual input + dynamic component lookup |
+| `04_Tender_Import` | Client BOQ Input | Preserves the client's original BOQ item numbers, descriptions, quantities, and units. | Manual paste input |
+| `05_Tender_Mapping` | BOQ-to-Assembly Bridge | Links client tender rows to internal Assembly IDs and flags unmapped items. | Dynamic import + selection + rollup |
+| `06_Estimate_Engine` | Commercial Pricing Engine | Computes direct costs, overhead, risk allowance, margin, and unit selling rates. | 100% formula-driven |
+| `07_Procore_Export` | WBS Budget Decomposition | Expands mapped assemblies into Cost Code and M/L/E/S budget lines. | 100% formula-driven |
+| `08_Tender_Dashboard` | Executive Decision View | Displays total tender value, direct cost exposure, margin %, and resource mix. | Automated reporting layer |
 
 ```text
 01_Settings
@@ -210,458 +244,181 @@ The architecture separates source data, reusable estimating logic, project-speci
 06_Estimate_Engine     07_Procore_Export
      │                      │
      ▼                      ▼
-08_Tender_Dashboard    Procore Budget Import
+08_Tender_Dashboard    Procore / Job-Cost Budget Import
 ```
 
-#### Architecture Principles
+### 2. Core Data Model Distinction
 
-1. **Separate standard costs from project-specific quantities:** The Cost Library stores reusable unit rates; Tender Import stores client-specific BOQ quantities, bridged via the Assembly Library and Tender Mapping layers.
-2. **Use assemblies as the estimating interface:** A construction activity is represented by an Assembly ID containing multiple underlying cost components and usage factors.
-3. **Keep pricing assumptions centralized:** `01_Settings` acts as the single control point for overhead, risk, and margin parameters.
-4. **Preserve component-level cost traceability:** `06_Estimate_Engine` calculates tender sell prices, while `07_Procore_Export` reconstructs underlying component direct costs rather than exporting composite assembly rates.
-5. **Separate estimating outputs from source data:** Dashboards and exports consume calculated results without requiring manual restructuring of source records.
-
-#### Dependency and Validation Flow
-
-| Stage | Dependency | Validation Focus |
+| Data Level | Key Identifier | Role in the System |
 |---|---|---|
-| Cost Library | Unique Cost Codes | Duplicate codes, missing descriptions, invalid rates |
-| Assembly Library | Existing Cost Codes | Unknown component codes, missing usage factors |
-| Tender Import | Client BOQ | Missing item numbers, descriptions, quantities, and units |
-| Tender Mapping | Valid Assembly IDs | Unmapped BOQ items and invalid assembly assignments |
-| Estimate Engine | Mapping + Settings | Missing mappings, invalid pricing parameters, zero quantities |
-| Procore Export | Mapped assemblies + cost library | Cost code consistency and cost category classification |
-| Dashboard | Completed estimate | Reconciliation of totals and cost composition |
+| **Component Level** | `Cost Code` | Standardized unit rate of one underlying resource (Material, Labor, Equipment, or Subcontract). |
+| **Assembly Level** | `Assembly ID` | A reusable construction work package combining multiple Cost Codes and their usage ratios per output unit. |
 
-### Important Data Model Distinction
+### 3. Reference Formula Blueprint (Excel 365 Dynamic Arrays)
 
-| Level | Object | Meaning |
-|---|---|---|
-| Component level | Cost Code | The standardized cost of one material, labor, equipment, or subcontract resource. |
-| Assembly level | Assembly ID | A reusable construction activity made up of multiple cost components and usage factors. |
+The production workbook leverages modern Excel 365 dynamic array functions (`LET`, `FILTER`, `XLOOKUP`, `MAP`, `LAMBDA`, `REDUCE`, `HSTACK`, `VSTACK`) so rows expand automatically without manual formula dragging.
 
-Illustrative Assembly Example (150 mm Reinforced Concrete Slab):
-
-| Component | Usage per $\text{m}^2$ | Unit Rate | Extended Cost |
-|---|---:|---:|---:|
-| Concrete | $0.15\text{ m}^3$ | $150.00 / $\text{m}^3$ | $22.50 |
-| Reinforcement | $0.012\text{ t}$ | $1,200.00 / t | $14.40 |
-| Formwork | $1.00\text{ m}^2$ | $18.00 / $\text{m}^2$ | $18.00 |
-| Labor | $0.35\text{ hr}$ | $35.00 / hr | $12.25 |
-| Pumping | $0.15\text{ m}^3$ | $25.00 / $\text{m}^3$ | $3.75 |
-| **Assembly Direct Cost** | | | **$70.90 / $\text{m}^2$** |
-
-*Illustrative assembly example. Actual rates and consumption factors must be established from project specifications, historical records, and local market conditions.*
-
----
-
-### Three Traps That Catch Even Experienced Construction Estimators
-
-#### Trap 1: Treating an Assembly Rate as a Direct Resource Cost
-
-**The decision:** Reuse a historical unit rate for a new tender item.
-
-**The hidden problem:** The historical rate is a composite construction assembly, not an individual resource price. Material quantities, labor requirements, equipment consumption, and subcontract contributions may differ under the new specification.
-
-| Approach | Estimating Result |
-|---|---|
-| Incorrect | Apply the historical $70.90/$\text{m}^2$ rate without checking its composition. |
-| Corrected | Review concrete, reinforcement, formwork, labor, and pumping quantities against the new specification before reusing. |
-
-<details>
-<summary>Calculation Reference — Assembly Component Cost</summary>
-
-```excel
-Extended Cost = Usage Factor * Component Unit Rate
-Assembly Base Rate = SUM(Extended Cost)
-```
-
-Component rate lookup from `02_Cost_Library`:
-
-```excel
-=XLOOKUP(
-    C2:INDEX(C:C,COUNTA(C:C)),
-    '02_Cost_Library'!A2:A10000,
-    '02_Cost_Library'!H2:H10000,
-    0
-)
-```
-
-</details>
-
-#### Trap 2: Confusing Markup with Profit Margin
-
-**The decision:** Increase direct construction cost by one percentage and assume the resulting amount represents intended profit.
-
-**The hidden problem:** Overhead, risk allowance, and margin are distinct pricing components. Applying margin to the wrong cost base changes the final selling price.
-
-Assume Direct Cost = $70,900, Overhead = 10%, Risk = 5%, Target Margin = 12%:
-
-| Calculation | Amount |
-|---|---:|
-| Direct cost | $70,900.00 |
-| Overhead (10% of direct cost) | $7,090.00 |
-| Risk allowance (5% of direct cost) | $3,545.00 |
-| Subtotal before margin | $81,535.00 |
-| Margin (12% of subtotal) | $9,784.20 |
-| **Final selling price** | **$91,319.20** |
-
-<details>
-<summary>Calculation Reference — Tender Pricing</summary>
-
-```excel
-Overhead Amount = Base Cost Total * Overhead Rate
-Risk Allowance = Base Cost Total * Risk Rate
-Subtotal Before Margin = Base Cost Total + Overhead Amount + Risk Allowance
-Margin Amount = Subtotal Before Margin * Margin Rate
-Final Sell Price = Subtotal Before Margin + Margin Amount
-```
-
-Expressed mathematically:
-
-$$\text{SellPrice} = \text{DirectCost} \times (1 + \text{OverheadRate} + \text{RiskRate}) \times (1 + \text{MarginRate})$$
-
-*Note: This is a sequential markup model; the margin amount is applied to the pre-margin subtotal rather than expressed directly as gross margin on final revenue.*
-
-</details>
-
-#### Trap 3: Exporting Composite Assembly Costs Instead of Project Cost Components
-
-**The decision:** Transfer the final composite assembly rate directly into the project budget.
-
-**The hidden problem:** A composite rate is useful for tendering, but loses the resource-level separation (concrete, steel, formwork, labor, pumping) needed for job-cost tracking.
-
-For $1,000\text{ m}^2$ of slab work, component-level original budgets should be:
-
-| Cost Component | Original Budget |
-|---|---:|
-| Concrete | $22,500.00 |
-| Reinforcement | $14,400.00 |
-| Formwork | $18,000.00 |
-| Labor | $12,250.00 |
-| Pumping | $3,750.00 |
-| **Total** | **$70,900.00** |
-
-<details>
-<summary>Calculation Reference — Component-Level Budget Export</summary>
-
-```excel
-Component Budget = Tender Quantity * Usage Factor * Component Unit Rate
-```
-
-Intended Cost Category codes:
-
-| Cost Category | Code |
-|---|---|
-| Material | M |
-| Labor | L |
-| Equipment | E |
-| Subcontract | S |
-| Other | O |
-
-*Note: The current blueprint formula classifies components into M/L/E/S using a priority-based check; an explicit O-category rule can be added if required.*
-
-</details>
-
----
-
-### Example Scenario: Pricing a 150 mm Reinforced Concrete Slab ($1,000\text{ m}^2$)
-
-#### 1. Raw Inputs
-
-| Input | Value |
-|---|---:|
-| BOQ Item | 1.1 |
-| Description | 150 mm Reinforced Concrete Slab |
-| Tender Quantity | $1,000\text{ m}^2$ |
-| Assembly ID | ASM-SLAB-150 |
-| Overhead / Risk / Margin Rate | 10% / 5% / 12% |
-
-#### 2. Direct Cost & Tender Pricing Summary
-
-$$\text{Direct Cost} = 1,000 \times \$70.90 = \$70,900.00$$
-
-| Pricing Component | Calculation | Amount |
-|---|---|---:|
-| Direct Cost | $1,000 \times \$70.90$ | $70,900.00 |
-| Overhead | $\$70,900 \times 10\%$ | $7,090.00 |
-| Risk | $\$70,900 \times 5\%$ | $3,545.00 |
-| Margin | $\$81,535 \times 12\%$ | $9,784.20 |
-| **Selling Price** | | **$91,319.20** |
-
-$$\text{Unit Sell Rate} = \frac{\$91,319.20}{1,000} = \$91.3192/\text{m}^2$$
-
-This gives the estimator three crystal-clear numbers before submitting: **$70.90/$\text{m}^2$** (direct cost), **$81.535/$\text{m}^2$** (pre-margin break-even including overhead & risk), and **$91.3192/$\text{m}^2$** (final tender sell rate).
-
----
-
-### Formula Reference
-
-The following formulas document the calculation logic assuming Microsoft 365 / Excel 2021+ dynamic-array support.
-
-<details>
-<summary>01 — Cost Library: Resource Cost Calculation (`02_Cost_Library!H2`)</summary>
-
+#### A. Cost Library — Total Base Rate (`02_Cost_Library!H2`)
 ```excel
 =LET(
-    active_rows,
-        FILTER(A2:G10000,A2:A10000<>""),
-    material,
-        CHOOSECOLS(active_rows,4),
-    labor,
-        CHOOSECOLS(active_rows,5),
-    equip,
-        CHOOSECOLS(active_rows,6),
-    subcon,
-        CHOOSECOLS(active_rows,7),
-    material+labor+equip+subcon
+    active_rows, FILTER(A2:G10000, A2:A10000<>""),
+    material, CHOOSECOLS(active_rows, 4),
+    labor,    CHOOSECOLS(active_rows, 5),
+    equip,    CHOOSECOLS(active_rows, 6),
+    subcon,   CHOOSECOLS(active_rows, 7),
+    material + labor + equip + subcon
 )
 ```
 
-</details>
-
-<details>
-<summary>02 — Assembly Library: Component Retrieval & Cost Extension (`03_Assembly_Library`)</summary>
-
-**Component Unit — `E2`**
-
+#### B. Assembly Library — Dynamic Component Lookup & Extension (`03_Assembly_Library`)
 ```excel
-=XLOOKUP(
-    C2:INDEX(C:C,COUNTA(C:C)),
-    '02_Cost_Library'!A2:A10000,
-    '02_Cost_Library'!C2:C10000,
-    "Unknown Code"
-)
+/* Component Unit (E2) */
+=XLOOKUP(C2:INDEX(C:C,COUNTA(C:C)), '02_Cost_Library'!A2:A10000, '02_Cost_Library'!C2:C10000, "Unknown Code")
+
+/* Component Unit Rate (F2) */
+=XLOOKUP(C2:INDEX(C:C,COUNTA(C:C)), '02_Cost_Library'!A2:A10000, '02_Cost_Library'!H2:H10000, 0)
+
+/* Extended Cost (G2) */
+=D2:INDEX(D:D,COUNTA(D:D)) * F2#
 ```
 
-**Component Unit Rate — `F2`**
-
+#### C. Tender Mapping — BOQ-to-Assembly Rollup (`05_Tender_Mapping`)
 ```excel
-=XLOOKUP(
-    C2:INDEX(C:C,COUNTA(C:C)),
-    '02_Cost_Library'!A2:A10000,
-    '02_Cost_Library'!H2:H10000,
-    0
-)
-```
+/* Retrieve Active Client BOQ Rows (A2) */
+=FILTER('04_Tender_Import'!A2:C10000, '04_Tender_Import'!A2:A10000<>"")
 
-**Extended Cost — `G2`**
+/* Assembly Description & Coverage Flag (E2) */
+=XLOOKUP(D2:INDEX(D:D,COUNTA(D:D)), '03_Assembly_Library'!A2:A10000, '03_Assembly_Library'!B2:B10000, "Waiting for Mapping...", 0)
 
-```excel
-=D2:INDEX(D:D,COUNTA(D:D))*F2#
-```
-
-</details>
-
-<details>
-<summary>03 — Tender Mapping: BOQ-to-Assembly Calculation (`05_Tender_Mapping`)</summary>
-
-**Tender Input Retrieval — `A2`**
-
-```excel
-=FILTER(
-    '04_Tender_Import'!A2:C10000,
-    '04_Tender_Import'!A2:A10000<>""
-)
-```
-
-**Assembly Description — `E2`**
-
-```excel
-=XLOOKUP(
-    D2:INDEX(D:D,COUNTA(D:D)),
-    '03_Assembly_Library'!A2:A10000,
-    '03_Assembly_Library'!B2:B10000,
-    "Waiting for Mapping...",
-    0
-)
-```
-
-**Assembly Base Rate — `F2`**
-
-```excel
+/* Assembly Base Unit Rate via MAP + SUMIFS (F2) */
 =MAP(
     D2:INDEX(D:D,COUNTA(D:D)),
-    LAMBDA(
-        assembly_id,
-        SUMIFS(
-            '03_Assembly_Library'!G2:G10000,
-            '03_Assembly_Library'!A2:A10000,
-            assembly_id
-        )
-    )
+    LAMBDA(assembly_id, SUMIFS('03_Assembly_Library'!G2:G10000, '03_Assembly_Library'!A2:A10000, assembly_id))
 )
+
+/* Base Cost Total (G2) */
+=C2:INDEX(C:C,COUNTA(C:C)) * F2#
 ```
 
-**Base Cost Total — `G2`**
-
+#### D. Estimate Engine — Parametric Pricing (`06_Estimate_Engine`)
 ```excel
-=C2:INDEX(C:C,COUNTA(C:C))*F2#
-```
+/* Pull Item & Base Cost (A2) */
+=CHOOSECOLS(FILTER('05_Tender_Mapping'!A2:G10000, '05_Tender_Mapping'!A2:A10000<>""), 1, 7)
 
-</details>
-
-<details>
-<summary>04 — Estimate Engine: Overhead, Risk & Margin Calculation (`06_Estimate_Engine`)</summary>
-
-**Calculation Input — `A2`**
-
-```excel
-=CHOOSECOLS(
-    FILTER(
-        '05_Tender_Mapping'!A2:G10000,
-        '05_Tender_Mapping'!A2:A10000<>""
-    ),
-    1,
-    7
+/* Sequential Overhead, Risk, Margin & Sell Price (C2) */
+=LET(
+    base_costs,    B2:INDEX(B:B,COUNTA(B:B)),
+    overhead_rate, XLOOKUP("Overhead Rate", '01_Settings'!A2:A100, '01_Settings'!B2:B100, 0),
+    risk_rate,     XLOOKUP("Risk Rate",     '01_Settings'!A2:A100, '01_Settings'!B2:B100, 0),
+    margin_rate,   XLOOKUP("Margin Rate",   '01_Settings'!A2:A100, '01_Settings'!B2:B100, 0),
+    overhead_amt,  base_costs * overhead_rate,
+    risk_amt,      base_costs * risk_rate,
+    sub_for_margin, base_costs + overhead_amt + risk_amt,
+    margin_amt,    sub_for_margin * margin_rate,
+    total_sell,    sub_for_margin + margin_amt,
+    HSTACK(overhead_amt, risk_amt, margin_amt, total_sell)
 )
+
+/* Unit Selling Rate (G2) */
+=F2# / FILTER('05_Tender_Mapping'!C2:C10000, '05_Tender_Mapping'!A2:A10000<>"")
 ```
 
-**Pricing Calculation — `C2`**
-
+#### E. Procore Export — Automated Resource Budget Reconstruction (`07_Procore_Export!A2`)
 ```excel
 =LET(
-    base_costs,
-        B2:INDEX(B:B,COUNTA(B:B)),
-    overhead_rate,
-        XLOOKUP("Overhead Rate",'01_Settings'!A2:A100,'01_Settings'!B2:B100,0),
-    risk_rate,
-        XLOOKUP("Risk Rate",'01_Settings'!A2:A100,'01_Settings'!B2:B100,0),
-    margin_rate,
-        XLOOKUP("Margin Rate",'01_Settings'!A2:A100,'01_Settings'!B2:B100,0),
-    overhead_amt,
-        base_costs*overhead_rate,
-    risk_amt,
-        base_costs*risk_rate,
-    sub_for_margin,
-        base_costs+overhead_amt+risk_amt,
-    margin_amt,
-        sub_for_margin*margin_rate,
-    total_sell,
-        sub_for_margin+margin_amt,
-    HSTACK(overhead_amt,risk_amt,margin_amt,total_sell)
-)
-```
-
-**Unit Sell Rate — `G2`**
-
-```excel
-=F2#/FILTER('05_Tender_Mapping'!C2:C10000,'05_Tender_Mapping'!A2:A10000<>"")
-```
-
-</details>
-
-<details>
-<summary>05 — Procore Export: Component-Level Budget Reconstruction (`07_Procore_Export!A2`)</summary>
-
-```excel
-=LET(
-    tender_mapped,
-        FILTER(
-            '05_Tender_Mapping'!A2:G10000,
-            ('05_Tender_Mapping'!A2:A10000<>"")*
-            ('05_Tender_Mapping'!D2:D10000<>"")
-        ),
-    item_nos, CHOOSECOLS(tender_mapped,1),
-    qtys, CHOOSECOLS(tender_mapped,3),
-    assembly_ids, CHOOSECOLS(tender_mapped,4),
+    tender_mapped, FILTER('05_Tender_Mapping'!A2:G10000, ('05_Tender_Mapping'!A2:A10000<>"")*('05_Tender_Mapping'!D2:D10000<>"")),
+    item_nos,      CHOOSECOLS(tender_mapped, 1),
+    qtys,          CHOOSECOLS(tender_mapped, 3),
+    assembly_ids,  CHOOSECOLS(tender_mapped, 4),
     REDUCE(
         {"WBS Code","Cost Code","Category","Original Budget"},
         SEQUENCE(ROWS(tender_mapped)),
-        LAMBDA(
-            acc, idx,
+        LAMBDA(acc, idx,
             LET(
-                current_wbs, INDEX(item_nos,idx),
-                current_qty, INDEX(qtys,idx),
-                current_assembly, INDEX(assembly_ids,idx),
-                assembly_components,
-                    FILTER(
-                        '03_Assembly_Library'!C2:G10000,
-                        '03_Assembly_Library'!A2:A10000=current_assembly
-                    ),
-                comp_codes, CHOOSECOLS(assembly_components,1),
-                comp_factors, CHOOSECOLS(assembly_components,2),
-                comp_rates, CHOOSECOLS(assembly_components,4),
-                row_budget,
-                    MAP(
-                        SEQUENCE(ROWS(assembly_components)),
-                        LAMBDA(
-                            r_idx,
-                            LET(
-                                code, INDEX(comp_codes,r_idx),
-                                factor, INDEX(comp_factors,r_idx),
-                                rate, INDEX(comp_rates,r_idx),
-                                sub_budget, current_qty*factor*rate,
-                                category,
-                                    IFS(
-                                        XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!D2:D10000,0)>0,"M",
-                                        XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!E2:E10000,0)>0,"L",
-                                        XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!F2:F10000,0)>0,"E",
-                                        TRUE,"S"
-                                    ),
-                                HSTACK(current_wbs,code,category,sub_budget)
-                            )
-                        )
-                    ),
-                VSTACK(acc,row_budget)
+                current_wbs,         INDEX(item_nos, idx),
+                current_qty,         INDEX(qtys, idx),
+                current_assembly,    INDEX(assembly_ids, idx),
+                assembly_components, FILTER('03_Assembly_Library'!C2:G10000, '03_Assembly_Library'!A2:A10000=current_assembly),
+                comp_codes,          CHOOSECOLS(assembly_components, 1),
+                comp_factors,        CHOOSECOLS(assembly_components, 2),
+                comp_rates,          CHOOSECOLS(assembly_components, 4),
+                row_budget, MAP(SEQUENCE(ROWS(assembly_components)), LAMBDA(r_idx,
+                    LET(
+                        code,       INDEX(comp_codes, r_idx),
+                        factor,     INDEX(comp_factors, r_idx),
+                        rate,       INDEX(comp_rates, r_idx),
+                        sub_budget, current_qty * factor * rate,
+                        category,   IFS(
+                            XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!D2:D10000,0)>0, "M",
+                            XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!E2:E10000,0)>0, "L",
+                            XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!F2:F10000,0)>0, "E",
+                            TRUE, "S"
+                        ),
+                        HSTACK(current_wbs, code, category, sub_budget)
+                    )
+                )),
+                VSTACK(acc, row_budget)
             )
         )
     )
 )
 ```
 
-**Implementation notes:** Classifies each Cost Code by its first positive resource rate (M → L → E → S); uses tender item number as default WBS; exports direct component budgets (excluding commercial overhead, risk, and margin); verify column mapping against your company's current Procore import template before uploading.
+### 4. Best Practices, Compatibility & Data Hygiene Rules
 
-</details>
+- **Software Requirement:** Requires **Microsoft Excel 365** (or Excel 2021+ with dynamic arrays, `LET`, `LAMBDA`, `HSTACK`, `VSTACK`).
+- **Keep Input Tables Contiguous:** Avoid leaving blank rows inside your Cost Library, Assembly Library, or BOQ Import tables so dynamic arrays spill cleanly up to 10,000 rows.
+- **One Primary Category per Cost Code:** For accurate `M / L / E / S` budget classification in `07_Procore_Export`, assign each Cost Code to one primary resource column (Material, Labor, Equipment, or Subcontract).
+- **Zero-Quantity BOQ Lines:** Review zero-quantity placeholder items before final submission to avoid division-by-zero unit rates.
+- **Procore Import Check:** `07_Procore_Export` outputs direct resource budgets using the BOQ item number as the default WBS Code; confirm column headers and Cost Codes match your company's specific Procore budget import template before upload.
 
----
-
-### Validation Rules & Implementation Notes
-
-| Field / Area | Validation Rule | Expected Error Behavior |
+| Validation Stage | Key Control Check | Built-In Safeguarding Behavior |
 |---|---|---|
-| Cost Code | Must be unique; every assembly component must reference an existing Cost Code. | Flag duplicates or display `Unknown Code`. |
-| Cost Description & Unit | Must be populated with valid measurement units. | Flag incomplete master records. |
-| Resource Rates & Usage Factors | Numeric and non-negative. | Reject or flag invalid values. |
-| Tender Item No, Qty & Unit | Must be populated; quantities numeric and non-negative. | Flag missing fields; guard against division by zero on Unit Sell Rate. |
-| Assigned Assembly | Every priced BOQ row must map to a valid Assembly ID. | Display `Waiting for Mapping...` for unmapped rows. |
-| Overhead / Risk / Margin Rates | Valid non-negative percentages. | Flag invalid pricing parameters. |
-| WBS / Procore Cost Code & Category | Must align with target company WBS and accepted category codes. | Validate and reconcile total exported budget against mapped direct costs. |
-
-**Environment & Integrity Notes:** Requires **Microsoft 365, Excel 2021, Excel 2024, or modern WPS** supporting dynamic arrays (`LET`, `MAP`, `LAMBDA`, `REDUCE`, `VSTACK`, `HSTACK`, `FILTER`, `XLOOKUP`). Keep dynamic spill areas unobstructed and avoid blank rows inside contiguous `COUNTA`-indexed input columns. Default blueprint ranges cover up to row 10,000.
+| `02_Cost_Library` | Unique Cost Codes & numeric non-negative rates | Prevents duplicate lookups and distorted base rates |
+| `03_Assembly_Library` | Valid Cost Code references & compatible usage units | Flags invalid codes immediately as `"Unknown Code"` |
+| `05_Tender_Mapping` | 100% BOQ-to-Assembly coverage | Flags unpriced items as `"Waiting for Mapping..."` |
+| `06_Estimate_Engine` | Valid Settings % & positive quantities | Isolates Direct Cost, Overhead, Risk, and Margin cleanly |
+| `07_Procore_Export` | Direct budget reconciliation | Sum of exploded M/L/E/S lines reconciles to mapped Direct Cost |
 
 </details>
 
 ---
 
-## Other Tools in This Series
+## About Theseus Workshop & Complete Construction Workflow Toolkits
 
-Explore more lightweight, plug-and-play Excel decision toolkits from **[Theseus Workshop](https://theseusworkshop.com/)**:
+**Theseus Workshop** builds lightweight, offline-first Excel decision workbenches for small and mid-sized businesses—giving contractors and managers the analytical power of enterprise software **without recurring subscriptions, steep learning curves, or bloated features you never use.**
+
+Every tool in our catalog is actively maintained, continuously refined based on real user feedback, and designed around one simple standard: **spend a little, solve a recurring high-stakes bottleneck, and walk into every business decision with total clarity.**
+
+- 📥 **Get This Flagship Workbook:** [**Construction Estimating & BOQ Pricing Excel Workbench (One-Time Purchase · 30-Day Guarantee)**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README)
+- 🏪 **Browse the Complete Construction & Business Catalog:** [**Visit TheseusWorkshop.com**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
+
+### Other Plug-and-Play Tools in Our Construction Decision Series
+
+Need to cover other stages of your construction project workflow? Explore our companion toolkits:
 
 - 🎁 **[Construction Monthly CVR & Accruals Excel Template (Free · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *Start here free:* Reconcile certified value, unbilled site accruals, variation risk, and EAC profit forecasts at month-end.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — Integrate budgets, change orders, SOV progress billing, retainage, and rolling cash flow into one single-project control framework.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compare construction estimates against actual costs throughout project delivery using AIA-standard formats.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculate foundation concrete volumes, formwork areas, earthwork quantities, bar bending schedules (BBS), and BOQ bid values from measured structural dimensions.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estimate drill-and-blast tunnel excavation, support, equipment, and labour costs into a complete BOQ.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compare industrial energy sources on a true useful-energy lifecycle TCO basis.
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Apply DIN 743 shaft calculation standards to engineering design decisions.
+- **[Construction Project Management & Cash Flow Excel](https://github.com/HyVoid/construction-project-management-excel)** — Connect approved budgets, change orders, SOV progress billing, retainage, and rolling project cash flow in one file.
+- **[AIA Construction Cost Tracker Excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Track estimate vs. actual costs throughout delivery using AIA-aligned structures.
+- **[Residential BOQ & Budget Tracker Template](https://github.com/HyVoid/residential-boq-template)** — Price residential BOQ takeoffs and monitor actual spending against approved house-build budgets.
+- **[Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calculate foundation concrete volumes, formwork, earthwork, Bar Bending Schedules (BBS), and BOQ bid values directly from structural dimensions.
+- **[Tunnel Cost Estimator BOQ Excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estimate drill-and-blast tunnel excavation, support, plant, and labor costs into a structured BOQ.
+- **[Industrial Energy TCO Calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compare industrial energy sources on a true useful-energy lifecycle TCO basis.
+- **[DIN 743 Shaft Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Apply DIN 743 engineering calculation standards to mechanical shaft design decisions.
 
 ---
 
-## Questions, Feedback & Product Updates
+## Ongoing Maintenance, Support & Community Updates
 
-This estimating workbench is built around practical BOQ, quantity-takeoff, and tender-preparation workflows. Use the channels below to keep technical bug reports separate from workflow questions and product ideas:
+This estimating workbench is a core, actively maintained product—we continuously refine formulas, fix edge-case bugs, and expand practical workflow documentation based on contractor feedback.
 
-- **Questions & workflow fit:** [Ask about BOQ/QTO inputs, assemblies, labour productivity, cost build-ups, or bid outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideas & improvements:** [Suggest a missing estimating workflow, trade assembly, cost rule, or report](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Report a technical problem:** [Open the construction estimating bug report form](https://github.com/HyVoid/construction-estimating/issues/new?template=bug-report.yml).
-- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+- **Workflow & Estimating Questions:** [Ask about BOQ inputs, assembly build-ups, labor rates, or bid outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Feature Ideas & Trade Requests:** [Suggest a new estimating workflow, trade assembly, or dashboard view](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Report a Bug or Edge Case:** [Open a technical bug report](https://github.com/HyVoid/construction-estimating/issues/new?template=bug-report.yml)
+- **Changelog & Product Updates:** [Follow maintenance notes and version improvements](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-When describing a problem, mention the relevant estimate step, cost component, or worksheet. Use anonymized quantities and rates; do not upload client BOQs, live tenders, subcontractor quotations, or confidential project data.
+*Privacy reminder: When posting questions or bug reports, please use anonymized quantities and rates—never upload live client BOQs, subcontractor quotes, or confidential tender data.*
 
 ## License
 
-This project is licensed under the **Apache License 2.0**.
-
-See the [LICENSE](LICENSE) file for details.
+The documentation, interactive web calculator, and open formula blueprint in this repository are licensed under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for details.
