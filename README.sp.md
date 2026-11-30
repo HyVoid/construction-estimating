@@ -1,193 +1,227 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Estimación de costos de construcción y valoración de BOQ en Excel (calculadora web gratuita) — Plantilla automatizada de licitación, biblioteca de costos unitarios y analizador de márgenes
+# Construction Estimating & BOQ Pricing Excel Template (Free Web Cost Calculator) — Automated Bid Sheet, Unit Rate Library & Margin Analyzer
+
+<p align="center">
+  <img width="1425" height="790" alt="Plantilla Excel de estimación de construcción y calculadora de precios BOQ gratuita en línea, con panel que incluye biblioteca de costes unitarios y analizador de margen de beneficio" title="Panel de la estación de trabajo Excel para estimación de construcción y valoración de BOQ" src="https://github.com/user-attachments/assets/ae9b71b7-b444-4cc5-8caa-1b92d94af7f2" />
+</p>
 
 [![Licencia: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Banco de trabajo de Excel: pago único](https://img.shields.io/badge/Excel%20Workbench-One--Time%20Purchase-1E3A8A.svg)
-![Calculadora interactiva: herramienta web gratuita de BOQ](https://img.shields.io/badge/Web%20Calculator-Free%20in%20Browser-217346.svg)
-![Garantía: devolución de 30 días](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+![Estación de trabajo Excel: licencia de pago único](https://img.shields.io/badge/Excel%20Template-One--Time%20License-1E3A8A.svg)
+![Demo interactiva: calculadora BOQ web gratuita](https://img.shields.io/badge/Web%20Calculator-Free%20Browser%20Sandbox-217346.svg)
+![Con mantenimiento activo](https://img.shields.io/badge/Status-Actively%20Maintained%20%26%20Updated-0284C7.svg)
+![Privacidad de datos: archivo Excel local sin conexión al 100%](https://img.shields.io/badge/Privacy-100%25%20Local%20Offline%20File-0F766E.svg)
 
-<img width="1425" height="790" alt="Construction Estimating & BOQ Pricing Excel Workbench Dashboard Preview" src="https://github.com/user-attachments/assets/ae9b71b7-b444-4cc5-8caa-1b92d94af7f2" />
+**Convierte cualquier lista de cantidades (BOQ) sin procesar del cliente en una oferta de construcción defendible y protegida contra pérdidas de rentabilidad en cuestión de minutos — sin escribir fórmulas de Excel ni pagar $300+/month por un software de estimación complejo.**
 
-**Deja de adivinar precios de oferta globales bajo plazos de licitación ajustados, y deja de perder los márgenes del proyecto antes de que empiece la construcción.** Este **banco de trabajo de estimación de costos de construcción y valoración de Bill of Quantities (BOQ) en Excel**, listo para usar, ayuda a contratistas, estimadores junior y técnicos de mediciones (QS) a convertir tarifas históricas dispersas de materiales, mano de obra, equipos y subcontratistas en una **biblioteca de costos unitarios y ensamblajes** reutilizable, valorar las BOQ de los clientes en minutos, proteger los márgenes de gastos generales y utilidad, y exportar **presupuestos WBS listos para Procore**, sin **escribir ni una sola fórmula compleja** y **sin necesidad de software de estimación empresarial**.
+Diseñado específicamente para **contratistas pequeños y medianos, estimadores junior y subcontratistas especializados** que necesitan la disciplina de estimación de nivel 1 en un archivo Excel simple, listo para usar. Organiza una sola vez tus tarifas de materiales, mano de obra, equipos y subcontratistas, vincula automáticamente las partidas del BOQ del cliente, separa los gastos generales y el riesgo del beneficio real y exporta presupuestos de proyecto WBS limpios, listos para el control de obra o la importación en Procore.
 
-> ### Tres maneras de empezar hoy mismo
+> ### Empieza en 60 segundos: prueba la lógica gratis o descarga la estación de trabajo completa sin conexión
 >
-> - 📥 **Consigue el banco de trabajo completo de estimación en Excel de 8 pestañas sin conexión (pago único · garantía de devolución de 30 días sin preguntas):** [**Descarga la plantilla completa de estimación de costos de construcción y BOQ en Excel (.xlsx) en Theseus Workshop**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README&utm_content=construction-estimating) — libro de Excel local desbloqueado y preautomatizado para ofertas de licitación ilimitadas, bibliotecas de ensamblajes de costos reutilizables, análisis paramétrico de márgenes y exportación de presupuestos WBS listos para Procore. **Pago único, cero cuotas SaaS recurrentes, 100% de privacidad local.**
-> - 🌐 **Prueba el motor de valoración gratis en tu navegador (sin registro · sin instalación):** [**Abre la calculadora en línea gratuita de estimación de costos de construcción y valoración de BOQ**](https://hyvoid.github.io/construction-estimating/) para probar ensamblajes de precios unitarios y el mapeo de BOQ a ensamblajes en un escenario en vivo.
-> - 🎁 **¿Quieres inspeccionar primero un archivo de Excel sin conexión de Theseus Workshop por $0?** Consigue nuestra [**Plantilla gratuita mensual de Construction CVR & Accruals en Excel ($0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_est_readme_crosslink) y experimenta fuera de línea la calidad plug-and-play de nuestro Excel antes de mejorar tu flujo de trabajo de licitaciones.
+> - 🌐 **Prueba la lógica de precios ahora (gratis · sin registro · entorno de pruebas en el navegador):** [**Inicia la calculadora de costes BOQ en línea gratuita**](https://hyvoid.github.io/construction-estimating/) — ideal para aprender cómo funciona la estimación basada en ensamblajes y para probar precios unitarios rápidamente en línea.
+> - 📥 **Valora ofertas reales de clientes sin conexión (estación de trabajo Excel completa con 8 pestañas · compra única):** [**Descubre todas las funciones y consigue la plantilla Excel de producción (.xlsx) en Theseus Workshop**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) — diseñada para licitaciones ilimitadas, bibliotecas locales permanentes de costes unitarios, paneles de margen para directivos y exportaciones de presupuesto WBS listas para Procore. **Sin suscripciones, privacidad de datos local al 100% y garantía de devolución de dinero de 30 días.**
 
 ---
 
-## Detén las fugas de margen antes del primer día (cómo se combina con nuestra plantilla gratuita de CVR)
+## Por qué los contratistas pequeños y los principiantes pierden dinero silenciosamente en sus ofertas (los 4 puntos ciegos del sector)
 
-La mayoría de los contratistas solo descubre que un trabajo pierde dinero durante la **reconciliación de costo-valor (CVR) de fin de mes**, cuando ya es demasiado tarde para corregir un precio de licitación mal calculado. La causa raíz casi siempre ocurre **en la etapa de licitación**: sumas globales adivinadas, partidas de BOQ omitidas y gastos generales o riesgos sin separar.
+La mayoría de las pérdidas en la estimación no ocurren porque alguien haya olvidado cómo usar una calculadora. Ocurren porque **las hojas de cálculo informales ocultan cuatro leyes fundamentales de la fijación de precios en la construcción**.
 
-En conjunto, los kits de herramientas de Theseus Workshop cubren todo tu ciclo comercial de construcción sin suscripciones ERP empresariales:
+Ya sea que estés valorando tu primera licitación comercial o cotizando tu quincuagésima reforma, estos son los puntos ciegos exactos que drenan el beneficio del contratista—y cómo esta estación de trabajo los corrige todos automáticamente:
 
-| Etapa del ciclo de vida del proyecto | Pregunta comercial clave | Kit de herramientas de Theseus Workshop |
+| Punto ciego del principiante (lo que suele ocurrir) | La realidad real del sector | Cómo esta herramienta lo resuelve automáticamente |
 |---|---|---|
-| **1. Preconstrucción y licitación *(este libro)*** | *"¿Cuál es nuestro costo directo real, nuestro precio de venta seguro para la licitación y nuestro presupuesto de recursos antes de ofertar?"* | **Banco de trabajo de estimación de costos de construcción y valoración de BOQ** *(pago único)* |
-| **2. Ejecución activa en obra y flujo de caja** | *"¿Vamos dentro del presupuesto por código de costo, facturamos correctamente (SOV/retenciones) y mantenemos la caja en positivo?"* | [Workbook de gestión de proyectos de construcción y flujo de caja](https://github.com/HyVoid/construction-project-management-excel) *(pago único)* |
-| **3. Auditoría de utilidad real de fin de mes** | *"Tras los devengos de obra no facturados y las variaciones en disputa, ¿cuál es nuestra utilidad real proyectada (EAC)?"* | [Plantilla gratuita mensual de Construction CVR & Accruals](https://github.com/HyVoid/construction-cvr-accruals-excel-template) *(gratis · $0+ PWYW)* |
+| **1. Cotizar precios a tanto alzado por «corazonada»** | Un único precio por metro cuadrado oculta si el hormigón, las horas de cuadrilla, los equipos o los subcontratistas están devorando tu margen cuando cambian los precios de mercado. | **Biblioteca de ensamblajes basada en recursos:** Descompone cada actividad de trabajo en factores de coste transparentes: Material, Mano de obra, Equipos y Subcontratación. |
+| **2. Tratar cada licitación como una hoja de cálculo completamente nueva** | Los equipos pequeños consumen el 60%–80% del tiempo de preparación de la oferta reconstruyendo las mismas fórmulas y buscando en carpetas antiguas las tarifas del año pasado. | **Base de datos reutilizable de costes y ensamblajes:** Guarda una sola vez recetas de coste probadas y vincúlalas a cualquier formato de BOQ del cliente, sin reformatear ni romper los `VLOOKUP`. |
+| **3. Mezclar gastos generales, riesgo y beneficio en un único recargo plano** | Añadir al azar un «15% extra» suele olvidar los gastos generales de obra o la contingencia—convirtiendo una oferta que parece rentable sobre el papel en una pérdida de flujo de caja en la obra. | **Motor paramétrico de margen y riesgo:** Separa el coste directo, los gastos generales de obra, la contingencia y el margen objetivo en controles centralizados y ajustables. |
+| **4. Ganar la licitación y luego perder el control en la obra** | Las tarifas de licitación del cliente son precios de venta compuestos, no presupuestos de obra. Sin desglosarlos en categorías de recursos, los equipos de obra trabajan a ciegas. | **Descomposición automática del presupuesto WBS:** Reconstruye las estimaciones compuestas del BOQ en presupuestos de Material, Mano de obra, Equipos y Subcontratación, listos para el seguimiento de costes o para Procore. |
 
 ---
 
-## Estimación de costos de construcción y valoración de BOQ para licitaciones: puntos de dolor vs. soluciones automatizadas
+## Veamos la lógica del sector en acción: valoración de una losa de hormigón de $1,000\text{ m}^2$
 
-Ya sea que estés valorando tu primera licitación residencial o gestionando decenas de RFP comerciales en plena temporada de ofertas, las hojas de cálculo improvisadas crean fugas de utilidad silenciosas. Así es como este **banco de trabajo de estimación de costos de construcción y valoración de BOQ** convierte el estrés de las licitaciones en claridad comercial inmediata:
+No necesitas un título en medición de cantidades para valorar como un estimador comercial experimentado. Recorre este ejemplo real para ver la diferencia exacta entre **adivinar una tarifa** y **diseñar una oferta rentable**.
 
-| Punto de dolor en la licitación (qué sale mal) | Punto ciego de alto riesgo | Cómo lo resuelve este banco de trabajo (salida automatizada) |
-|---|---|---|
-| **Adivinar precios unitarios compuestos** | Los precios globales sin explicación ocultan si los materiales, la mano de obra, los equipos o los subcontratistas se están comiendo tu utilidad. | **Desglose de costos unitarios por ensamblaje:** descompone cada actividad de obra en factores de costo transparentes de material, mano de obra, equipo y subcontrato. |
-| **Partidas de BOQ omitidas o sin valorar** | Bajo plazos de licitación de 48 horas, las partidas del cliente sin mapear se escapan y provocan pérdidas inmediatas en obra. | **Seguimiento de cobertura en tiempo real de BOQ a ensamblaje:** señala automáticamente las partidas del cliente valoradas frente a las no mapeadas (`Waiting for Mapping...`) antes de presentar la oferta. |
-| **Exposición oculta de costos directos** | Pequeños saltos en los precios del concreto, el acero de refuerzo o las cuadrillas arrasan silenciosamente los márgenes a lo largo de cientos de filas de BOQ. | **Visibilidad de costos directos a nivel de componente:** consolida la exposición en los recursos subyacentes para que veas tus mayores impulsores de costo en segundos. |
-| **Confusión entre markup, gastos generales y utilidad** | Aplicar un solo porcentaje plano de forma inconsistente provoca ofertas por debajo del costo en alcances riesgosos o sobreprecios en licitaciones competitivas. | **Motor paramétrico de valoración de licitaciones y márgenes:** separa costos directos, gastos generales de obra, contingencia de riesgo y margen objetivo en controles ajustables limpios. |
-| **Traspaso doloroso de la oferta al presupuesto** | Ganar un contrato significa pasar días reescribiendo las estimaciones de la oferta en códigos de costo contables y presupuestos de obra. | **Exportación automatizada de WBS y categorías de costo:** expande los totales de los ensamblajes de vuelta en presupuestos de material, mano de obra, equipo y subcontrato listos para la importación WBS a Procore. |
-| **Reconstruir cada licitación desde cero** | Los precios históricos valiosos mueren dentro de carpetas de proyectos antiguos en lugar de hacer tu próxima oferta más rápida y precisa. | **Biblioteca reutilizable de ensamblajes de construcción:** guarda recetas de precios unitarios validadas localmente para que cada licitación completada multiplique tu velocidad de estimación. |
+**La solicitud del cliente:** tu cliente envía un BOQ que contiene la partida `1.1` — *Losa de hormigón armado de 150 mm*, Cantidad: **$1,000\text{ m}^2$**.
+La configuración de tu empresa es: **Gastos generales = 10%**, **Contingencia = 5%**, **Recargo de margen objetivo = 12%**.
 
----
+### Paso A: Construir el coste directo transparente (nivel de ensamblaje)
+En lugar de adivinar «90 euros por metro cuadrado», el libro de Excel extrae cinco tarifas de recursos estandarizadas de tu biblioteca local de costes:
 
-## Vista previa de la hoja de cálculo
+| Componente de coste | Uso de recursos (por $\text{m}^2$) | Precio unitario | Coste directo (por $\text{m}^2$) | Presupuesto directo total del proyecto ($1,000\text{ m}^2$) |
+|---|---:|---:|---:|---:|
+| Hormigón (material) | $0.15\text{ m}^3$ | USD 150.00 / $\text{m}^3$ | USD 22.50 | USD 22,500.00 |
+| Acero de refuerzo (material) | $0.012\text{ t}$ | USD 1,200.00 / t | USD 14.40 | USD 14,400.00 |
+| Encofrado (material / sistema) | $1.00\text{ m}^2$ | USD 18.00 / $\text{m}^2$ | USD 18.00 | USD 18,000.00 |
+| Mano de obra de la cuadrilla (mano de obra) | $0.35\text{ hr}$ | USD 35.00 / hr | USD 12.25 | USD 12,250.00 |
+| Bombeo de hormigón (equipos/subcontratación) | $0.15\text{ m}^3$ | USD 25.00 / $\text{m}^3$ | USD 3.75 | USD 3,750.00 |
+| **Coste directo base del ensamblaje** | | | **USD 70.90 / $\text{m}^2$** | **USD 70,900.00** |
 
-¿Quieres inspeccionar las 8 pestañas, el motor de listados de doblado de barras (BBS) y el panel de costos antes de descargar? Previsualiza el libro directamente en Google Sheets:
+### Paso B: Separar los costes indirectos, el riesgo y el beneficio (nivel comercial)
+A continuación, el motor de estimación aplica tus reglas comerciales de forma clara y secuencial:
 
-**[Ver la vista previa en vivo de la hoja de cálculo en Google Sheets](https://docs.google.com/spreadsheets/d/1k5xMOlplS5BAKB8cu1EJhDFR-Xp8MJtK/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+| Capa de precio | Lógica de la fórmula | Total del proyecto | Equivalente por $\text{m}^2$ | ¿Qué te indica esto? |
+|---|---|---:|---:|---|
+| **1. Coste directo de construcción** | $1,000 \times 70.90$ | USD 70,900.00 | USD 70.90 | Coste real de obra para construir la losa |
+| **2. Gastos generales de obra y de empresa (10%)** | $70,900 \times 10\%$ | USD 7,090.00 | USD 7.09 | Supervisión, seguro, apoyo administrativo |
+| **3. Contingencia (5%)** | $70,900 \times 5\%$ | USD 3,545.00 | USD 3.55 | Colchón para desperdicio, clima o variaciones de precio |
+| **Subtotal de equilibrio** | Directo + gastos generales + riesgo | **USD 81,535.00** | **USD 81.54** | **Tu precio mínimo de aceptación (beneficio cero)** |
+| **4. Margen comercial (12%)** | $81,535 \times 12\%$ | USD 9,784.20 | USD 9.78 | Beneficio planificado para esta partida |
+| **Precio de venta final de la licitación** | Subtotal + margen | **USD 91,319.20** | **USD 91.32** | **Lo que presentas en el BOQ del cliente** |
 
-> **Nota sobre compatibilidad:** la vista previa de Google Sheets puede mostrar advertencias ocasionales de `#NAME?` debido a diferencias en las fórmulas de matrices dinámicas entre Google Sheets y Microsoft Excel. Son artefactos exclusivos de la vista previa y no aparecen en el archivo `.xlsx` descargado al abrirlo en Microsoft Excel.
-
----
-
-## Flujo de inicio rápido: de la BOQ en bruto del cliente a una oferta ganadora en 4 pasos sencillos
-
-No necesitas ser un experto en Excel ni un ingeniero de costos senior para producir una oferta de licitación lista para auditoría. Cada regla de búsqueda, cada consolidación de ensamblajes y cada fórmula de matrices dinámicas ya está construida; **ni siquiera necesitas hacer doble clic para arrastrar fórmulas hacia abajo.**
-
-### Paso 1: define tus reglas comerciales de valoración una sola vez (`01_Settings`)
-Introduce tu **% de gastos generales** objetivo, tu **% de contingencia de riesgo** y tu **% de margen objetivo** en una única hoja de control centralizada. ¿Quieres probar un precio más agresivo para vencer a la competencia? Cambia un solo número y observa cómo cada partida de la BOQ se recalcula al instante.
-
-### Paso 2: copia y pega el Bill of Quantities del cliente (`04_Tender_Import`)
-Vuelca el cuadro de licitación del cliente directamente en la tabla de entrada de la BOQ usando cuatro columnas estándar: **Número de partida del cliente**, **Descripción de la BOQ**, **Cantidad de la licitación** y **Unidad de medida**, conservando intacta la numeración original del cliente.
-
-### Paso 3: mapea ensamblajes de costos estandarizados (`05_Tender_Mapping`)
-Selecciona el **Assembly ID** interno que corresponde a cada fila de la BOQ. El motor de valoración integrado (`06_Estimate_Engine`) extrae automáticamente las tarifas de material, mano de obra, equipo y subcontrato de tu biblioteca, calcula el costo directo de construcción y aplica tus reglas de gastos generales, riesgo y margen: **cero depuración de VLOOKUP.**
-
-### Paso 4: inspecciona tu margen y exporta presupuestos WBS listos para Procore (`07` & `08`)
-Abre **`08_Tender_Dashboard`** para verificar tu precio mínimo exacto, la composición de costos y la utilidad bruta antes de presentar la oferta. Cuando ganes el trabajo, abre **`07_Procore_Export`** para traspasar presupuestos limpios a nivel de recursos (WBS Code, Cost Code, Cost Category, Original Budget) directamente a tus equipos de obra y contabilidad.
+### Por qué esto cambia tu forma de licitar para siempre
+En menos de un minuto, obtienes tres ideas de nivel directivo que las hojas manuales nunca muestran:
+1. **Confianza inmediata en la negociación:** si el cliente pide un descuento, sabes de inmediato que cualquier valor por debajo de **USD 81.54 / $\text{m}^2$** pierde dinero.
+2. **Palanca con los proveedores:** el hormigón y el encofrado representan el **57%** de tu coste directo—negociar un 5% de descuento en esos dos presupuestos aumenta el beneficio al instante.
+3. **Cero retrabajos después de la adjudicación:** el mismo día en que ganas el trabajo, el libro ya tiene tu presupuesto de recursos de **USD 70,900** separado limpiamente en códigos de Material, Mano de obra y Equipos.
 
 ---
 
-## Calculadora web gratuita en línea vs. banco de trabajo completo de Excel sin conexión
+## Flujo de trabajo listo para usar: del BOQ sin procesar del cliente a la presentación de la oferta en 4 pasos
 
-La [**calculadora web gratuita en línea de BOQ de construcción**](https://hyvoid.github.io/construction-estimating/) es ideal para una prueba rápida de 2 minutos en tu navegador. Cuando estés listo para valorar licitaciones reales de clientes, proteger tus precios unitarios propietarios sin conexión y construir una biblioteca de costos permanente para tu empresa, pasa al sistema completo de Excel local:
+Diseñado para la rapidez y cero frustraciones con Excel. Cada búsqueda dinámica, cada acumulación automática y cada reparto de presupuesto ya está cableado dentro del libro—**nunca tendrás que escribir fórmulas ni arrastrar celdas hacia abajo.**
 
-| Característica | Calculadora web gratuita en línea | **Banco de trabajo completo de Excel local de 8 pestañas (pago único)** |
-|---|---|---|
-| **Ideal para** | Pruebas rápidas en el navegador y aprendizaje de la lógica de valoración por ensamblajes | Valorar licitaciones comerciales/residenciales reales y traspasar presupuestos de proyecto |
-| **Motor automatizado completo de 8 pestañas** | Solo calculadora demo interactiva | Configuración (Settings), Biblioteca de costos, Fábrica de ensamblajes, Importación de BOQ, Mapeo, Motor, Exportación a Procore y Dashboard |
-| **Biblioteca de costos permanente y reutilizable** | Se reinicia en el navegador | **Guarda localmente y acumula para siempre** en licitaciones ilimitadas, sin límites de usuarios |
-| **Exportación de presupuestos WBS lista para Procore** | No incluida | **Descomposición automatizada a nivel de componente** en categorías de costo M/L/E/S |
-| **Privacidad de datos y ventaja competitiva** | Sesión del navegador | **Archivo `.xlsx` 100% sin conexión**: tus cotizaciones de proveedores y márgenes nunca tocan la nube |
-| **Modelo de costo** | Vista previa gratuita | **Pequeño pago único** frente a suscripciones SaaS de estimación empresarial de $300+/mes |
-| **Evaluación sin riesgo** | — | Respaldada por una **garantía de devolución de 30 días sin preguntas** |
-
-> **¿Listo para cotizar más rápido, proteger tus márgenes y mantener tu base de datos de costos 100% sin conexión?**
-> 👉 [**Consigue el banco de trabajo completo de estimación de costos de construcción y BOQ en Excel (pago único · garantía de 30 días)**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README&utm_content=construction-estimating)
+1. **Configura tus reglas comerciales (`01_Settings`):** introduce los porcentajes de gastos generales, riesgo y margen objetivo de tu proyecto. ¿Necesitas probar una oferta más ajustada para ganar a un competidor? Modifica una celda y observa cómo se recalcula toda la licitación al instante.
+2. **Pega el BOQ del cliente (`04_Tender_Import`):** copia y pega cuatro columnas estándar directamente desde la hoja del cliente: *Número de partida, Descripción, Cantidad* y *Unidad*. La numeración original del cliente se mantiene intacta al 100%.
+3. **Asigna ensamblajes estandarizados (`05_Tender_Mapping`):** elige el `Assembly ID` interno correspondiente para cada fila del BOQ. Las partidas sin asignar se marcan automáticamente como `"Waiting for Mapping..."` para que nada se cuele sin precio.
+4. **Revisa el panel de margen y exporta los presupuestos (`08_Tender_Dashboard` & `07_Procore_Export`):** audita el precio total de tu oferta, el margen bruto y la mezcla de materiales/mano de obra/equipos en un panel ejecutivo limpio—y exporta el presupuesto WBS por recursos cuando ganes el contrato.
 
 ---
 
-## Para quién está construido este banco de trabajo de estimación de construcción en Excel
+## Elige tu configuración: entorno web gratuito frente a estación de trabajo Excel sin conexión frente a SaaS empresarial
 
-Creado para profesionales de la construcción prácticos que quieren **ofertas sólidas y defendibles en minutos**, sin la complejidad del software empresarial ni cuotas de suscripción de $3,000+/año:
+Creamos la **calculadora web gratuita** para que puedas verificar la lógica de estimación sin ningún riesgo antes de gastar un solo euro. Cuando estés listo para gestionar licitaciones reales y construir tu propia base de datos de precios privada, la **estación de trabajo Excel sin conexión** te ofrece el 90% de la disciplina de una estimación empresarial por una fracción mínima del coste:
 
-- **Contratistas generales pequeños y medianos (plantilla de hoja de ofertas para GC):** valora licitaciones residenciales, reformas y comerciales más rápido usando una biblioteca de costos unitarios repetible en lugar de reinventar hojas de cálculo para cada RFP.
-- **Estimadores junior y licitantes primerizos (herramienta de estimación de construcción para principiantes):** elimina los errores de fórmulas y produce ofertas por ensamblajes de nivel senior de inmediato con un motor de Excel guiado y preconstruido.
-- **Técnicos de mediciones (QS) y consultores de costos (banco de trabajo de valoración de BOQ y análisis de licitaciones):** mapea diversos formatos de BOQ de clientes a ensamblajes internos estandarizados, audita los impulsores de costos directos y ejecuta análisis de sensibilidad sobre gastos generales y riesgo.
-- **Subcontratistas especializados — concreto, MEP, drywall y civil (calculadora de precios unitarios por especialidad):** construye ensamblajes reutilizables de cuadrilla y materiales (p. ej., losa de concreto de 150 mm, paquetes de estructura, tendidos de tubería) para que cotizar alcances recurrentes tome minutos en lugar de horas.
-- **Gerentes de preconstrucción y equipos de control de proyectos (flujo de trabajo de importación de presupuestos a Procore):** conecta la estimación de licitaciones con el control de costos activo en obra convirtiendo ofertas compuestas de BOQ en códigos de costo WBS estructurados y presupuestos de recursos de forma automática.
-- **Estimadores freelance y analistas de construcción (alternativa al software de estimación sin conexión):** entrega desgloses de oferta limpios y transparentes desde un archivo `.xlsx` local portátil, sin dependencia de ningún software.
+| Necesidad de funciones y flujo de trabajo | Calculadora web en línea gratuita | **Estación de trabajo Excel sin conexión (Theseus Workshop)** | SaaS de estimación empresarial ($300+/mo) |
+|---|---|---|---|
+| **Mejor uso** | Probar la lógica de ensamblajes y prácticas rápidas puntuales | **Licitaciones reales diarias, contratistas de PYMES y bibliotecas de costes reutilizables** | Grandes empresas de nivel 1 con departamentos de estimación dedicados |
+| **Guardar tu propia biblioteca reutilizable de costes y ensamblajes** | Solo durante la sesión | **Activo de empresa `.xlsx` local permanente** | Requiere suscripción en la nube |
+| **Gestionar BOQ completos del cliente (cientos–miles de filas)** | Vista limitada de prueba rápida | **Importación de BOQ totalmente automatizada, seguimiento de cobertura y acumulación** | Sí (curva de aprendizaje pronunciada) |
+| **Panel ejecutivo de margen y mezcla de costes** | Vista previa resumida | **Panel completo de revisión comercial visual** | Sí |
+| **Descomposición del presupuesto WBS lista para Procore** | — | **Exportación automatizada del presupuesto por recursos incluida** | Suele requerir complemento de pago |
+| **Privacidad de datos (presupuestos de subcontratistas y márgenes)** | Sesión local en el navegador | **100% sin conexión en tu propio ordenador (riesgo nulo en la nube)** | Almacenado en servidores del proveedor |
+| **Modelo de precios** | **$0 gratis** | **Compra única de bajo coste (sin tarifas recurrentes)** | $3,000–$10,000+ / year |
 
----
-
-## Escenarios de licitación de alta intención: cuándo necesitas este banco de trabajo ahora mismo
-
-- **Plazos de licitación ajustados de 48 horas:** un cliente envía por correo una hoja de BOQ desconocida de 200 partidas con entrega en dos días, y necesitas valorarla con precisión sin partir de una hoja en blanco.
-- **Convertir cotizaciones dispersas en una biblioteca de costos real:** tienes precios de materiales y cotizaciones de subcontratistas enterrados en carpetas de trabajos antiguos y quieres una base de datos de precios unitarios simple y permanente para la empresa.
-- **Aprobaciones comerciales listas para auditoría:** antes de presentar una oferta, los directores o los prestamistas quieren ver el costo directo exacto frente a gastos generales, contingencia de riesgo y margen neto, no una única suma global adivinada.
-- **Traspaso limpio de la oferta a la obra:** ganaste la licitación y necesitas descomponer las tarifas compuestas de la oferta de vuelta en presupuestos de mano de obra, material, equipo y subcontrato para Procore o el seguimiento de costos del trabajo.
-
-*Nota sobre el alcance:* este banco de trabajo es un motor ágil de estimación y decisiones comerciales, no una herramienta de mediciones 3D BIM ni un ERP completo. Retoma el trabajo justo donde terminan tus mediciones de cantidades y convierte cantidades en bruto en ofertas ganadoras y rentables.
+> 👉 **¿Listo para ahorrar horas en tu próxima licitación?** [**Descubre la estación de trabajo completa de estimación de construcción en Excel en Theseus Workshop**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) *(pago único · descarga inmediata del `.xlsx` · garantía de devolución de 30 días sin preguntas)*
+>
+> 🌐 **¿Todavía estás explorando?** [**Prueba primero la calculadora gratuita del navegador**](https://hyvoid.github.io/construction-estimating/)
 
 ---
 
-## Hojas de cálculo heredadas vs. banco de trabajo automatizado de valoración de BOQ
+## Para quién está diseñada esta herramienta (y cuándo la necesitas hoy)
 
-| Desafío operativo de estimación | Hojas de cálculo manuales de Excel (alto riesgo de ofertar por debajo del costo) | **Banco de trabajo de estimación de construcción y BOQ (solución automatizada)** |
-|---|---|---|
-| **Consistencia de precios unitarios históricos** | Partidas similares se valoran de forma distinta entre ofertas debido a suposiciones y archivos copiados desactualizados. | **Biblioteca de ensamblajes estandarizada:** reutiliza factores validados de consumo de material, mano de obra, equipo y subcontrato cada vez. |
-| **Transparencia de los precios unitarios compuestos** | Las tarifas globales opacas ocultan la productividad de las cuadrillas y los saltos de precios de proveedores. | **Visibilidad completa de costos por recurso:** cada ensamblaje conserva los impulsores de componentes exactos y sus contribuciones al costo unitario. |
-| **Normalización de formatos de BOQ de clientes** | La numeración distinta de cada cliente obliga a horas de reformateo manual y enlaces de `VLOOKUP` rotos. | **Mapeo automatizado de BOQ a ensamblaje:** conserva la numeración del cliente mientras enlaza limpiamente con los ensamblajes internos. |
-| **Control de gastos generales, riesgo y margen** | El porcentaje de markup queda enterrado en fórmulas dispersas en celdas, provocando costosas equivocaciones de revisión de última hora. | **Motor de valoración paramétrico centralizado:** ajusta gastos generales, riesgo o margen en una sola celda para el recálculo instantáneo de toda la oferta. |
-| **Traspaso de licitación a presupuesto (WBS)** | Los PM pierden días dividiendo manualmente los totales ganadores en códigos de costo CSI/WBS. | **Exportación automatizada de descomposición de costos:** expande las estimaciones de ensamblajes en partidas WBS listas para Procore y presupuestos M/L/E/S. |
-| **Retención del acervo de estimación de la empresa** | El conocimiento de estimación desaparece en carpetas antiguas o se pierde cuando el personal rota. | **Base de datos de costos local reutilizable:** cada ensamblaje validado queda guardado localmente como un activo de la empresa que se acumula. |
+Este libro está diseñado para profesionales que quieren **claridad comercial rápida y fiable sin inflado de software**:
 
----
+- **Contratistas generales pequeños y medianos:** estandariza la licitación comercial, residencial y de reformas en todo tu equipo en lugar de empezar con una hoja en blanco en cada solicitud de propuesta.
+- **Estimadores junior y licitadores primerizos:** evita errores de fórmula que pueden frenar tu carrera y entrega de inmediato desgloses de oferta estructurados y auditables que impresionan a directores de proyecto y clientes.
+- **Subcontratistas de oficios especializados (hormigón, MEP, pladur, obra civil):** crea ensamblajes de oficio repetibles para que cotizar ámbitos recurrentes tarde 15 minutos en lugar de una tarde entera.
+- **Medidores de cantidades y estimadores autónomos:** vincula formatos de BOQ de clientes inconsistentes con una biblioteca de precios interna limpia, ejecuta pruebas rápidas de sensibilidad del margen y entrega informes transparentes desde un archivo `.xlsx` local y portátil.
+- **Equipos de preconstrucción y control de proyectos:** elimina la dolorosa entrega posterior a la adjudicación convirtiendo directamente las tarifas de licitación a tanto alzado en códigos de coste WBS estructurados y presupuestos de recursos M/L/E/S.
 
-## La lógica de negocio y la metodología: corregir 4 puntos ciegos ocultos de la licitación
+**Momentos de alta intención en los que esta herramienta se paga a sí misma desde el día 1:**
+- Un cliente envía por correo un BOQ desconocido de 200 partidas con vencimiento en 48 horas, en plena temporada alta de licitaciones.
+- Tus presupuestos históricos de proveedores y tarifas de mano de obra están atrapados en carpetas de proyectos antiguas y desordenadas.
+- Un prestamista, socio o cliente pide ver el desglose real de coste frente a recargo detrás de tu oferta.
+- Acabas de ganar un trabajo y necesitas convertir tu oferta ganadora en un presupuesto de obra de inmediato.
 
-No necesitas un título en mediciones para valorar trabajos con seguridad. Este libro automatiza cuatro reglas probadas de ingeniería de costos para que incluso los principiantes eviten las trampas de licitación que drenan silenciosamente las utilidades:
-
-1. **Punto ciego: valorar con sumas globales "a instinto" → resuelto con *costeo basado en recursos*:** separar cada tarea en **materiales, mano de obra, equipos y subcontratistas** muestra de inmediato qué pasa cuando el concreto sube un 12% o las tarifas de las cuadrillas aumentan, para que negocies con más inteligencia y protejas tu resultado final.
-2. **Punto ciego: tratar cada licitación como un caso único → resuelto con *estimación basada en ensamblajes*:** empaquetar proporciones recurrentes de recursos en **ensamblajes de construcción** reutilizables reduce el trabajo repetitivo de estimación entre un 60% y un 80%, haciendo cada nueva oferta más rápida y consistente que la anterior.
-3. **Punto ciego: mezclar costo, riesgo y utilidad → resuelto con *valoración paramétrica de licitaciones*:** mantener **costo directo**, **gastos generales**, **contingencia de riesgo** y **margen objetivo** en controles separados te permite ejecutar escenarios "what-if" instantáneos y conocer tu precio mínimo exacto antes de ofertar.
-4. **Punto ciego: la desconexión entre oferta y presupuesto → resuelto con *descomposición automatizada de costos*:** descomponer automáticamente las partidas ganadoras de la BOQ de vuelta en presupuestos de recursos M/L/E/S conecta **ganar la licitación** directamente con **controlar el flujo de caja de la obra y el CVR de fin de mes** desde el primer día.
+*Nota de alcance:* se trata de una estación de trabajo ágil de estimación y decisión comercial. Retoma justo después de que termina tu medición de cantidades (planos/BIM) y convierte cantidades sin procesar en ofertas ganadoras y presupuestos estructurados—sin pretender sustituir herramientas pesadas de medición BIM 3D ni sistemas ERP contables completos.
 
 ---
 
-## Por qué construí este sistema reutilizable de ofertas de construcción
+## Tres trampas costosas de la estimación (incluso los licitadores experimentados las pasan por alto)
 
-La mayoría de los equipos de construcción ya poseen valiosos datos históricos de precios de trabajos anteriores; el problema real es que las cotizaciones antiguas no son automáticamente conocimiento de estimación reutilizable. Un trabajo terminado contiene cientos de facturas de proveedores y tarifas de cuadrillas, mientras que cada nueva licitación llega como una BOQ específica del cliente con descripciones y numeración completamente distintas.
+Comprender estas tres trampas clásicas es lo que distingue a los contratistas rentables de los contratistas ocupados que se preguntan adónde fue a parar su dinero a fin de año.
 
-Sin un puente limpio entre esos dos mundos, los equipos recaen en hojas de cálculo manuales repetitivas, tarifas compuestas opacas y un doloroso retrabajo de presupuestos después de la adjudicación.
-
-Construí este libro en torno a un principio práctico: **separa los ensamblajes de costos de construcción reutilizables de las hojas de BOQ específicas de cada proyecto, automatiza todo el emparejamiento y los cálculos de margen en segundo plano, y deja que los contratistas se concentren en ganar trabajo rentable en lugar de pelear con fórmulas de Excel.**
-
----
-
-## Acerca de Theseus Workshop — kits de herramientas de decisión en Excel ligeros y sin conexión
-
-**Theseus Workshop** crea bancos de trabajo de decisión en Excel asequibles y concebidos para funcionar sin conexión, para contratistas prácticos, estimadores, equipos QS y operadores de negocio que quieren **claridad analítica de nivel ejecutivo sin suscripciones SaaS infladas**.
-
-- 📥 [**Consigue este banco de trabajo completo de estimación de costos de construcción y BOQ en Excel (pago único · garantía de 30 días)**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README&utm_content=construction-estimating)
-- 🎁 [**Prueba nuestro producto insignia gratuito de inicio: plantilla mensual de Construction CVR & Accruals en Excel ($0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_est_readme_crosslink)
-- 🧰 [**Explora todos los kits de herramientas de Excel plug-and-play en Theseus Workshop (theseusworkshop.com)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
-
----
-
-## Detalles técnicos
+### Trampa 1: Reutilizar una tarifa compuesta histórica sin revisar sus componentes
+- **El error:** ver «Losa de hormigón — USD 70.90/$\text{m}^2$» del trabajo del año pasado y copiarla directamente en una nueva licitación.
+- **Por qué falla:** una tarifa compuesta oculta cinco supuestos distintos (espesor, proporción de armado, complejidad del encofrado, productividad de la cuadrilla, bombeo). Si la nueva losa requiere un armado más pesado o un acceso a obra más difícil, copiar el antiguo importe a tanto alzado borra silenciosamente tu beneficio.
+- **La solución:** almacena las tarifas como **ensamblajes** transparentes para que puedas verificar y ajustar factores de uso concretos en segundos, manteniendo actualizada de forma centralizada tu biblioteca de costes unitarios.
 
 <details>
-<summary><strong>Para revisores técnicos, practicantes de Excel y colaboradores de estimación de construcción (arquitectura de 8 hojas, 3 trampas de licitación, ejemplo resuelto, fórmulas de matrices dinámicas y reglas de validación)</strong></summary>
+<summary>Ver la lógica de cálculo — Acumulación de componentes del ensamblaje</summary>
 
-### Arquitectura del libro
+Para cada componente dentro de un ensamblaje:
+$$\text{Extended Cost} = \text{Usage Factor} \times \text{Component Unit Rate}$$
 
-El libro está organizado en torno a un flujo de datos controlado:
+El coste unitario directo del ensamblaje es la suma de sus componentes:
+$$\text{Assembly Base Rate} = \sum \text{Extended Cost}$$
 
-**Configuración del sistema → Biblioteca de costos → Biblioteca de ensamblajes → Mapeo de licitación → Motor de estimación → Salidas**
+```excel
+=XLOOKUP(
+    C2:INDEX(C:C,COUNTA(C:C)),
+    '02_Cost_Library'!A2:A10000,
+    '02_Cost_Library'!H2:H10000,
+    0
+)
+```
 
-La arquitectura separa los datos fuente, la lógica de estimación reutilizable, el mapeo específico del proyecto, los cálculos de valoración y los reportes posteriores.
+</details>
+
+### Trampa 2: Aplicar el margen de beneficio solo al coste directo (olvidando la base de gastos generales y riesgo)
+- **El error:** tomar el coste directo (USD 70,900) y sumar gastos generales (10%), riesgo (5%) y margen (12%) todos sobre exactamente la misma base de coste ($70,900 \times 27\% = 19,143$), lo que da **USD 90,043**.
+- **Por qué falla:** los gastos generales y el riesgo son costes reales del proyecto que inmovilizan tu capital y tu supervisión. En una fijación de precios comercial secuencial, tu margen objetivo debe ganarse sobre la base de coste completa (directo + gastos generales + riesgo = USD 81,535), lo que da **USD 91,319.20**. En una sola partida, eso son **USD 1,276** que se quedan sobre la mesa; en una licitación de USD 1M, este error matemático silencioso cuesta más de **USD 18,000** en beneficio perdido.
+- **La solución:** separa claramente coste directo, gastos generales, riesgo y margen en capas de fórmulas secuenciales controladas por `01_Settings`.
+
+<details>
+<summary>Ver la lógica de cálculo — Fijación de precios comercial secuencial</summary>
+
+$$\text{Sell Price} = \text{Direct Cost} \times (1 + \text{Overhead Rate} + \text{Risk Rate}) \times (1 + \text{Margin Rate})$$
+
+```excel
+Overhead Amount      = Base Cost Total * Overhead Rate
+Risk Allowance       = Base Cost Total * Risk Rate
+Subtotal Before Margin = Base Cost Total + Overhead Amount + Risk Allowance
+Margin Amount        = Subtotal Before Margin * Margin Rate
+Final Sell Price     = Subtotal Before Margin + Margin Amount
+```
+
+*Nota:* este modelo secuencial aplica el porcentaje de margen configurado como recargo sobre el subtotal previo al margen (no como divisor sobre los ingresos finales), manteniendo los ajustes comerciales intuitivos y auditables.
+
+</details>
+
+### Trampa 3: Entregar el precio de venta de la licitación al equipo de obra como presupuesto del proyecto
+- **El error:** exportar la tarifa de venta compuesta final (USD 91.32/$\text{m}^2$) directamente al seguimiento de costes de obra después de ganar la licitación.
+- **Por qué falla:** primero, dar el precio de venta a los equipos de obra esconde tu colchón de beneficio dentro de su presupuesto de gasto. Segundo, una tarifa compuesta de losa no puede decirte si estás gastando demasiado en entregas de hormigón o en horas de mano de obra.
+- **La solución:** retira automáticamente los recargos comerciales y descompón cada ensamblaje del BOQ asignado en **presupuestos de recursos directos**, clasificados por Material (`M`), Mano de obra (`L`), Equipos (`E`) y Subcontratación (`S`).
+
+<details>
+<summary>Ver la lógica de cálculo — Desglose del presupuesto por componentes</summary>
+
+Para cada componente perteneciente a una partida del BOQ asignada:
+$$\text{Component Budget} = \text{Tender Quantity} \times \text{Usage Factor} \times \text{Component Unit Rate}$$
+
+| Categoría de coste | Código de exportación estándar |
+|---|---|
+| Material | `M` |
+| Mano de obra | `L` |
+| Equipos | `E` |
+| Subcontratación | `S` |
+
+</details>
+
+---
+
+## Arquitectura técnica y documentación de fórmulas
+
+<details>
+<summary><strong>Haz clic para expandir:</strong> arquitectura del libro de 8 pestañas, flujo de datos, fórmulas de Excel 365 y reglas de validación de datos (para revisores técnicos y profesionales de Excel)</summary>
+
+### 1. Arquitectura del libro y flujo de datos controlado
+
+El libro separa los datos maestros de coste, la lógica de estimación reutilizable, las entradas del BOQ específicas del proyecto, las reglas de precios y las salidas ejecutivas en 8 pestañas estructuradas:
+
+**`01_Settings` $\rightarrow$ `02_Cost_Library` $\rightarrow$ `03_Assembly_Library` $\rightarrow$ `05_Tender_Mapping` $\rightarrow$ `06_Estimate_Engine` / `07_Procore_Export` $\rightarrow$ `08_Tender_Dashboard`**
 
 | Hoja | Módulo | Responsabilidad principal | Rol de los datos |
 |---|---|---|---|
-| `01_Settings` | Configuración del sistema | Mantiene los parámetros de gastos generales, riesgo y margen. | Entrada manual |
-| `02_Cost_Library` | Base de datos de costos estandarizada | Almacena tarifas estandarizadas de material, mano de obra, equipo y subcontrato. | Entrada manual + total calculado |
-| `03_Assembly_Library` | Fábrica de ensamblajes | Combina códigos de costo y factores de uso en ensamblajes de construcción reutilizables. | Entrada manual + datos de componentes calculados |
-| `04_Tender_Import` | Entrada de BOQ | Conserva los números de partida, descripciones, cantidades y unidades originales de la BOQ del cliente. | Entrada manual |
-| `05_Tender_Mapping` | Mapeo de BOQ a ensamblaje | Conecta las partidas de licitación del cliente con los Assembly ID internos. | Datos importados + asignación manual + tarifas calculadas |
-| `06_Estimate_Engine` | Motor de valoración | Calcula costos directos, gastos generales, provisión de riesgo, margen y precios de venta. | Generado por fórmulas |
-| `07_Procore_Export` | Exportación de presupuestos | Expande los componentes de los ensamblajes en registros de presupuesto por código de costo y categoría de costo. | Generado por fórmulas |
-| `08_Tender_Dashboard` | Panel de decisiones | Presenta totales de la licitación, margen bruto y composición de costos. | Salida de reportes |
-
-#### Flujo de datos
+| `01_Settings` | Configuración del sistema | Centraliza los parámetros de gastos generales, contingencia y margen. | Entrada manual |
+| `02_Cost_Library` | Base de datos de costes estándar | Almacena precios unitarios estandarizados de materiales, mano de obra, equipos y subcontratación. | Entrada manual + tarifa base calculada |
+| `03_Assembly_Library` | Fábrica de ensamblajes | Combina códigos de coste y factores de uso en ensamblajes de construcción reutilizables. | Entrada manual + búsqueda dinámica de componentes |
+| `04_Tender_Import` | Entrada del BOQ del cliente | Conserva los números de partida, descripciones, cantidades y unidades originales del BOQ del cliente. | Pegado manual |
+| `05_Tender_Mapping` | Puente BOQ a ensamblaje | Vincula las filas de licitación del cliente con los ID de ensamblaje internos y marca las partidas sin asignar. | Importación dinámica + selección + acumulación |
+| `06_Estimate_Engine` | Motor de precios comercial | Calcula costes directos, gastos generales, asignación por riesgo, margen y tarifas de venta unitarias. | 100% basado en fórmulas |
+| `07_Procore_Export` | Descomposición del presupuesto WBS | Despliega los ensamblajes asignados en códigos de coste y líneas de presupuesto M/L/E/S. | 100% basado en fórmulas |
+| `08_Tender_Dashboard` | Vista de decisión ejecutiva | Muestra el valor total de la licitación, la exposición al coste directo, el % de margen y la mezcla de recursos. | Capa de informes automatizada |
 
 ```text
 01_Settings
@@ -210,458 +244,181 @@ La arquitectura separa los datos fuente, la lógica de estimación reutilizable,
 06_Estimate_Engine     07_Procore_Export
      │                      │
      ▼                      ▼
-08_Tender_Dashboard    Procore Budget Import
+08_Tender_Dashboard    Procore / Job-Cost Budget Import
 ```
 
-#### Principios de arquitectura
+### 2. Distinción entre los niveles clave de datos
 
-1. **Separar los costos estándar de las cantidades específicas del proyecto:** la biblioteca de costos almacena precios unitarios reutilizables; la importación de licitación almacena cantidades de BOQ específicas del cliente, vinculadas mediante las capas de biblioteca de ensamblajes y mapeo de licitación.
-2. **Usar los ensamblajes como interfaz de estimación:** una actividad de construcción se representa mediante un Assembly ID que contiene múltiples componentes de costo subyacentes y factores de uso.
-3. **Mantener centralizados los supuestos de valoración:** `01_Settings` actúa como el punto único de control de los parámetros de gastos generales, riesgo y margen.
-4. **Preservar la trazabilidad de costos a nivel de componente:** `06_Estimate_Engine` calcula los precios de venta de la licitación, mientras que `07_Procore_Export` reconstruye los costos directos subyacentes de los componentes en lugar de exportar tarifas compuestas de ensamblaje.
-5. **Separar las salidas de estimación de los datos fuente:** los paneles y las exportaciones consumen resultados calculados sin requerir reestructuración manual de los registros fuente.
-
-#### Flujo de dependencias y validación
-
-| Etapa | Dependencia | Enfoque de validación |
+| Nivel de datos | Identificador clave | Función en el sistema |
 |---|---|---|
-| Biblioteca de costos | Códigos de costo únicos | Códigos duplicados, descripciones faltantes, tarifas inválidas |
-| Biblioteca de ensamblajes | Códigos de costo existentes | Códigos de componente desconocidos, factores de uso faltantes |
-| Importación de licitación | BOQ del cliente | Números de partida, descripciones, cantidades y unidades faltantes |
-| Mapeo de licitación | Assembly ID válidos | Partidas de BOQ sin mapear y asignaciones de ensamblaje inválidas |
-| Motor de estimación | Mapeo + configuración | Mapeos faltantes, parámetros de valoración inválidos, cantidades en cero |
-| Exportación a Procore | Ensamblajes mapeados + biblioteca de costos | Consistencia de códigos de costo y clasificación de categorías de costo |
-| Dashboard | Estimación completada | Conciliación de totales y composición de costos |
+| **Nivel de componente** | `Cost Code` | Tarifa unitaria estandarizada de un único recurso subyacente (material, mano de obra, equipos o subcontratación). |
+| **Nivel de ensamblaje** | `Assembly ID` | Paquete de trabajo de construcción reutilizable que combina varios códigos de coste y sus ratios de uso por unidad de salida. |
 
-### Distinción importante del modelo de datos
+### 3. Plano de fórmulas de referencia (matrices dinámicas de Excel 365)
 
-| Nivel | Objeto | Significado |
-|---|---|---|
-| Nivel de componente | Cost Code | El costo estandarizado de un recurso individual de material, mano de obra, equipo o subcontrato. |
-| Nivel de ensamblaje | Assembly ID | Una actividad de construcción reutilizable compuesta por múltiples componentes de costo y factores de uso. |
+El libro de producción aprovecha las funciones modernas de matrices dinámicas de Excel 365 (`LET`, `FILTER`, `XLOOKUP`, `MAP`, `LAMBDA`, `REDUCE`, `HSTACK`, `VSTACK`) para que las filas se expandan automáticamente sin arrastrar fórmulas manualmente.
 
-Ejemplo ilustrativo de ensamblaje (losa de concreto armado de 150 mm):
-
-| Componente | Consumo por $\text{m}^2$ | Precio unitario | Costo extendido |
-|---|---:|---:|---:|
-| Concreto | $0.15\text{ m}^3$ | $150.00 / $\text{m}^3$ | $22.50 |
-| Refuerzo | $0.012\text{ t}$ | $1,200.00 / t | $14.40 |
-| Encofrado | $1.00\text{ m}^2$ | $18.00 / $\text{m}^2$ | $18.00 |
-| Mano de obra | $0.35\text{ hr}$ | $35.00 / hr | $12.25 |
-| Bombeo | $0.15\text{ m}^3$ | $25.00 / $\text{m}^3$ | $3.75 |
-| **Costo directo del ensamblaje** | | | **$70.90 / $\text{m}^2$** |
-
-*Ejemplo ilustrativo de ensamblaje. Las tarifas y los factores de consumo reales deben establecerse a partir de los pliegos del proyecto, los registros históricos y las condiciones del mercado local.*
-
----
-
-### Tres trampas que atrapan incluso a estimadores de construcción experimentados
-
-#### Trampa 1: tratar una tarifa de ensamblaje como un costo directo de recurso
-
-**La decisión:** reutilizar un precio unitario histórico para una partida nueva de licitación.
-
-**El problema oculto:** la tarifa histórica es un ensamblaje de construcción compuesto, no el precio de un recurso individual. Las cantidades de material, los requerimientos de mano de obra, el consumo de equipo y las contribuciones de subcontrato pueden diferir bajo el nuevo pliego.
-
-| Enfoque | Resultado de la estimación |
-|---|---|
-| Incorrecto | Aplicar la tarifa histórica de $70.90/$\text{m}^2$ sin verificar su composición. |
-| Corregido | Revisar las cantidades de concreto, refuerzo, encofrado, mano de obra y bombeo contra el nuevo pliego antes de reutilizarla. |
-
-<details>
-<summary>Referencia de cálculo — costo de los componentes del ensamblaje</summary>
-
-```excel
-Extended Cost = Usage Factor * Component Unit Rate
-Assembly Base Rate = SUM(Extended Cost)
-```
-
-Búsqueda de la tarifa del componente en `02_Cost_Library`:
-
-```excel
-=XLOOKUP(
-    C2:INDEX(C:C,COUNTA(C:C)),
-    '02_Cost_Library'!A2:A10000,
-    '02_Cost_Library'!H2:H10000,
-    0
-)
-```
-
-</details>
-
-#### Trampa 2: confundir el markup con el margen de utilidad
-
-**La decisión:** aumentar el costo directo de construcción en un punto porcentual y asumir que el monto resultante representa la utilidad deseada.
-
-**El problema oculto:** los gastos generales, la provisión de riesgo y el margen son componentes de valoración distintos. Aplicar el margen sobre la base de costo incorrecta cambia el precio final de venta.
-
-Asume Costo Directo = $70,900, Gastos Generales = 10%, Riesgo = 5%, Margen Objetivo = 12%:
-
-| Cálculo | Monto |
-|---|---:|
-| Costo directo | $70,900.00 |
-| Gastos generales (10% del costo directo) | $7,090.00 |
-| Provisión de riesgo (5% del costo directo) | $3,545.00 |
-| Subtotal antes del margen | $81,535.00 |
-| Margen (12% del subtotal) | $9,784.20 |
-| **Precio final de venta** | **$91,319.20** |
-
-<details>
-<summary>Referencia de cálculo — valoración de la licitación</summary>
-
-```excel
-Overhead Amount = Base Cost Total * Overhead Rate
-Risk Allowance = Base Cost Total * Risk Rate
-Subtotal Before Margin = Base Cost Total + Overhead Amount + Risk Allowance
-Margin Amount = Subtotal Before Margin * Margin Rate
-Final Sell Price = Subtotal Before Margin + Margin Amount
-```
-
-Expresado matemáticamente:
-
-$$\text{SellPrice} = \text{DirectCost} \times (1 + \text{OverheadRate} + \text{RiskRate}) \times (1 + \text{MarginRate})$$
-
-*Nota: este es un modelo secuencial de markup; el monto del margen se aplica sobre el subtotal previo al margen en lugar de expresarse directamente como margen bruto sobre los ingresos finales.*
-
-</details>
-
-#### Trampa 3: exportar costos compuestos de ensamblaje en lugar de componentes de costo del proyecto
-
-**La decisión:** transferir la tarifa compuesta final del ensamblaje directamente al presupuesto del proyecto.
-
-**El problema oculto:** una tarifa compuesta es útil para licitar, pero pierde la separación a nivel de recursos (concreto, acero, encofrado, mano de obra, bombeo) necesaria para el seguimiento de costos del trabajo.
-
-Para $1,000\text{ m}^2$ de trabajo de losa, los presupuestos originales a nivel de componente deberían ser:
-
-| Componente de costo | Presupuesto original |
-|---|---:|
-| Concreto | $22,500.00 |
-| Refuerzo | $14,400.00 |
-| Encofrado | $18,000.00 |
-| Mano de obra | $12,250.00 |
-| Bombeo | $3,750.00 |
-| **Total** | **$70,900.00** |
-
-<details>
-<summary>Referencia de cálculo — exportación de presupuesto a nivel de componente</summary>
-
-```excel
-Component Budget = Tender Quantity * Usage Factor * Component Unit Rate
-```
-
-Códigos de Cost Category previstos:
-
-| Cost Category | Código |
-|---|---|
-| Material | M |
-| Labor | L |
-| Equipment | E |
-| Subcontract | S |
-| Other | O |
-
-*Nota: la fórmula actual del blueprint clasifica los componentes en M/L/E/S mediante una verificación basada en prioridades; se puede añadir una regla explícita de categoría O si se requiere.*
-
-</details>
-
----
-
-### Escenario de ejemplo: valoración de una losa de concreto armado de 150 mm ($1,000\text{ m}^2$)
-
-#### 1. Entradas en bruto
-
-| Entrada | Valor |
-|---|---:|
-| Partida de BOQ | 1.1 |
-| Descripción | Losa de concreto armado de 150 mm |
-| Cantidad de licitación | $1,000\text{ m}^2$ |
-| Assembly ID | ASM-SLAB-150 |
-| Tarifa de gastos generales / riesgo / margen | 10% / 5% / 12% |
-
-#### 2. Resumen de costo directo y valoración de la licitación
-
-$$\text{Direct Cost} = 1,000 \times \$70.90 = \$70,900.00$$
-
-| Componente de valoración | Cálculo | Monto |
-|---|---|---:|
-| Costo directo | $1,000 \times \$70.90$ | $70,900.00 |
-| Gastos generales | $\$70,900 \times 10\%$ | $7,090.00 |
-| Riesgo | $\$70,900 \times 5\%$ | $3,545.00 |
-| Margen | $\$81,535 \times 12\%$ | $9,784.20 |
-| **Precio de venta** | | **$91,319.20** |
-
-$$\text{Unit Sell Rate} = \frac{\$91,319.20}{1,000} = \$91.3192/\text{m}^2$$
-
-Esto le da al estimador tres números cristalinos antes de presentar: **$70.90/$\text{m}^2$** (costo directo), **$81.535/$\text{m}^2$** (punto de equilibrio previo al margen incluyendo gastos generales y riesgo) y **$91.3192/$\text{m}^2$** (tarifa final de venta de la licitación).
-
----
-
-### Referencia de fórmulas
-
-Las siguientes fórmulas documentan la lógica de cálculo asumiendo soporte de matrices dinámicas de Microsoft 365 / Excel 2021+.
-
-<details>
-<summary>01 — Biblioteca de costos: cálculo del costo del recurso (`02_Cost_Library!H2`)</summary>
-
+#### A. Biblioteca de costes — Tarifa base total (`02_Cost_Library!H2`)
 ```excel
 =LET(
-    active_rows,
-        FILTER(A2:G10000,A2:A10000<>""),
-    material,
-        CHOOSECOLS(active_rows,4),
-    labor,
-        CHOOSECOLS(active_rows,5),
-    equip,
-        CHOOSECOLS(active_rows,6),
-    subcon,
-        CHOOSECOLS(active_rows,7),
-    material+labor+equip+subcon
+    active_rows, FILTER(A2:G10000, A2:A10000<>""),
+    material, CHOOSECOLS(active_rows, 4),
+    labor,    CHOOSECOLS(active_rows, 5),
+    equip,    CHOOSECOLS(active_rows, 6),
+    subcon,   CHOOSECOLS(active_rows, 7),
+    material + labor + equip + subcon
 )
 ```
 
-</details>
-
-<details>
-<summary>02 — Biblioteca de ensamblajes: recuperación y extensión de costos de componentes (`03_Assembly_Library`)</summary>
-
-**Unidad del componente — `E2`**
-
+#### B. Biblioteca de ensamblajes — Búsqueda dinámica y extensión de componentes (`03_Assembly_Library`)
 ```excel
-=XLOOKUP(
-    C2:INDEX(C:C,COUNTA(C:C)),
-    '02_Cost_Library'!A2:A10000,
-    '02_Cost_Library'!C2:C10000,
-    "Unknown Code"
-)
+/* Component Unit (E2) */
+=XLOOKUP(C2:INDEX(C:C,COUNTA(C:C)), '02_Cost_Library'!A2:A10000, '02_Cost_Library'!C2:C10000, "Unknown Code")
+
+/* Component Unit Rate (F2) */
+=XLOOKUP(C2:INDEX(C:C,COUNTA(C:C)), '02_Cost_Library'!A2:A10000, '02_Cost_Library'!H2:H10000, 0)
+
+/* Extended Cost (G2) */
+=D2:INDEX(D:D,COUNTA(D:D)) * F2#
 ```
 
-**Precio unitario del componente — `F2`**
-
+#### C. Asignación de licitación — Acumulación BOQ a ensamblaje (`05_Tender_Mapping`)
 ```excel
-=XLOOKUP(
-    C2:INDEX(C:C,COUNTA(C:C)),
-    '02_Cost_Library'!A2:A10000,
-    '02_Cost_Library'!H2:H10000,
-    0
-)
-```
+/* Retrieve Active Client BOQ Rows (A2) */
+=FILTER('04_Tender_Import'!A2:C10000, '04_Tender_Import'!A2:A10000<>"")
 
-**Costo extendido — `G2`**
+/* Assembly Description & Coverage Flag (E2) */
+=XLOOKUP(D2:INDEX(D:D,COUNTA(D:D)), '03_Assembly_Library'!A2:A10000, '03_Assembly_Library'!B2:B10000, "Waiting for Mapping...", 0)
 
-```excel
-=D2:INDEX(D:D,COUNTA(D:D))*F2#
-```
-
-</details>
-
-<details>
-<summary>03 — Mapeo de licitación: cálculo de BOQ a ensamblaje (`05_Tender_Mapping`)</summary>
-
-**Recuperación de la entrada de licitación — `A2`**
-
-```excel
-=FILTER(
-    '04_Tender_Import'!A2:C10000,
-    '04_Tender_Import'!A2:A10000<>""
-)
-```
-
-**Descripción del ensamblaje — `E2`**
-
-```excel
-=XLOOKUP(
-    D2:INDEX(D:D,COUNTA(D:D)),
-    '03_Assembly_Library'!A2:A10000,
-    '03_Assembly_Library'!B2:B10000,
-    "Waiting for Mapping...",
-    0
-)
-```
-
-**Tarifa base del ensamblaje — `F2`**
-
-```excel
+/* Assembly Base Unit Rate via MAP + SUMIFS (F2) */
 =MAP(
     D2:INDEX(D:D,COUNTA(D:D)),
-    LAMBDA(
-        assembly_id,
-        SUMIFS(
-            '03_Assembly_Library'!G2:G10000,
-            '03_Assembly_Library'!A2:A10000,
-            assembly_id
-        )
-    )
+    LAMBDA(assembly_id, SUMIFS('03_Assembly_Library'!G2:G10000, '03_Assembly_Library'!A2:A10000, assembly_id))
 )
+
+/* Base Cost Total (G2) */
+=C2:INDEX(C:C,COUNTA(C:C)) * F2#
 ```
 
-**Total de costo base — `G2`**
-
+#### D. Motor de estimación — Precios paramétricos (`06_Estimate_Engine`)
 ```excel
-=C2:INDEX(C:C,COUNTA(C:C))*F2#
-```
+/* Pull Item & Base Cost (A2) */
+=CHOOSECOLS(FILTER('05_Tender_Mapping'!A2:G10000, '05_Tender_Mapping'!A2:A10000<>""), 1, 7)
 
-</details>
-
-<details>
-<summary>04 — Motor de estimación: cálculo de gastos generales, riesgo y margen (`06_Estimate_Engine`)</summary>
-
-**Entrada de cálculo — `A2`**
-
-```excel
-=CHOOSECOLS(
-    FILTER(
-        '05_Tender_Mapping'!A2:G10000,
-        '05_Tender_Mapping'!A2:A10000<>""
-    ),
-    1,
-    7
+/* Sequential Overhead, Risk, Margin & Sell Price (C2) */
+=LET(
+    base_costs,    B2:INDEX(B:B,COUNTA(B:B)),
+    overhead_rate, XLOOKUP("Overhead Rate", '01_Settings'!A2:A100, '01_Settings'!B2:B100, 0),
+    risk_rate,     XLOOKUP("Risk Rate",     '01_Settings'!A2:A100, '01_Settings'!B2:B100, 0),
+    margin_rate,   XLOOKUP("Margin Rate",   '01_Settings'!A2:A100, '01_Settings'!B2:B100, 0),
+    overhead_amt,  base_costs * overhead_rate,
+    risk_amt,      base_costs * risk_rate,
+    sub_for_margin, base_costs + overhead_amt + risk_amt,
+    margin_amt,    sub_for_margin * margin_rate,
+    total_sell,    sub_for_margin + margin_amt,
+    HSTACK(overhead_amt, risk_amt, margin_amt, total_sell)
 )
+
+/* Unit Selling Rate (G2) */
+=F2# / FILTER('05_Tender_Mapping'!C2:C10000, '05_Tender_Mapping'!A2:A10000<>"")
 ```
 
-**Cálculo de valoración — `C2`**
-
+#### E. Exportación a Procore — Reconstrucción automatizada del presupuesto de recursos (`07_Procore_Export!A2`)
 ```excel
 =LET(
-    base_costs,
-        B2:INDEX(B:B,COUNTA(B:B)),
-    overhead_rate,
-        XLOOKUP("Overhead Rate",'01_Settings'!A2:A100,'01_Settings'!B2:B100,0),
-    risk_rate,
-        XLOOKUP("Risk Rate",'01_Settings'!A2:A100,'01_Settings'!B2:B100,0),
-    margin_rate,
-        XLOOKUP("Margin Rate",'01_Settings'!A2:A100,'01_Settings'!B2:B100,0),
-    overhead_amt,
-        base_costs*overhead_rate,
-    risk_amt,
-        base_costs*risk_rate,
-    sub_for_margin,
-        base_costs+overhead_amt+risk_amt,
-    margin_amt,
-        sub_for_margin*margin_rate,
-    total_sell,
-        sub_for_margin+margin_amt,
-    HSTACK(overhead_amt,risk_amt,margin_amt,total_sell)
-)
-```
-
-**Tarifa de venta unitaria — `G2`**
-
-```excel
-=F2#/FILTER('05_Tender_Mapping'!C2:C10000,'05_Tender_Mapping'!A2:A10000<>"")
-```
-
-</details>
-
-<details>
-<summary>05 — Exportación a Procore: reconstrucción del presupuesto a nivel de componente (`07_Procore_Export!A2`)</summary>
-
-```excel
-=LET(
-    tender_mapped,
-        FILTER(
-            '05_Tender_Mapping'!A2:G10000,
-            ('05_Tender_Mapping'!A2:A10000<>"")*
-            ('05_Tender_Mapping'!D2:D10000<>"")
-        ),
-    item_nos, CHOOSECOLS(tender_mapped,1),
-    qtys, CHOOSECOLS(tender_mapped,3),
-    assembly_ids, CHOOSECOLS(tender_mapped,4),
+    tender_mapped, FILTER('05_Tender_Mapping'!A2:G10000, ('05_Tender_Mapping'!A2:A10000<>"")*('05_Tender_Mapping'!D2:D10000<>"")),
+    item_nos,      CHOOSECOLS(tender_mapped, 1),
+    qtys,          CHOOSECOLS(tender_mapped, 3),
+    assembly_ids,  CHOOSECOLS(tender_mapped, 4),
     REDUCE(
         {"WBS Code","Cost Code","Category","Original Budget"},
         SEQUENCE(ROWS(tender_mapped)),
-        LAMBDA(
-            acc, idx,
+        LAMBDA(acc, idx,
             LET(
-                current_wbs, INDEX(item_nos,idx),
-                current_qty, INDEX(qtys,idx),
-                current_assembly, INDEX(assembly_ids,idx),
-                assembly_components,
-                    FILTER(
-                        '03_Assembly_Library'!C2:G10000,
-                        '03_Assembly_Library'!A2:A10000=current_assembly
-                    ),
-                comp_codes, CHOOSECOLS(assembly_components,1),
-                comp_factors, CHOOSECOLS(assembly_components,2),
-                comp_rates, CHOOSECOLS(assembly_components,4),
-                row_budget,
-                    MAP(
-                        SEQUENCE(ROWS(assembly_components)),
-                        LAMBDA(
-                            r_idx,
-                            LET(
-                                code, INDEX(comp_codes,r_idx),
-                                factor, INDEX(comp_factors,r_idx),
-                                rate, INDEX(comp_rates,r_idx),
-                                sub_budget, current_qty*factor*rate,
-                                category,
-                                    IFS(
-                                        XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!D2:D10000,0)>0,"M",
-                                        XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!E2:E10000,0)>0,"L",
-                                        XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!F2:F10000,0)>0,"E",
-                                        TRUE,"S"
-                                    ),
-                                HSTACK(current_wbs,code,category,sub_budget)
-                            )
-                        )
-                    ),
-                VSTACK(acc,row_budget)
+                current_wbs,         INDEX(item_nos, idx),
+                current_qty,         INDEX(qtys, idx),
+                current_assembly,    INDEX(assembly_ids, idx),
+                assembly_components, FILTER('03_Assembly_Library'!C2:G10000, '03_Assembly_Library'!A2:A10000=current_assembly),
+                comp_codes,          CHOOSECOLS(assembly_components, 1),
+                comp_factors,        CHOOSECOLS(assembly_components, 2),
+                comp_rates,          CHOOSECOLS(assembly_components, 4),
+                row_budget, MAP(SEQUENCE(ROWS(assembly_components)), LAMBDA(r_idx,
+                    LET(
+                        code,       INDEX(comp_codes, r_idx),
+                        factor,     INDEX(comp_factors, r_idx),
+                        rate,       INDEX(comp_rates, r_idx),
+                        sub_budget, current_qty * factor * rate,
+                        category,   IFS(
+                            XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!D2:D10000,0)>0, "M",
+                            XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!E2:E10000,0)>0, "L",
+                            XLOOKUP(code,'02_Cost_Library'!A2:A10000,'02_Cost_Library'!F2:F10000,0)>0, "E",
+                            TRUE, "S"
+                        ),
+                        HSTACK(current_wbs, code, category, sub_budget)
+                    )
+                )),
+                VSTACK(acc, row_budget)
             )
         )
     )
 )
 ```
 
-**Notas de implementación:** clasifica cada Cost Code por su primera tarifa de recurso positiva (M → L → E → S); usa el número de partida de la licitación como WBS predeterminado; exporta presupuestos directos de componentes (excluyendo gastos generales comerciales, riesgo y margen); verifica el mapeo de columnas contra la plantilla actual de importación a Procore de tu empresa antes de cargar.
+### 4. Mejores prácticas, compatibilidad y reglas de higiene de datos
 
-</details>
+- **Requisito de software:** requiere **Microsoft Excel 365** (o Excel 2021+ con matrices dinámicas, `LET`, `LAMBDA`, `HSTACK`, `VSTACK`).
+- **Mantén las tablas de entrada contiguas:** evita dejar filas vacías dentro de tu biblioteca de costes, biblioteca de ensamblajes o tabla de importación del BOQ para que las matrices dinámicas se expandan limpiamente hasta 10,000 filas.
+- **Una categoría principal por código de coste:** para una clasificación precisa del presupuesto `M / L / E / S` en `07_Procore_Export`, asigna cada código de coste a una sola columna de recurso principal (material, mano de obra, equipos o subcontratación).
+- **Líneas de BOQ con cantidad cero:** revisa las partidas de marcador de posición con cantidad cero antes de la presentación final para evitar tarifas unitarias por división entre cero.
+- **Comprobación de importación en Procore:** `07_Procore_Export` genera presupuestos directos de recursos usando el número de partida del BOQ como código WBS predeterminado; confirma que los encabezados de columna y los códigos de coste coinciden con la plantilla de importación de presupuesto de Procore específica de tu empresa antes de subir el archivo.
 
----
-
-### Reglas de validación y notas de implementación
-
-| Campo / área | Regla de validación | Comportamiento esperado ante error |
+| Etapa de validación | Comprobación de control clave | Comportamiento de protección integrado |
 |---|---|---|
-| Cost Code | Debe ser único; cada componente de ensamblaje debe hacer referencia a un Cost Code existente. | Señalar duplicados o mostrar `Unknown Code`. |
-| Cost Description & Unit | Debe estar poblado con unidades de medida válidas. | Señalar registros maestros incompletos. |
-| Resource Rates & Usage Factors | Numéricos y no negativos. | Rechazar o señalar valores inválidos. |
-| Tender Item No, Qty & Unit | Debe estar poblado; cantidades numéricas y no negativas. | Señalar campos faltantes; proteger contra la división por cero en la tarifa de venta unitaria. |
-| Assigned Assembly | Cada fila de BOQ valorada debe mapear a un Assembly ID válido. | Mostrar `Waiting for Mapping...` en las filas sin mapear. |
-| Overhead / Risk / Margin Rates | Porcentajes válidos no negativos. | Señalar parámetros de valoración inválidos. |
-| WBS / Procore Cost Code & Category | Debe alinearse con el WBS de la empresa objetivo y los códigos de categoría aceptados. | Validar y conciliar el presupuesto total exportado contra los costos directos mapeados. |
-
-**Notas de entorno e integridad:** requiere **Microsoft 365, Excel 2021, Excel 2024 o WPS moderno** con soporte de matrices dinámicas (`LET`, `MAP`, `LAMBDA`, `REDUCE`, `VSTACK`, `HSTACK`, `FILTER`, `XLOOKUP`). Mantén las áreas de derrame dinámico despejadas y evita filas en blanco dentro de las columnas de entrada contiguas indexadas por `COUNTA`. Los rangos predeterminados del blueprint cubren hasta la fila 10,000.
+| `02_Cost_Library` | Códigos de coste únicos y tarifas numéricas no negativas | Evita búsquedas duplicadas y tarifas base distorsionadas |
+| `03_Assembly_Library` | Referencias de códigos de coste válidas y unidades de uso compatibles | Marca los códigos no válidos de inmediato como `"Unknown Code"` |
+| `05_Tender_Mapping` | Cobertura del 100% de BOQ a ensamblaje | Marca las partidas sin precio como `"Waiting for Mapping..."` |
+| `06_Estimate_Engine` | Porcentajes de configuración válidos y cantidades positivas | Aísla limpiamente coste directo, gastos generales, riesgo y margen |
+| `07_Procore_Export` | Conciliación del presupuesto directo | La suma de las líneas M/L/E/S desglosadas concuerda con el coste directo asignado |
 
 </details>
 
 ---
 
-## Otras herramientas de esta serie
+## Sobre Theseus Workshop y las herramientas completas de flujo de trabajo para la construcción
 
-Explora más kits de herramientas de decisión en Excel, ligeros y plug-and-play, de **[Theseus Workshop](https://theseusworkshop.com/)**:
+**Theseus Workshop** crea estaciones de trabajo de decisión en Excel ligeras y que priorizan el funcionamiento sin conexión para pequeñas y medianas empresas—ofreciendo a contratistas y directivos el poder analítico del software empresarial **sin suscripciones recurrentes, curvas de aprendizaje pronunciadas ni funciones infladas que nunca usas.**
 
-- 🎁 **[Plantilla mensual de Construction CVR & Accruals en Excel (gratis · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *empieza aquí gratis:* concilia a fin de mes el valor certificado, los devengos de obra no facturados, el riesgo de variaciones y las proyecciones de utilidad del EAC.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — integra presupuestos, órdenes de cambio, facturación por avance del SOV, Retainage y flujo de caja rodante en un único marco de control de un solo proyecto.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — compara las estimaciones de construcción con los costos reales durante toda la ejecución del proyecto usando formatos estándar AIA.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — estima los costos de construcción residencial a partir de mediciones y tarifas de la BOQ, mientras rastreas los presupuestos aprobados frente al gasto real.
-- **[Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — calcula volúmenes de concreto de cimentación, áreas de encofrado, cantidades de movimiento de tierras, listados de doblado de barras (BBS) y valores de oferta de la BOQ a partir de dimensiones estructurales medidas.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — estima la excavación de túneles por perforación y voladura, el sostenimiento, los equipos y los costos de mano de obra en una BOQ completa.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — compara fuentes de energía industriales sobre una base real de TCO del ciclo de vida de la energía útil.
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — aplica las normas de cálculo de ejes DIN 743 a las decisiones de diseño de ingeniería.
+Cada herramienta de nuestro catálogo recibe mantenimiento activo, se refina continuamente a partir de comentarios reales de usuarios y se diseña en torno a un estándar sencillo: **gasta poco, resuelve un cuello de botella recurrente de alto impacto y afronta cada decisión empresarial con total claridad.**
+
+- 📥 **Consigue este libro insignia:** [**Estación de trabajo Excel para estimación de construcción y valoración de BOQ (compra única · garantía de 30 días)**](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README)
+- 🏪 **Explora el catálogo completo de construcción y negocio:** [**Visita TheseusWorkshop.com**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
+
+### Otras herramientas listas para usar de nuestra serie de decisiones para la construcción
+
+¿Necesitas cubrir otras etapas del flujo de trabajo de tu proyecto de construcción? Explora nuestras herramientas complementarias:
+
+- 🎁 **[Plantilla Excel de CVR y devengos mensuales de construcción (gratis · $0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *Empieza aquí gratis:* concilia el valor certificado, los devengos de obra no facturados, el riesgo de modificaciones y las previsiones de beneficio EAC a fin de mes.
+- **[Gestión de proyectos de construcción y flujo de caja en Excel](https://github.com/HyVoid/construction-project-management-excel)** — Conecta presupuestos aprobados, órdenes de cambio, facturación de progreso SOV, retenciones y el flujo de caja rodante del proyecto en un solo archivo.
+- **[Rastreador de costes de construcción AIA en Excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Haz seguimiento de la estimación frente a los costes reales durante toda la ejecución con estructuras alineadas con AIA.
+- **[Plantilla de BOQ y seguimiento presupuestario residencial](https://github.com/HyVoid/residential-boq-template)** — Valora mediciones de BOQ residenciales y supervisa el gasto real frente a los presupuestos aprobados de construcción de viviendas.
+- **[Herramienta de medición de cimentaciones, BBS y coste de BOQ](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit)** — Calcula volúmenes de hormigón de cimentación, encofrado, movimiento de tierras, tablas de doblado de barras (Bar Bending Schedules, BBS) y valores de oferta del BOQ directamente a partir de las dimensiones estructurales.
+- **[Estimador de costes de túneles BOQ en Excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estima los costes de excavación de túneles con perforación y voladura, sostenimiento, instalaciones y mano de obra en un BOQ estructurado.
+- **[Calculadora de TCO de energía industrial](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compara fuentes de energía industriales sobre la base de un TCO real del ciclo de vida de la energía útil.
+- **[Cálculos de ejes DIN 743](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Aplica las normas de cálculo técnico DIN 743 a las decisiones de diseño de ejes mecánicos.
 
 ---
 
-## Preguntas, comentarios y novedades del producto
+## Mantenimiento continuo, soporte y actualizaciones de la comunidad
 
-Este banco de trabajo de estimación se construyó en torno a flujos de trabajo prácticos de BOQ, medición de cantidades y preparación de licitaciones. Usa los canales siguientes para mantener separados los reportes técnicos de errores de las preguntas sobre el flujo de trabajo y las ideas de producto:
+Esta estación de trabajo de estimación es un producto principal con mantenimiento activo—refinamos continuamente las fórmulas, corregimos errores de casos límite y ampliamos la documentación práctica de flujos de trabajo a partir de los comentarios de los contratistas.
 
-- **Preguntas y encaje del flujo de trabajo:** [Pregunta sobre entradas de BOQ/QTO, ensamblajes, productividad de mano de obra, construcción de costos o salidas de ofertas](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideas y mejoras:** [Sugiere un flujo de trabajo de estimación, un ensamblaje de especialidad, una regla de costos o un informe faltante](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Reportar un problema técnico:** [Abre el formulario de reporte de errores de estimación de construcción](https://github.com/HyVoid/construction-estimating/issues/new?template=bug-report.yml).
-- **Novedades del producto:** [Sigue las notas de mantenimiento y mejoras](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+- **Preguntas sobre flujo de trabajo y estimación:** [Pregunta sobre entradas del BOQ, composición de ensamblajes, tarifas de mano de obra o resultados de la oferta](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas de funciones y solicitudes de oficios:** [Sugiere un nuevo flujo de estimación, un ensamblaje de oficio o una vista de panel](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Informar de un error o caso límite:** [Abrir un informe de error técnico](https://github.com/HyVoid/construction-estimating/issues/new?template=bug-report.yml)
+- **Registro de cambios y actualizaciones del producto:** [Seguir las notas de mantenimiento y las mejoras de versión](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
-Al describir un problema, menciona el paso de estimación, el componente de costo o la hoja de trabajo pertinentes. Usa cantidades y tarifas anonimizadas; no subas BOQ de clientes, licitaciones en curso, cotizaciones de subcontratistas ni datos confidenciales de proyectos.
+*Recordatorio de privacidad: al publicar preguntas o informes de errores, utiliza cantidades y tarifas anonimizadas—nunca subas BOQ de clientes reales, presupuestos de subcontratistas ni datos confidenciales de licitaciones.*
 
 ## Licencia
 
-Este proyecto está licenciado bajo la **Apache License 2.0**.
-
-Consulta el archivo [LICENSE](LICENSE) para más detalles.
+La documentación, la calculadora web interactiva y el plano abierto de fórmulas de este repositorio están licenciados bajo la **Apache License 2.0**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
