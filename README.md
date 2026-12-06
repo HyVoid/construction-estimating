@@ -1,5 +1,3 @@
-
-
 # Construction Estimating & BOQ Pricing Excel Template (Free Core & Full Version): Assembly-Based Bid Sheet, Margin Analyzer, Subcontractor Bid Leveling & Pre-Bid Cash Check
 
 <p align="center">
@@ -20,9 +18,9 @@ Built for **small-to-midsize contractors, junior estimators, trade subcontractor
 
 The **Free Core** (8 numbered tabs plus a `START_HERE` guide) covers the complete BOQ-to-bid workflow. The **Full Version** adds five commercial helper tabs (`09`–`13`) for burdened rates, subcontractor bid leveling, negotiation and cost-shock testing, a print-ready client proposal and a pre-bid cash and risk check, plus a bundled `Sample_Data_Pack.xlsx` of fictional test and demo scenarios.
 
-> **Try the workflow:** [Open the interactive workflow demo](https://hyvoid.github.io/construction-estimating/) — walk through a representative BOQ-to-price sequence in your browser. It demonstrates the process; it does **not** include the full analysis capabilities of the Excel workbook.
+> **Try the workflow:** [Open the interactive workflow demo](https://hyvoid.github.io/construction-estimating/) — walk through a representative BOQ-to-price sequence in your browser. It demonstrates the problem-solving process; it does **not** include the full analysis capabilities of the Excel workbook.
 >
-> **Use the Excel workbench:** [Choose Free Core or Full Version on the Theseus Workshop store](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) — both editions are selected from the same page. Details are in [Available Editions & Access Options](#available-editions--access-options).
+> **Use the Excel workbench:** [Choose Free Core or Full Version on the Theseus Workshop store](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) — both editions are selected from the same page. Details are in [Browser Demo vs. Free Core vs. Full Version at a Glance](#browser-demo-vs-free-core-vs-full-version-at-a-glance).
 
 **Before you start**
 
@@ -33,39 +31,33 @@ The **Free Core** (8 numbered tabs plus a `START_HERE` guide) covers the complet
 
 ---
 
-## Available Editions & Access Options
+## Browser Demo vs. Free Core vs. Full Version at a Glance
 
-Both editions solve the same business problem — pricing a client BOQ defensibly and reusing the work on the next bid — and share the same data model and the same eight core tabs. The Full Version adds tabs; it does not change the core engine.
+Both Excel editions share the exact same estimating data model, assembly engine (`02_Cost_Library` – `06_Estimate_Engine`), WBS export, and tender dashboard. The Full Version adds five read-only/input commercial helper tabs (`09`–`13`) plus the bundled `Sample_Data_Pack.xlsx` without altering the core engine. The Browser Web Demo is a limited workflow preview for understanding the process, not a third full product edition.
 
-| Edition / offer | Intended user | Included capabilities / deliverables | Exclusions or limits | Access / price terms |
-|---|---|---|---|---|
-| **Free Core** (`.xlsx`) | Estimators and contractors who need the complete BOQ-to-bid workflow | `START_HERE` + tabs `01_Settings`, `02_Cost_Library`, `03_Assembly_Library`, `04_Tender_Import`, `05_Tender_Mapping`, `06_Estimate_Engine`, `07_Procore_Export`, `08_Tender_Dashboard`. Unrestricted: library, assembly factory, BOQ mapping, sequential overhead / risk / margin pricing, WBS export, dashboard | No `09`–`13` helper tabs, no `Sample_Data_Pack.xlsx`. Rates for labor burden, waste, subcontract comparison, client printout and cash planning are entered or built by hand | **Free (USD 0)** from the store, or via the free Google Sheets link route below |
-| **Full Version** (`.xlsx` + `Sample_Data_Pack.xlsx`) | Contractors who bid regularly and want routine commercial tasks inside the same file | Everything in Free Core, plus `09_Burdened_Rate_Builder`, `10_Subcon_Bid_Leveling`, `11_Negotiation_Simulator`, `12_Client_Proposal_PDF`, `13_Bid_Health_&_Cash_Check`, and the bundled `Sample_Data_Pack.xlsx` | Tabs `09`–`13` have fixed capacities (see Technical Details). `09` produces paste-ready rates, not automatic writes into `02` (no macros). `12` is a print layout, not a document generator | **One-time purchase** from the same store page |
+| Capability / Component | Browser Web Demo | Free Core (`.xlsx`) | Full Version (`.xlsx` + `Sample_Data_Pack.xlsx`) |
+|---|:---:|:---:|:---:|
+| **Best For** | Exploring a representative BOQ-to-price flow in 2 minutes | Pricing real client BOQs & building reusable rate libraries | Regular bidding, loaded rates, subcon leveling & pre-bid risk checks |
+| **Offline Bid & Margin Privacy** | Runs in browser (sample data only; no local-only claim) | **Local & Offline** in Excel desktop *(also runs in Excel for the web)* | **Local & Offline** in Excel desktop *(also runs in Excel for the web)* |
+| **Save & Reuse Unlimited Projects** | Session-only sandbox | Unlimited local copies | Unlimited local copies |
+| **Core 8 Tabs + Guide** (`START_HERE`, `01_Settings` – `08_Tender_Dashboard`) | Simplified web sequence | Included | Included |
+| **Reusable Cost & Assembly Libraries + Decoupled Client BOQ Mapping (`02`–`05`)** | Demo subset only | Included | Included |
+| **Sequential Overhead / Risk / Margin Engine, Dashboard & WBS / Procore Export (`01`, `06`–`08`)** | Basic price preview | Included | Included |
+| **Unmapped Line Guard (`Waiting for Mapping...`) & Live Mapped-Line KPI** | Basic check | Included | Included |
+| **Burdened Labor, All-In Machine & Waste-Loaded Material Rate Builder + Sync Pack (`09_Burdened_Rate_Builder`)** | — | — | **Included** |
+| **5-Subcontractor Scope Leveling, Lowest-Bid Trap Verdict & Low-Price Alerts (`10_Subcon_Bid_Leveling`)** | — | — | **Included** |
+| **Bid Strategy Comparison, Client Target-Price Solver & Cost-Shock Stress Test (`11_Negotiation_Simulator`)** | — | — | **Included** |
+| **Print-Ready Client Proposal Schedule with Zero Internal Cost or Margin Columns (`12_Client_Proposal_PDF`)** | — | — | **Included** |
+| **Monthly Peak Working-Capital Curve & 10-Point Pre-Bid Health Check (`13_Bid_Health_&_Cash_Check`)** | — | — | **Included** |
+| **Bundled `Sample_Data_Pack.xlsx`** (6 combined scenarios, paste sheets & `Module_Tests`) | — | — | **Bundled** |
+| **Access / Price Terms** | Free browser trial | **Free (USD 0)** via Store or Google Sheets link | **One-time purchase** on Theseus Workshop store |
+| **License** | Apache 2.0 | Apache 2.0 | Commercial (Tabs `09`–`13` & `Sample_Data_Pack.xlsx`) |
 
 **How to get each edition**
 
 - 📥 **Store (recommended):** [Theseus Workshop product page](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) — Free Core and Full Version are both selected on this one page.
 - 💬 **Store checkout not convenient? Free Core as a Google Sheets copy:** leave your **email address** and **this repository name (`construction-estimating`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) and a free Google Sheets download link for the **Free Core** is sent within **24 hours**. *(In public threads you may write the email as `name [at] domain.com`.)* This route is a delivery channel, not a different edition. Because the model relies on Excel 365 dynamic arrays, download the sheet as `.xlsx` and open it in Microsoft Excel 365.
 - 🌐 **Interactive workflow demo (browser trial, not an edition):** [hyvoid.github.io/construction-estimating](https://hyvoid.github.io/construction-estimating/). It lets you experience how assembly-based estimating turns BOQ quantities into a price. It does not replace the workbook: the reusable cost and assembly libraries, full BOQ mapping, Procore-ready budget export and every Full Version tab are Excel-only.
-
----
-
-## Why This Tool Exists: The Missing "Assembly Factory" Layer
-
-When teams struggle with construction estimating in spreadsheets, it is rarely because they lack Excel skills. Two industry realities are usually behind it:
-
-> **The language gap:** Clients ask for prices in *finished scope* (square meters of concrete slab); contractors buy *underlying resources* (cubic meters of concrete, rebar tonnage, crew hours, pump rental). Margin errors happen in the translation between the two.
->
-> **Inconsistent client BOQs:** Client A calls the trades *Excavation / Concrete / Services*; Client B calls the same scope *Earthworks / Structural / MEP*.
-
-A flat price list cannot directly price a changing client BOQ. Without a translation layer — an **Assembly Factory** — every tender means digging through old folders, copying fragile formulas and rebuilding sheets, and the work is archived instead of reused.
-
-| Common blind spot | Industry reality | How the workbench handles it |
-|---|---|---|
-| **1. Flat lump-sum unit rates** | A single price per m² hides which resource (concrete, labor, equipment, subcontract) moves when a quote changes. | **Assembly Factory:** each work item is broken into Material, Labor, Equipment and Subcontract components linked to one Cost Library. |
-| **2. Every tender is a one-off sheet** | Rebuilding for each BOQ layout eats bid-prep time and nothing accumulates. | **Decoupled BOQ mapping:** client numbering stays untouched; rows map to reusable `Assembly ID`s, so the library grows with every bid. |
-| **3. Overhead, risk and profit blended into one markup** | You cannot tell where break-even ends and planned profit begins. | **Parametric engine:** Direct Cost, Overhead, Risk Allowance and Margin are separate, adjustable settings. |
-| **4. Tender prices used as site budgets** | Selling rates are composite and rarely match WBS / cost-code structures. | **WBS budget decomposition:** strips commercial markups and expands each mapped item into direct `WBS / Cost Code / M-L-E-S` budgets. |
 
 ---
 
@@ -79,7 +71,7 @@ A flat price list cannot directly price a changing client BOQ. Without a transla
 | *How do I price a client BOQ I did not write?* | Client item numbers, descriptions, quantities and units are pasted untouched and mapped to internal `Assembly ID`s. | A priced BOQ without rebuilding the sheet for each client. |
 | *Is any line still unpriced?* | Lines with a blank or unknown assembly ID show `Waiting for Mapping...` and are counted as unmapped. | A dashboard message and KPI that count only genuinely mapped lines. |
 | *Where does break-even end and profit begin?* | Overhead, risk and margin are applied in sequence from `01_Settings`. | Direct cost, break-even subtotal, margin and final sell price per line. |
-| *What unit rate do I put on the client BOQ?* | Sell price ÷ quantity per line (zero-quantity lines return a unit rate of 0). | A unit selling rate for each BOQ row. |
+| *What unit rate do I put on the client BOQ?* | Sell price divided by quantity per line (zero-quantity lines return a unit rate of 0). | A unit selling rate for each BOQ row. |
 | *Which resources drive the bid?* | Category mix and top priced items on the dashboard. | Where updated supplier quotes matter most. |
 | *How do I hand the job to site teams after award?* | `07_Procore_Export` removes markups and explodes each item into component budgets. | WBS / Cost Code / category / budget lines ready for job-cost tracking or a Procore budget import template. |
 
@@ -123,55 +115,106 @@ A flat price list cannot directly price a changing client BOQ. Without a transla
 
 ## The Business Logic & Methodology
 
-### Worked example: pricing a 1,000 m² concrete slab
+### The Industry Logic Behind Construction Estimating (and 3 Costly Blind Spots)
 
-**BOQ line:** item `1.1`, *150 mm reinforced concrete slab*, quantity 1,000 m². **Settings:** Overhead 10%, Risk 5%, Margin 12%.
+If you have ever won a bid by sharpening your pencil — only to watch planned profit shrink on site when material quotes shifted or a missing scope item surfaced — you have already run into a core operational principle of construction estimating:
+
+> **Clients ask for prices in finished scope; contractors buy work in underlying resources.**
+
+Whether you are a small-to-midsize general contractor pricing commercial tenders, a trade subcontractor quoting repeat packages, or a junior estimator stepping up to unfamiliar client BOQs, ad-hoc estimating spreadsheets routinely break down because of **three recurring blind spots**:
+
+#### 1. The "Flat Unit Rate" Blind Spot (Why Historical Composite Prices Hide Resource Shifts)
+
+Consider an illustrative example (detailed in the worked example below): pricing **1,000 $\text{m}^2$ of 150 mm reinforced concrete slab**. It feels fast to reuse a flat composite rate of **USD 70.90 per $\text{m}^2$** from a past job. In practice, that single number bundles **four distinct resource streams**:
+
+- **Materials (Concrete, Rebar & Formwork):** Governed by slab thickness, reinforcement ratio, and waste. In the worked example, concrete and formwork alone account for **57%** of direct cost.
+- **Crew Labor:** Driven by crew productivity (hours per output unit) multiplied by fully burdened hourly wages — not bare base pay.
+- **Equipment & Subcontracts:** Concrete pumping, plant mobilization, and specialty quotes that move independently of material markets.
+
+When concrete or rebar quotes move before tender close, a flat unit rate hides which resource drove the change and makes selective re-quoting slow. **How this workbook addresses it:** `02_Cost_Library` maintains single-source M / L / E / S resource rates while `03_Assembly_Library` breaks each work item into visible, adjustable component usage factors.
+
+#### 2. The "One-Off Tender Sheet" Blind Spot (Client BOQ Here, Company Knowledge Nowhere)
+
+Every client structures their BOQ differently. Client A organizes trades as *Excavation / Concrete / Services*; Client B labels the same scope *Earthworks / Structural / MEP* under completely different item numbers. Without a translation layer — an **Assembly Factory** — between the client's BOQ layout and your internal rates, every tender means digging through old folders, copying fragile formulas, and rebuilding tabs from scratch. Once submitted, the work gets archived instead of reused, and after award, tender selling rates still cannot serve directly as field cost budgets. **How this workbook addresses it:** `04_Tender_Import` preserves the client's numbering verbatim, `05_Tender_Mapping` links each row to reusable `Assembly ID`s, and `07_Procore_Export` strips markups to rebuild direct WBS / M-L-E-S field budgets.
+
+#### 3. The "Blended Markup & Silent Zero" Blind Spot (Clean Totals That Hide Broken Math)
+
+Blending overhead, risk, and profit into one additive percentage — or dragging lookup formulas down hundreds of BOQ rows — often looks tidy on screen while quietly distorting your price. In the illustrative **USD 70,900** direct-cost example below, adding all three rates directly ($10\% + 5\% + 12\% = 27\%$) instead of applying margin sequentially on the break-even subtotal (direct + overhead + risk) understates that single line by **USD 1,276.20** (about **1.8%** of direct cost, or roughly **USD 18,000** per USD 1M of direct cost). Equally dangerous, a single blank or mistyped code in a hand-dragged lookup can silently price a BOQ line at zero while the grand total still looks plausible. **How this workbook addresses it:** `01_Settings` and `06_Estimate_Engine` apply overhead, risk, and margin sequentially, while `05_Tender_Mapping` and `08_Tender_Dashboard` explicitly flag blank or unknown IDs as `Waiting for Mapping...` and exclude them from mapped-line KPIs.
+
+---
+
+### Why Understanding the Principle Is Easy — But Applying It Yourself Breaks Down
+
+Once you see those three blind spots, the concept sounds straightforward: *"Keep one master rate sheet, multiply quantities by component usage, add overhead and margin, and sum the bid."*
+
+In practice, hand-built estimating workbooks become fragile because **7 interacting factors** have to stay synchronized across every revision and every tender:
+
+| Interacting Factor | What Goes Wrong in a DIY Spreadsheet | How This Workbook Handles It |
+|---|---|---|
+| **1. Multi-Resource Assembly Decomposition** | Flat composite unit prices hide whether material, labor, equipment, or subcontracts drive the cost; hardcoding component math on every BOQ row makes updates error-prone. | `02_Cost_Library` stores single-source resource rates and `03_Assembly_Library` dynamically looks up component Cost Codes (`XLOOKUP`) and extends usage factors per output unit. |
+| **2. Inconsistent Client BOQ Layouts** | Reordering or rewriting a client's BOQ to fit your spreadsheet breaks item numbering and risks non-compliant tender submissions. | `04_Tender_Import` keeps client item numbers, descriptions, quantities, and units untouched, while `05_Tender_Mapping` maps each row to reusable `Assembly ID`s via `MAP` / `LAMBDA` / `SUMIFS`. |
+| **3. Sequential Commercial Pricing** | Blending overhead, risk, and profit into one markup hides your true break-even floor and understates margin on overhead and risk. | `01_Settings` separates Overhead %, Risk %, and Margin %, and `06_Estimate_Engine` applies them sequentially so direct cost, break-even subtotal, and planned profit stay distinct. |
+| **4. Unmapped & Dirty-Data Protection** | Dragging lookups down hundreds of rows lets mistyped codes, blank lookups, duplicate codes, or negative rates quietly distort the grand total. | Free Core flags blank or unknown IDs as `Waiting for Mapping...` and excludes them from mapped KPIs (`05`, `08`); Full Version adds 10 automated data-integrity and commercial-risk checks (`13_Bid_Health_&_Cash_Check`). |
+| **5. Tender-to-Field WBS Budget Explosion** | Selling rates include overhead, risk, and profit and rarely align with field WBS / cost-code structures, forcing teams to re-key budgets after award. | `07_Procore_Export` uses `REDUCE` + `VSTACK` to strip commercial markups and explode every mapped BOQ line into direct WBS / Cost Code / M-L-E-S budgets ready for site controls or Procore import. |
+| **6. Loaded Rates & Subcontractor Scope Gaps *(Full Version)*** | Base wages omit taxes, insurance, leave, tools, and idle time; subcontractor quotes hide `EXCL` exclusions so the cheapest submitted bid can become a jobsite overrun. | `09_Burdened_Rate_Builder` computes loaded labor (with an editable sanity-band check on the base-wage multiple), all-in machine, and waste-loaded material rates; `10_Subcon_Bid_Leveling` plugs missing scope to expose lowest-bid traps and low-price alerts. |
+| **7. Negotiation, Cash Exposure & Client-Safe Output *(Full Version)*** | Discount % and profit % are different numbers because cost does not fall with price; profitable bids can still stall under advance recovery, approval lags, retention, and supplier credit; sharing live estimating sheets risks leaking internal margins. | `11_Negotiation_Simulator` models target-price concessions and direct-cost shocks, `13_Bid_Health_&_Cash_Check` calculates peak working capital from five contract terms, and `12_Client_Proposal_PDF` outputs a print-ready schedule with zero cost or margin columns. |
+
+---
+
+### Everyday DIY Spreadsheets vs. This Workbook
+
+| Real-World Challenge | Common DIY Spreadsheet Approach | How This Assembly-Based Workbench Handles It |
+|---|---|---|
+| **Pricing New Client BOQs** | Copying old bid tabs and manually re-linking formulas for each client's numbering structure. | **Decoupled Assembly Factory:** Paste any client BOQ into `04_Tender_Import` and map to reusable `Assembly ID`s in `05_Tender_Mapping` so your library accumulates across bids. |
+| **Protecting Break-Even & Profit** | Applying one combined markup that blurs break-even cost and planned profit margin. | **Parametric Sequential Engine:** Adjust Overhead %, Risk %, and Margin % centrally in `01_Settings`; `06_Estimate_Engine` recalculates break-even, sell price, and unit rates automatically. |
+| **Catching Unmapped Lines & Input Errors** | Spotting blank lookups, mistyped codes, or bad rates through manual row-by-row checks. | **Layered Bid Guardrails:** Live `Waiting for Mapping...` flags and mapped-line KPIs (Free Core) plus 10 red/amber/green pre-bid checks (`13_Bid_Health_&_Cash_Check` in Full Version). |
+| **Leveling Subcontractors & Testing Discounts** | Comparing uneven quotes across separate files and manually estimating how much profit a price cut consumes. | **Commercial Decision Suite *(Full Version)*:** Plug `EXCL` scope to catch lowest-bid traps (`10`), test client target prices and cost shocks (`11`), and model peak working capital (`13`). |
+| **Handing Off to Site & Clients** | Re-keying awarded lump sums into cost-code budgets and deleting internal cost columns before printing. | **Structured Exports:** Direct M / L / E / S WBS budgets in `07_Procore_Export` (Free Core) plus a clean print-to-PDF client proposal (`12_Client_Proposal_PDF` in Full Version). |
+
+*Note on user control:* The workbook standardizes formulas, lookups, and commercial checks, while measured takeoff quantities, local unit quotes, burden assumptions, and final commercial sign-off remain entirely under your team's control.
+
+---
+
+### Worked Example: Pricing a 1,000 $\text{m}^2$ Concrete Slab
+
+**BOQ line:** item `1.1`, *150 mm reinforced concrete slab*, quantity 1,000 $\text{m}^2$. **Settings:** Overhead 10%, Risk 5%, Margin 12%.
 
 **Step A — Direct cost from the assembly (`SLAB-001`)**
 
-| Component | Usage per m² | Unit rate | Direct cost per m² | Total for 1,000 m² |
+| Component | Usage per $\text{m}^2$ | Unit rate | Direct cost per $\text{m}^2$ | Total for 1,000 $\text{m}^2$ |
 |---|---:|---:|---:|---:|
-| Concrete (Material) | 0.15 m³ | USD 150.00 / m³ | 22.50 | 22,500.00 |
+| Concrete (Material) | 0.15 $\text{m}^3$ | USD 150.00 / $\text{m}^3$ | 22.50 | 22,500.00 |
 | Reinforcement steel (Material) | 0.012 t | USD 1,200.00 / t | 14.40 | 14,400.00 |
-| Formwork (Material) | 1.00 m² | USD 18.00 / m² | 18.00 | 18,000.00 |
+| Formwork (Material) | 1.00 $\text{m}^2$ | USD 18.00 / $\text{m}^2$ | 18.00 | 18,000.00 |
 | Crew labor (Labor) | 0.35 hr | USD 35.00 / hr | 12.25 | 12,250.00 |
-| Concrete pumping (Equipment) | 0.15 m³ | USD 25.00 / m³ | 3.75 | 3,750.00 |
+| Concrete pumping (Equipment) | 0.15 $\text{m}^3$ | USD 25.00 / $\text{m}^3$ | 3.75 | 3,750.00 |
 | **Assembly base direct cost** | | | **70.90** | **70,900.00** |
 
 **Step B — Overhead, risk and margin in sequence**
 
-| Layer | Logic | Project total | Per m² |
+| Layer | Logic | Project total | Per $\text{m}^2$ |
 |---|---|---:|---:|
-| Direct cost | 1,000 × 70.90 | 70,900.00 | 70.90 |
-| Overhead (10%) | 70,900 × 10% | 7,090.00 | 7.09 |
-| Risk allowance (5%) | 70,900 × 5% | 3,545.00 | 3.55 |
+| Direct cost | $1{,}000 \times 70.90$ | 70,900.00 | 70.90 |
+| Overhead (10%) | $70{,}900 \times 10\%$ | 7,090.00 | 7.09 |
+| Risk allowance (5%) | $70{,}900 \times 5\%$ | 3,545.00 | 3.55 |
 | **Break-even subtotal** | Direct + overhead + risk | **81,535.00** | **81.54** |
-| Margin (12%) | 81,535 × 12% | 9,784.20 | 9.78 |
+| Margin (12%) | $81{,}535 \times 12\%$ | 9,784.20 | 9.78 |
 | **Final selling price** | Subtotal + margin | **91,319.20** | **91.32** |
 
-Three takeaways: anything below **USD 81.54 / m²** is below break-even; concrete and formwork are **57%** of direct cost, so that is where supplier quotes matter most; and after award the USD 70,900 direct budget is already split by Material, Labor and Equipment codes.
+Three takeaways: anything below **USD 81.54 / $\text{m}^2$** is below break-even; concrete and formwork represent **57%** of direct cost, so that is where supplier quotes matter most; and after award the USD 70,900 direct budget is already split by Material, Labor and Equipment codes.
 
-### Core rules the engine applies
+---
 
-$$\text{Sell Price} = \text{Direct Cost} \times (1 + \text{Overhead Rate} + \text{Risk Rate}) \times (1 + \text{Margin Rate})$$
+### Core Rules the Engine Applies
 
-- **Margin is applied to the pre-margin subtotal** (direct + overhead + risk), not to direct cost alone and not as a divisor on revenue. Adding all three percentages to direct cost (70,900 × 27% → USD 90,043) understates the price by USD 1,276.20 on this one line — about 1.8% of direct cost, or roughly USD 18,000 on a job with USD 1M of direct cost.
+$$
+\text{Sell Price} = \text{Direct Cost} \times (1 + \text{Overhead Rate} + \text{Risk Rate}) \times (1 + \text{Margin Rate})
+$$
+
+- **Margin is applied to the pre-margin subtotal** (direct + overhead + risk), not to direct cost alone and not as a divisor on revenue. Adding all three percentages to direct cost ($70{,}900 \times 1.27 = \text{USD } 90{,}043$) understates the price by USD 1,276.20 on this one line — about 1.8% of direct cost, or roughly USD 18,000 on a job with USD 1M of direct cost.
 - **A line counts as mapped only when its Assembly ID exists in `03_Assembly_Library`.** A blank or mistyped ID is shown as `Waiting for Mapping...`, priced at zero, and counted as unmapped in the dashboard message, the KPI and (Full Version) the pre-bid checks.
-- **Component budget** (`07_Procore_Export`) = tender quantity × usage factor × component unit rate; category is `M`, `L`, `E` or `S` by the first non-zero rate column of the Cost Code.
-- **Overhead and risk stay as fixed dollars in the Full Version stress tests**: a cost shock moves direct cost only, so it first consumes the risk allowance and then profit.
-
-### Common pitfalls the structure guards against
-
-1. **Reusing a historical composite rate without checking components.** A flat "USD 70.90 / m²" bundles five assumptions (thickness, rebar ratio, formwork, productivity, pumping). Assemblies keep each usage factor visible and adjustable.
-2. **Margin on direct cost only.** See above — the sequential model keeps break-even and profit separate.
-3. **Tender selling price used as the site budget.** Selling rates include overhead, risk and profit; `07_Procore_Export` rebuilds direct resource budgets by category.
-
-### Full Version: why the helper tabs exist
-
-- **Quoted price ≠ loaded rate.** A base wage is not a cost. Taxes, insurance, paid leave, tools and non-productive hours raise it; `09` shows the multiple of base wage and flags results outside an editable sanity band so a new library does not start from unloaded rates.
-- **The lowest bid is often the one with missing scope.** `10` levels every quote to the same scope before ranking; a sub that is cheapest as submitted but not after leveling is labelled a **lowest-bid trap**.
-- **Discount % and profit % are different numbers.** `11` shows how much of planned profit a concession consumes, because cost does not fall with the price.
-- **Profit on paper is not cash.** `13` combines advance, approval cycle, retention and supplier credit into a peak working-capital figure, so a bid that looks profitable but needs funding beyond your means is visible before submission.
+- **Component budget** (`07_Procore_Export`) $= \text{tender quantity} \times \text{usage factor} \times \text{component unit rate}$; category is `M`, `L`, `E` or `S` by the first non-zero rate column of the Cost Code.
+- **Overhead and risk stay as fixed dollars in the Full Version stress tests:** a cost shock moves direct cost only, so it first consumes the risk allowance and then profit.
 
 ---
 
@@ -216,8 +259,10 @@ All names, rates, quantities and thresholds are fictional placeholders. Comparin
 
 ---
 
+## Technical Details
+
 <details>
-<summary><strong>Technical Details:</strong> workbook architecture, data flow, formula patterns, capacities and limits</summary>
+<summary><strong>Expand technical reference:</strong> workbook architecture, data flow, formula patterns, capacities and limits</summary>
 
 ### 1. Architecture and data flow
 
@@ -318,7 +363,7 @@ Mapped  = COUNTA('04_Tender_Import'!B:B) - Waiting
 
 | Tab | Behavior | Capacity / limit |
 |---|---|---|
-| `09_Burdened_Rate_Builder` | Burdened rate = base wage × (1 + taxes + insurance + leave + tools) ÷ (1 − idle). Each row may override the global defaults. Machine all-in rate = rental or depreciation + fuel / power + operator (burdened rate of the chosen trade) + mobilization ÷ planned hours. Material loaded rate = net price × (1 + waste %); waste defaults to the midpoint of an editable reference range. | 20 labor rows, 15 equipment rows, 20 material rows. The sync pack is copy-and-paste; it does not write into `02` (no macros). |
+| `09_Burdened_Rate_Builder` | Burdened rate $= \text{base wage} \times (1 + \text{taxes} + \text{insurance} + \text{leave} + \text{tools}) / (1 - \text{idle})$. Each row may override the global defaults. Machine all-in rate $= \text{rental or depreciation} + \text{fuel / power} + \text{operator (burdened rate of the chosen trade)} + \text{mobilization} / \text{planned hours}$. Material loaded rate $= \text{net price} \times (1 + \text{waste \%})$; waste defaults to the midpoint of an editable reference range. | 20 labor rows, 15 equipment rows, 20 material rows. The sync pack is copy-and-paste; it does not write into `02` (no macros). |
 | `10_Subcon_Bid_Leveling` | A number is a priced quote (0 counts as priced at zero); `EXCL` or blank is missing scope and is plugged (average of other numeric quotes, or internal estimate). Low-price alert fires when a quote is more than the threshold (default 20%) below the line average. | 5 subcontractors, 30 scope lines. A subcontractor with no numeric quote is shown as `NO BID`. |
 | `11_Negotiation_Simulator` | Margin is applied to direct + overhead + risk as in `06`. "Net profit" is the margin amount (risk allowance treated as spent); profit if the risk allowance is not needed is shown separately. Shock test raises only direct cost for the exposed categories. | Top-5 table scans the first 200 Cost Codes of `02`. |
 | `12_Client_Proposal_PDF` | Reads item no., description, qty, unit from `04` (matched by item no.) and unit rate / amount from `06`. Terms are generated from editable parameters and Y / N clause switches. Internal checks beside the print area flag total mismatch, duplicate item numbers, missing items and zero-priced lines. | 150 BOQ lines; A4 portrait, manual page breaks. Rows beyond your last line print as blank space. Never send the `.xlsx`. |
@@ -374,15 +419,6 @@ Theseus Workshop turns established business and operational logic into practical
 
 ---
 
-## Follow Theseus Workshop
-
-
-- **Brand Journal:** [Learn the magic here](https://blog.theseusworkshop.com/)
-- **Email subscription:** [SUBSCRIBE to Our latest updates](https://theseusworkshop.com/subscribe)
-- **Our store:** [Visit us for more tools and Free Cool things](https://theseusworkshop.com/)
-
----
-
 ## License
 
 ### Free Core, Interactive Workflow Demo & Documentation — Apache License 2.0
@@ -392,3 +428,17 @@ The **Free Core** spreadsheet (`START_HERE`, `01_Settings` to `08_Tender_Dashboa
 ### Full Version & `Sample_Data_Pack.xlsx` — Commercial License
 
 The **Full Version** workbook's added tabs (`09_Burdened_Rate_Builder`, `10_Subcon_Bid_Leveling`, `11_Negotiation_Simulator`, `12_Client_Proposal_PDF`, `13_Bid_Health_&_Cash_Check`) and the bundled **`Sample_Data_Pack.xlsx`** are commercial products licensed under the terms stated on the [Theseus Workshop product page](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README). They are **not** covered by the Apache License 2.0.
+
+---
+
+## Stay Connected with Theseus Workshop
+
+This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+
+If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+
+1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
+3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+
+Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your construction estimating and bidding clearer, smoother, and more rewarding.
