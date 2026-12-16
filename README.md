@@ -414,7 +414,7 @@ Theseus Workshop turns established business and operational logic into practical
 - [**Construction Monthly CVR & Accruals Excel Template**](https://github.com/HyVoid/construction-cvr-accruals-excel-template) — *Where is certified value, unbilled accrual and EAC profit at month-end?* — Reconcile value, accruals, variation risk and forecast profit.
 - [**AIA Construction Cost Tracker Excel**](https://github.com/HyVoid/AIA-Construction-Estimating) — *How do actual costs compare with the estimate during delivery?* — Track estimate vs. actual on AIA-aligned structures.
 - [**Residential BOQ & Budget Tracker Template**](https://github.com/HyVoid/Residential-Construction-Estimating) — *What does a residential build cost against its approved budget?* — Price residential BOQ takeoffs and monitor spending.
-- [**Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit**](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit) — *How do I get foundation quantities from structural dimensions?* — Calculate concrete, formwork, earthwork, BBS and BOQ values.
+- [**Foundation Quantity Takeoff, BBS & BOQ Cost Toolkit**](https://github.com/HyVoid/Construction-Foundation-Quantity-Takeoff) — *How do I get foundation quantities from structural dimensions?* — Calculate concrete, formwork, earthwork, BBS and BOQ values.
 - [**Tunnel Cost Estimator BOQ Excel**](https://github.com/HyVoid/tunnel-cost-estimating) — *What does drill-and-blast tunnelling cost per BOQ line?* — Estimate excavation, support, plant and labor into a structured BOQ.
 
 ---
