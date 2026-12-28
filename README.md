@@ -18,9 +18,9 @@ Built for **small-to-midsize contractors, junior estimators, trade subcontractor
 
 The **Free Core** (8 numbered tabs plus a `START_HERE` guide) covers the complete BOQ-to-bid workflow. The **Full Version** adds five commercial helper tabs (`09`–`13`) for burdened rates, subcontractor bid leveling, negotiation and cost-shock testing, a print-ready client proposal and a pre-bid cash and risk check, plus a bundled `Sample_Data_Pack.xlsx` of fictional test and demo scenarios.
 
-> **Try the workflow:** [Open the interactive workflow demo](https://hyvoid.github.io/construction-estimating/) — walk through a representative BOQ-to-price sequence in your browser. It demonstrates the problem-solving process; it does **not** include the full analysis capabilities of the Excel workbook.
+> **Try the workflow:** [Open the interactive browser trial](https://hyvoid.github.io/construction-estimating/). Walk through a representative BOQ-to-price sequence in your browser. This trial demonstrates the logic and does **not** include the full analysis capabilities of the Excel workbook.
 >
-> **Use the Excel workbench:** [Choose Free Core or Full Version on the Theseus Workshop store](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) — both editions are selected from the same page. Details are in [Browser Demo vs. Free Core vs. Full Version at a Glance](#browser-demo-vs-free-core-vs-full-version-at-a-glance).
+> **Get the Excel workbook:** [View Free Core & Full Version in the Workshop](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README). Both editions are selected from the same page. See full feature boundaries in [Browser Demo vs. Free Core vs. Full Version at a Glance](#browser-demo-vs-free-core-vs-full-version-at-a-glance).
 
 **Before you start**
 
@@ -50,13 +50,13 @@ Both Excel editions share the exact same estimating data model, assembly engine 
 | **Print-Ready Client Proposal Schedule with Zero Internal Cost or Margin Columns (`12_Client_Proposal_PDF`)** | — | — | **Included** |
 | **Monthly Peak Working-Capital Curve & 10-Point Pre-Bid Health Check (`13_Bid_Health_&_Cash_Check`)** | — | — | **Included** |
 | **Bundled `Sample_Data_Pack.xlsx`** (6 combined scenarios, paste sheets & `Module_Tests`) | — | — | **Bundled** |
-| **Access / Price Terms** | Free browser trial | **Free (USD 0)** via Store or Google Sheets link | **One-time purchase** on Theseus Workshop store |
+| **Access / Price Terms** | Free browser trial | **Free (USD 0)** in the Workshop or via Google Sheets link | **One-time purchase** in the Workshop |
 | **License** | Apache 2.0 | Apache 2.0 | Commercial (Tabs `09`–`13` & `Sample_Data_Pack.xlsx`) |
 
 **How to get each edition**
 
-- 📥 **Store (recommended):** [Theseus Workshop product page](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) — Free Core and Full Version are both selected on this one page.
-- 💬 **Store checkout not convenient? Free Core as a Google Sheets copy:** leave your **email address** and **this repository name (`construction-estimating`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) and a free Google Sheets download link for the **Free Core** is sent within **24 hours**. *(In public threads you may write the email as `name [at] domain.com`.)* This route is a delivery channel, not a different edition. Because the model relies on Excel 365 dynamic arrays, download the sheet as `.xlsx` and open it in Microsoft Excel 365.
+- 📥 **Workshop (recommended):** [View Construction Estimating & BOQ Pricing Workbook in the Workshop](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README). Free Core and Full Version are both selected on this one page.
+- 💬 **Prefer a Google Sheets copy of Free Core?** Leave your **email address** and **this repository name (`construction-estimating`)** in [GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions) and a free Google Sheets download link for the **Free Core** is sent within **24 hours**. *(In public threads you may write the email as `name [at] domain.com`.)* This route is a delivery channel, not a different edition. Because the model relies on Excel 365 dynamic arrays, download the sheet as `.xlsx` and open it in Microsoft Excel 365.
 - 🌐 **Interactive workflow demo (browser trial, not an edition):** [hyvoid.github.io/construction-estimating](https://hyvoid.github.io/construction-estimating/). It lets you experience how assembly-based estimating turns BOQ quantities into a price. It does not replace the workbook: the reusable cost and assembly libraries, full BOQ mapping, Procore-ready budget export and every Full Version tab are Excel-only.
 
 ---
@@ -400,12 +400,13 @@ This product is maintained and improved through practical use and user feedback.
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool (Free Core or Full Version):** [Theseus Workshop product page](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README)
-- **Browse all toolkits:** [TheseusWorkshop.com](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README)
+- **Get this workbook (Free Core or Full Version):** [View Construction Estimating & BOQ Pricing in the Workshop](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -427,18 +428,23 @@ The **Free Core** spreadsheet (`START_HERE`, `01_Settings` to `08_Tender_Dashboa
 
 ### Full Version & `Sample_Data_Pack.xlsx` — Commercial License
 
-The **Full Version** workbook's added tabs (`09_Burdened_Rate_Builder`, `10_Subcon_Bid_Leveling`, `11_Negotiation_Simulator`, `12_Client_Proposal_PDF`, `13_Bid_Health_&_Cash_Check`) and the bundled **`Sample_Data_Pack.xlsx`** are commercial products licensed under the terms stated on the [Theseus Workshop product page](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README). They are **not** covered by the Apache License 2.0.
+The **Full Version** workbook's added tabs (`09_Burdened_Rate_Builder`, `10_Subcon_Bid_Leveling`, `11_Negotiation_Simulator`, `12_Client_Proposal_PDF`, `13_Bid_Health_&_Cash_Check`) and the bundled **`Sample_Data_Pack.xlsx`** are commercial products licensed under the terms stated on the [Workshop product page](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README). They are **not** covered by the Apache License 2.0.
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Construction Estimating & BOQ Pricing Workbook in the Workshop](https://theseusworkshop.com/l/prkvr?utm_source=github&utm_medium=GitHub%20README) to compare Free Core and Full Version editions, inspect workbook previews, and download the editable Excel workbench.
+2. **Read the logic behind the numbers:** [Explore Construction & Project Controls in the Journal](https://blog.theseusworkshop.com/solutions/construction-project-controls) for operational guides on scheduling rules, progress measurement, and construction cash curves.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your construction estimating and bidding clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
